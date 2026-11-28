@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T19:33Z",
+ "updated": "2026-11-28T18:20Z",
  "companies": [
   {
    "name": "Bakkt",
@@ -39,18 +39,6 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: cardlytics, cardlyticsinc)",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Deloitte",
-   "ats": "guess",
-   "key": [
-    "deloitte"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: deloitte)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -104,14 +92,14 @@
    "matched": 0
   },
   {
-   "name": "Nexiva Inc",
+   "name": "Modalways",
    "ats": "guess",
    "key": [
-    "nexiva"
+    "modalways"
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: nexiva)",
+   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: modalways)",
    "discovered": true,
    "matched": 0
   },
@@ -139,20 +127,6 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: patientco, patient-co)",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Pronghorn Initiative Holdings LLC",
-   "ats": "guess",
-   "key": [
-    "pronghorninitiative",
-    "pronghorn-initiative",
-    "pronghorn"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: pronghorninitiative, pronghorn-initiative, pronghorn)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -230,19 +204,6 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: sharecare, sharecareinc)",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Southern National Roofing",
-   "ats": "guess",
-   "key": [
-    "southernnationalroofing",
-    "southern-national-roofing"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: southernnationalroofing, southern-national-roofing)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -396,10 +357,20 @@
    "ats": "adzuna",
    "key": null,
    "ok": true,
-   "fetched": 209,
+   "fetched": 211,
    "error": null,
    "feed": true,
-   "matched": 28
+   "matched": 32
+  },
+  {
+   "name": "Agent So Fearth",
+   "ats": "ashby",
+   "key": "agent",
+   "ok": true,
+   "fetched": 23,
+   "error": null,
+   "discovered": true,
+   "matched": 0
   },
   {
    "name": "Agilysys",
@@ -476,7 +447,7 @@
    "ats": "greenhouse",
    "key": "carvana",
    "ok": true,
-   "fetched": 1560,
+   "fetched": 1552,
    "error": null,
    "discovered": false,
    "matched": 5
@@ -486,7 +457,7 @@
    "ats": "workday",
    "key": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers",
    "ok": true,
-   "fetched": 155,
+   "fetched": 146,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -506,7 +477,7 @@
    "ats": "workday",
    "key": "https://elevancehealth.wd1.myworkdayjobs.com/ANT",
    "ok": true,
-   "fetched": 168,
+   "fetched": 157,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -556,7 +527,7 @@
    "ats": "workday",
    "key": "https://genpt.wd1.myworkdayjobs.com/Careers",
    "ok": true,
-   "fetched": 477,
+   "fetched": 476,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -576,7 +547,7 @@
    "ats": "workday",
    "key": "https://tsys.wd1.myworkdayjobs.com/TSYS",
    "ok": true,
-   "fetched": 327,
+   "fetched": 324,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -606,7 +577,7 @@
    "ats": "greenhouse",
    "key": "gusto",
    "ok": true,
-   "fetched": 86,
+   "fetched": 85,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -766,7 +737,7 @@
    "ats": "greenhouse",
    "key": "prizepicks",
    "ok": true,
-   "fetched": 31,
+   "fetched": 29,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -796,7 +767,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 295,
+   "fetched": 297,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -846,7 +817,7 @@
    "ats": "workday",
    "key": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot",
    "ok": true,
-   "fetched": 642,
+   "fetched": 638,
    "error": null,
    "discovered": false,
    "matched": 9
@@ -856,7 +827,7 @@
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 299,
+   "fetched": 298,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -866,7 +837,7 @@
    "ats": "workday",
    "key": "https://truist.wd1.myworkdayjobs.com/Careers",
    "ok": true,
-   "fetched": 560,
+   "fetched": 563,
    "error": null,
    "discovered": false,
    "matched": 8

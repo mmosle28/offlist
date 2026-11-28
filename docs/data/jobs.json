@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T19:33Z",
+ "updated": "2026-11-28T18:20Z",
  "jobs": [
   {
    "id": "ffdfae039058",
@@ -61,18 +61,18 @@
    "score": 83
   },
   {
-   "id": "1d86a4a8aca9",
+   "id": "a10fe21e9fd4",
    "title": "Junior Data Analyst",
    "company": "Robert Half",
    "family": "analyst",
    "region": "atl",
    "location": "Parkway, Gwinnett County",
    "remote": false,
-   "url": "https://www.adzuna.com/land/ad/5958216038?se=EEUYZpnq8RG9S4jfcVf4Cw&utm_medium=api&utm_source=103db4b0&v=26112DDB4FEA67868B09FE29ED58A6843AA9FB04",
+   "url": "https://www.adzuna.com/details/5958216038?utm_medium=api&utm_source=103db4b0",
    "ats": "adzuna",
    "posted": "2026-11-08",
    "posted_text": null,
-   "first_seen": "2026-11-27",
+   "first_seen": "2026-11-28",
    "min_years": null,
    "pay": null,
    "tools": [],
@@ -99,14 +99,14 @@
    "score": 80
   },
   {
-   "id": "1da0bf6c5ccf",
+   "id": "4dc100b4de63",
    "title": "Market Operations Leadership Development Program - New Graduate",
    "company": "Carvana",
    "family": "programs",
    "region": "atl",
-   "location": "Atlanta, GA",
+   "location": "Atlanta, Georgia",
    "remote": false,
-   "url": "https://www.carvana.com/careers/apply?gh_jid=8348312",
+   "url": "https://www.carvana.com/careers/apply?gh_jid=8348313",
    "ats": "greenhouse",
    "posted": "2026-11-03",
    "posted_text": null,
@@ -116,144 +116,6 @@
    "tools": [],
    "entry": true,
    "score": 80
-  },
-  {
-   "id": "7d21a0fa8bef",
-   "title": "Deployment Strategist",
-   "company": "Moment",
-   "family": "deployment",
-   "region": "elsewhere",
-   "location": "New York, NY",
-   "remote": false,
-   "url": "https://jobs.ashbyhq.com/moment/752a96ec-5ad1-456e-a98d-6c64c6dfa256",
-   "ats": "ashby",
-   "posted": "2026-08-17",
-   "posted_text": null,
-   "first_seen": "2026-11-24",
-   "min_years": null,
-   "pay": "$200K \u2013 $300K \u2022 Offers Equity \u2022 Offers Bonus",
-   "tools": [
-    "Python"
-   ],
-   "entry": false,
-   "score": 78
-  },
-  {
-   "id": "f69d20977d15",
-   "title": "Deployment Strategist",
-   "company": "Simile",
-   "family": "deployment",
-   "region": "elsewhere",
-   "location": "New York; San Francisco",
-   "remote": false,
-   "url": "https://jobs.ashbyhq.com/simile/fa0a6f45-21af-43aa-96d0-6bcc4ece750e",
-   "ats": "ashby",
-   "posted": "2026-03-21",
-   "posted_text": null,
-   "first_seen": "2026-11-24",
-   "min_years": null,
-   "pay": "$150,000 \u2013 $300,000",
-   "tools": [],
-   "entry": false,
-   "score": 78
-  },
-  {
-   "id": "f925cd33d443",
-   "title": "Deployment Strategist - Consumer",
-   "company": "Simile",
-   "family": "deployment",
-   "region": "elsewhere",
-   "location": "New York; San Francisco",
-   "remote": false,
-   "url": "https://jobs.ashbyhq.com/simile/22cba4fa-e90f-4825-bd4e-3604b67fcc9d",
-   "ats": "ashby",
-   "posted": "2026-11-10",
-   "posted_text": null,
-   "first_seen": "2026-11-24",
-   "min_years": null,
-   "pay": "$150,000 \u2013 $300,000",
-   "tools": [],
-   "entry": false,
-   "score": 78
-  },
-  {
-   "id": "659e2bb582cd",
-   "title": "Deployment Strategist - Financial Services",
-   "company": "Simile",
-   "family": "deployment",
-   "region": "elsewhere",
-   "location": "New York; San Francisco",
-   "remote": false,
-   "url": "https://jobs.ashbyhq.com/simile/a85f742f-c8b8-4c67-b9da-22ea47622c3d",
-   "ats": "ashby",
-   "posted": "2026-11-10",
-   "posted_text": null,
-   "first_seen": "2026-11-24",
-   "min_years": null,
-   "pay": "$150,000 \u2013 $300,000",
-   "tools": [],
-   "entry": false,
-   "score": 78
-  },
-  {
-   "id": "381eabe21e96",
-   "title": "Deployment Strategist - Healthcare",
-   "company": "Simile",
-   "family": "deployment",
-   "region": "elsewhere",
-   "location": "New York; San Francisco",
-   "remote": false,
-   "url": "https://jobs.ashbyhq.com/simile/3c0ddae9-1053-44ce-9cb3-245bacaceab8",
-   "ats": "ashby",
-   "posted": "2026-11-10",
-   "posted_text": null,
-   "first_seen": "2026-11-24",
-   "min_years": null,
-   "pay": "$150,000 \u2013 $300,000",
-   "tools": [],
-   "entry": false,
-   "score": 78
-  },
-  {
-   "id": "1021f88b538c",
-   "title": "Owner-Furnished Equipment (OFE) Demand Planner",
-   "company": "OpenAI",
-   "family": "analyst",
-   "region": "remote",
-   "location": "San Francisco",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/openai/fb8d253c-b0e9-48c3-870e-2c8e2d655a0d",
-   "ats": "ashby",
-   "posted": "2026-11-18",
-   "posted_text": null,
-   "first_seen": "2026-11-24",
-   "min_years": null,
-   "pay": "$226K \u2013 $285K \u2022 Offers Equity",
-   "tools": [],
-   "entry": false,
-   "score": 78
-  },
-  {
-   "id": "c2d67222b419",
-   "title": "Technical Operations Analyst, User Safety & Risk Operations",
-   "company": "OpenAI",
-   "family": "analyst",
-   "region": "remote",
-   "location": "San Francisco",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/openai/7b867d19-f018-4c08-8183-d2358b733ee5",
-   "ats": "ashby",
-   "posted": "2026-11-13",
-   "posted_text": null,
-   "first_seen": "2026-11-24",
-   "min_years": null,
-   "pay": "$189K \u2013 $252K \u2022 Offers Equity",
-   "tools": [
-    "SQL",
-    "Python"
-   ],
-   "entry": false,
-   "score": 78
   },
   {
    "id": "786c18c592d5",
@@ -275,44 +137,142 @@
    "score": 78
   },
   {
-   "id": "ed2860e6712c",
-   "title": "Deployment Strategist | Remote | US East Coast",
-   "company": "n8n",
+   "id": "7d21a0fa8bef",
+   "title": "Deployment Strategist",
+   "company": "Moment",
    "family": "deployment",
-   "region": "ga",
-   "location": "Massachusetts, United States; California, United States; Pennsylvania, United States; Florida, United States; New York, ",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/n8n/58ff2bb3-d077-4d99-9ce3-d60739f09e6a",
+   "region": "elsewhere",
+   "location": "New York, NY",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/moment/752a96ec-5ad1-456e-a98d-6c64c6dfa256",
    "ats": "ashby",
-   "posted": "2026-10-28",
+   "posted": "2026-08-17",
    "posted_text": null,
    "first_seen": "2026-11-24",
    "min_years": null,
-   "pay": null,
-   "tools": [],
-   "entry": false,
-   "score": 75
-  },
-  {
-   "id": "886da850eff5",
-   "title": "Deployment Strategist - US",
-   "company": "H Company",
-   "family": "deployment",
-   "region": "remote",
-   "location": "Hybrid SF/Bay Area",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/hcompany/4566a86e-8fdd-4b63-b08f-25c670211d25",
-   "ats": "ashby",
-   "posted": "2026-06-03",
-   "posted_text": null,
-   "first_seen": "2026-11-24",
-   "min_years": null,
-   "pay": null,
+   "pay": "$200K \u2013 $300K \u2022 Offers Equity \u2022 Offers Bonus",
    "tools": [
     "Python"
    ],
    "entry": false,
-   "score": 75
+   "score": 73
+  },
+  {
+   "id": "f69d20977d15",
+   "title": "Deployment Strategist",
+   "company": "Simile",
+   "family": "deployment",
+   "region": "elsewhere",
+   "location": "New York; San Francisco",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/simile/fa0a6f45-21af-43aa-96d0-6bcc4ece750e",
+   "ats": "ashby",
+   "posted": "2026-03-21",
+   "posted_text": null,
+   "first_seen": "2026-11-24",
+   "min_years": null,
+   "pay": "$150,000 \u2013 $300,000",
+   "tools": [],
+   "entry": false,
+   "score": 73
+  },
+  {
+   "id": "f925cd33d443",
+   "title": "Deployment Strategist - Consumer",
+   "company": "Simile",
+   "family": "deployment",
+   "region": "elsewhere",
+   "location": "New York; San Francisco",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/simile/22cba4fa-e90f-4825-bd4e-3604b67fcc9d",
+   "ats": "ashby",
+   "posted": "2026-11-10",
+   "posted_text": null,
+   "first_seen": "2026-11-24",
+   "min_years": null,
+   "pay": "$150,000 \u2013 $300,000",
+   "tools": [],
+   "entry": false,
+   "score": 73
+  },
+  {
+   "id": "659e2bb582cd",
+   "title": "Deployment Strategist - Financial Services",
+   "company": "Simile",
+   "family": "deployment",
+   "region": "elsewhere",
+   "location": "New York; San Francisco",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/simile/a85f742f-c8b8-4c67-b9da-22ea47622c3d",
+   "ats": "ashby",
+   "posted": "2026-11-10",
+   "posted_text": null,
+   "first_seen": "2026-11-24",
+   "min_years": null,
+   "pay": "$150,000 \u2013 $300,000",
+   "tools": [],
+   "entry": false,
+   "score": 73
+  },
+  {
+   "id": "381eabe21e96",
+   "title": "Deployment Strategist - Healthcare",
+   "company": "Simile",
+   "family": "deployment",
+   "region": "elsewhere",
+   "location": "New York; San Francisco",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/simile/3c0ddae9-1053-44ce-9cb3-245bacaceab8",
+   "ats": "ashby",
+   "posted": "2026-11-10",
+   "posted_text": null,
+   "first_seen": "2026-11-24",
+   "min_years": null,
+   "pay": "$150,000 \u2013 $300,000",
+   "tools": [],
+   "entry": false,
+   "score": 73
+  },
+  {
+   "id": "1021f88b538c",
+   "title": "Owner-Furnished Equipment (OFE) Demand Planner",
+   "company": "OpenAI",
+   "family": "analyst",
+   "region": "remote",
+   "location": "San Francisco",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/openai/fb8d253c-b0e9-48c3-870e-2c8e2d655a0d",
+   "ats": "ashby",
+   "posted": "2026-11-18",
+   "posted_text": null,
+   "first_seen": "2026-11-24",
+   "min_years": null,
+   "pay": "$226K \u2013 $285K \u2022 Offers Equity",
+   "tools": [],
+   "entry": false,
+   "score": 73
+  },
+  {
+   "id": "c2d67222b419",
+   "title": "Technical Operations Analyst, User Safety & Risk Operations",
+   "company": "OpenAI",
+   "family": "analyst",
+   "region": "remote",
+   "location": "San Francisco",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/openai/7b867d19-f018-4c08-8183-d2358b733ee5",
+   "ats": "ashby",
+   "posted": "2026-11-13",
+   "posted_text": null,
+   "first_seen": "2026-11-24",
+   "min_years": null,
+   "pay": "$189K \u2013 $252K \u2022 Offers Equity",
+   "tools": [
+    "SQL",
+    "Python"
+   ],
+   "entry": false,
+   "score": 73
   },
   {
    "id": "72c07f35fb7b",
@@ -395,18 +355,58 @@
    "score": 73
   },
   {
-   "id": "06f9ac3757b3",
+   "id": "ed2860e6712c",
+   "title": "Deployment Strategist | Remote | US East Coast",
+   "company": "n8n",
+   "family": "deployment",
+   "region": "ga",
+   "location": "Massachusetts, United States; California, United States; Pennsylvania, United States; Florida, United States; New York, ",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/n8n/58ff2bb3-d077-4d99-9ce3-d60739f09e6a",
+   "ats": "ashby",
+   "posted": "2026-10-28",
+   "posted_text": null,
+   "first_seen": "2026-11-24",
+   "min_years": null,
+   "pay": null,
+   "tools": [],
+   "entry": false,
+   "score": 70
+  },
+  {
+   "id": "886da850eff5",
+   "title": "Deployment Strategist - US",
+   "company": "H Company",
+   "family": "deployment",
+   "region": "remote",
+   "location": "Hybrid SF/Bay Area",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/hcompany/4566a86e-8fdd-4b63-b08f-25c670211d25",
+   "ats": "ashby",
+   "posted": "2026-06-03",
+   "posted_text": null,
+   "first_seen": "2026-11-24",
+   "min_years": null,
+   "pay": null,
+   "tools": [
+    "Python"
+   ],
+   "entry": false,
+   "score": 70
+  },
+  {
+   "id": "e1a206acda40",
    "title": "Logistics Associate",
    "company": "Carvana",
    "family": "other",
-   "region": "atl",
-   "location": "Fairburn, GA",
+   "region": "ga",
+   "location": "Winder, GA",
    "remote": false,
-   "url": "https://www.carvana.com/careers/apply?gh_jid=8186631",
+   "url": "https://www.carvana.com/careers/apply?gh_jid=8109551",
    "ats": "greenhouse",
-   "posted": "2026-09-08",
+   "posted": "2026-08-05",
    "posted_text": null,
-   "first_seen": "2026-11-22",
+   "first_seen": "2026-11-23",
    "min_years": null,
    "pay": null,
    "tools": [],
@@ -424,7 +424,7 @@
    "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Logistics-Analyst--Workforce-Operations_Req198452",
    "ats": "workday",
    "posted": "2026-11-16",
-   "posted_text": "Posted 11 Days Ago",
+   "posted_text": "Posted 12 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": null,
    "pay": null,
@@ -447,7 +447,7 @@
    "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Business-Analyst---Field-Capital_Req199196",
    "ats": "workday",
    "posted": "2026-11-16",
-   "posted_text": "Posted 11 Days Ago",
+   "posted_text": "Posted 12 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": null,
    "pay": null,
@@ -466,7 +466,7 @@
    "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/OPERATIONS-BUSINESS-ANALYST_Req198317-1",
    "ats": "workday",
    "posted": "2026-11-17",
-   "posted_text": "Posted 10 Days Ago",
+   "posted_text": "Posted 11 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": null,
    "pay": null,
@@ -503,46 +503,23 @@
    "score": 70
   },
   {
-   "id": "98d17ac67d59",
-   "title": "Renewals Specialist - Remote (US East Coast)",
-   "company": "n8n",
-   "family": "success",
-   "region": "remote",
-   "location": "New York, United States; Florida, United States; Massachusetts, United States; Virginia, United States; New Jersey, Unit",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/n8n/5bd16c97-aaa4-499b-81a4-9599852fe6e9",
-   "ats": "ashby",
-   "posted": "2026-11-16",
+   "id": "23541b21c4b2",
+   "title": "Entry Level Account Representative",
+   "company": "Stratford Davis",
+   "family": "other",
+   "region": "atl",
+   "location": "Marietta, Cobb County",
+   "remote": false,
+   "url": "https://www.adzuna.com/details/5980051147?utm_medium=api&utm_source=103db4b0",
+   "ats": "adzuna",
+   "posted": "2026-11-26",
    "posted_text": null,
-   "first_seen": "2026-11-24",
+   "first_seen": "2026-11-28",
    "min_years": null,
-   "pay": null,
-   "tools": [
-    "Salesforce"
-   ],
-   "entry": false,
-   "score": 65
-  },
-  {
-   "id": "8b5558a7e636",
-   "title": "Technical Customer Support Specialist",
-   "company": "HappyRobot",
-   "family": "success",
-   "region": "remote",
-   "location": "Remote South America",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/happyrobot.ai/8d17907d-f18a-4259-a881-cdf41cb67af3",
-   "ats": "ashby",
-   "posted": "2026-11-17",
-   "posted_text": null,
-   "first_seen": "2026-11-24",
-   "min_years": null,
-   "pay": null,
-   "tools": [
-    "Python"
-   ],
-   "entry": false,
-   "score": 65
+   "pay": "$95,000",
+   "tools": [],
+   "entry": true,
+   "score": 63
   },
   {
    "id": "9b23d6ce008d",
@@ -659,18 +636,18 @@
    "score": 63
   },
   {
-   "id": "33467f89c761",
-   "title": "Junior Executive Assistant",
-   "company": "Robert Half",
+   "id": "197497b4423e",
+   "title": "Entry Level Event Coordinator",
+   "company": "Entertainment Travel Associates",
    "family": "other",
    "region": "atl",
-   "location": "Duluth, Gwinnett County",
+   "location": "Atlanta, Fulton County",
    "remote": false,
-   "url": "https://www.adzuna.com/land/ad/5955730569?se=EEUYZpnq8RG9S4jfcVf4Cw&utm_medium=api&utm_source=103db4b0&v=0D91E559CD324EE1B18419A53961C82A65C90D79",
+   "url": "https://www.adzuna.com/details/5981437462?utm_medium=api&utm_source=103db4b0",
    "ats": "adzuna",
-   "posted": "2026-11-06",
+   "posted": "2026-11-28",
    "posted_text": null,
-   "first_seen": "2026-11-27",
+   "first_seen": "2026-11-28",
    "min_years": null,
    "pay": null,
    "tools": [],
@@ -678,18 +655,75 @@
    "score": 60
   },
   {
-   "id": "b05c41e4ebf8",
+   "id": "456ba03f82bf",
+   "title": "Entry-Level Financial Advisor",
+   "company": "The Piedmont Group",
+   "family": "other",
+   "region": "atl",
+   "location": "Dunwoody, DeKalb County",
+   "remote": false,
+   "url": "https://www.adzuna.com/details/5972902409?utm_medium=api&utm_source=103db4b0",
+   "ats": "adzuna",
+   "posted": "2026-11-20",
+   "posted_text": null,
+   "first_seen": "2026-11-28",
+   "min_years": null,
+   "pay": null,
+   "tools": [],
+   "entry": true,
+   "score": 60
+  },
+  {
+   "id": "641491bc61d3",
+   "title": "Junior Buyer",
+   "company": "Atlanta GA",
+   "family": "other",
+   "region": "atl",
+   "location": "Norcross, Gwinnett County",
+   "remote": false,
+   "url": "https://www.adzuna.com/land/ad/5961248985?se=jv41YFjr8RGKraBXu7haQw&utm_medium=api&utm_source=103db4b0&v=C9F941A4EF4F40E2EFC4C19610884FFD9FD45AD4",
+   "ats": "adzuna",
+   "posted": "2026-11-11",
+   "posted_text": null,
+   "first_seen": "2026-11-28",
+   "min_years": null,
+   "pay": null,
+   "tools": [],
+   "entry": true,
+   "score": 60
+  },
+  {
+   "id": "6e7b1bc0a7d8",
+   "title": "Business Immigration & Compliance \u2013 Junior Associate",
+   "company": "Greenberg Traurig LLP",
+   "family": "other",
+   "region": "atl",
+   "location": "Atlanta, Fulton County",
+   "remote": false,
+   "url": "https://www.adzuna.com/details/5980238140?utm_medium=api&utm_source=103db4b0",
+   "ats": "adzuna",
+   "posted": "2026-11-26",
+   "posted_text": null,
+   "first_seen": "2026-11-28",
+   "min_years": null,
+   "pay": null,
+   "tools": [],
+   "entry": true,
+   "score": 60
+  },
+  {
+   "id": "752a42060027",
    "title": "Jr. Outbound AdvisorChoice Consultant",
    "company": "Raymond James Financial, Inc.",
    "family": "other",
    "region": "atl",
    "location": "Atlanta, Fulton County",
    "remote": false,
-   "url": "https://www.adzuna.com/land/ad/5967797371?se=ZhdyZpnq8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=103db4b0&v=9B57EC73507D5B692A07F5EDA7785828C51A653B",
+   "url": "https://www.adzuna.com/details/5967797371?utm_medium=api&utm_source=103db4b0",
    "ats": "adzuna",
    "posted": "2026-11-16",
    "posted_text": null,
-   "first_seen": "2026-11-27",
+   "first_seen": "2026-11-28",
    "min_years": null,
    "pay": null,
    "tools": [],
@@ -697,18 +731,18 @@
    "score": 60
   },
   {
-   "id": "078ead9b0823",
+   "id": "13e9b4c1ad63",
    "title": "Cyber ServiceNow Technical Consultant",
    "company": "Deloitte",
    "family": "implementation",
    "region": "atl",
    "location": "Atlanta, Fulton County",
    "remote": false,
-   "url": "https://www.adzuna.com/land/ad/5979672859?se=VHyrZpnq8RGdZ4VJeE2E6Q&utm_medium=api&utm_source=103db4b0&v=2517FC48BE87EAF66F16307F2D2CCA3EFCC8355F",
+   "url": "https://www.adzuna.com/details/5979672859?utm_medium=api&utm_source=103db4b0",
    "ats": "adzuna",
    "posted": "2026-11-26",
    "posted_text": null,
-   "first_seen": "2026-11-27",
+   "first_seen": "2026-11-28",
    "min_years": null,
    "pay": null,
    "tools": [],
@@ -735,6 +769,48 @@
    "score": 60
   },
   {
+   "id": "98d17ac67d59",
+   "title": "Renewals Specialist - Remote (US East Coast)",
+   "company": "n8n",
+   "family": "success",
+   "region": "remote",
+   "location": "New York, United States; Florida, United States; Massachusetts, United States; Virginia, United States; New Jersey, Unit",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/n8n/5bd16c97-aaa4-499b-81a4-9599852fe6e9",
+   "ats": "ashby",
+   "posted": "2026-11-16",
+   "posted_text": null,
+   "first_seen": "2026-11-24",
+   "min_years": null,
+   "pay": null,
+   "tools": [
+    "Salesforce"
+   ],
+   "entry": false,
+   "score": 60
+  },
+  {
+   "id": "8b5558a7e636",
+   "title": "Technical Customer Support Specialist",
+   "company": "HappyRobot",
+   "family": "success",
+   "region": "remote",
+   "location": "Remote South America",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/happyrobot.ai/8d17907d-f18a-4259-a881-cdf41cb67af3",
+   "ats": "ashby",
+   "posted": "2026-11-17",
+   "posted_text": null,
+   "first_seen": "2026-11-24",
+   "min_years": null,
+   "pay": null,
+   "tools": [
+    "Python"
+   ],
+   "entry": false,
+   "score": 60
+  },
+  {
    "id": "6a63a8556134",
    "title": "Virtual Apron Support Specialist \u2013 Millwork (Remote)",
    "company": "The Home Depot",
@@ -745,7 +821,7 @@
    "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/GEORGIA---VIRTUAL---GA01/Virtual-Apron-Support-Specialist---Millwork--Remote-_Req198135",
    "ats": "workday",
    "posted": "2026-11-04",
-   "posted_text": "Posted 23 Days Ago",
+   "posted_text": "Posted 24 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": null,
    "pay": null,
@@ -906,6 +982,25 @@
    "score": 55
   },
   {
+   "id": "4fbf7133499f",
+   "title": "SAP Finance and Accounting Implementation Specialist (GA)",
+   "company": "Experis",
+   "family": "implementation",
+   "region": "atl",
+   "location": "Alpharetta, Fulton County",
+   "remote": false,
+   "url": "https://www.adzuna.com/details/5959095287?utm_medium=api&utm_source=103db4b0",
+   "ats": "adzuna",
+   "posted": "2026-11-09",
+   "posted_text": null,
+   "first_seen": "2026-11-22",
+   "min_years": null,
+   "pay": null,
+   "tools": [],
+   "entry": false,
+   "score": 55
+  },
+  {
    "id": "0f6531696bb6",
    "title": "Implementation Support Specialist",
    "company": "Evidence Based Associates",
@@ -962,7 +1057,7 @@
     "SQL"
    ],
    "entry": false,
-   "score": 33
+   "score": 28
   },
   {
    "id": "388835577355",
@@ -983,7 +1078,7 @@
     "SQL"
    ],
    "entry": false,
-   "score": 33
+   "score": 28
   },
   {
    "id": "16716be0c4fa",
@@ -1004,7 +1099,7 @@
     "Salesforce"
    ],
    "entry": false,
-   "score": 33
+   "score": 28
   },
   {
    "id": "2b316a339afc",
@@ -1025,7 +1120,7 @@
     "Salesforce"
    ],
    "entry": false,
-   "score": 33
+   "score": 28
   },
   {
    "id": "91177a3706b0",
@@ -1048,7 +1143,7 @@
     "Tableau"
    ],
    "entry": false,
-   "score": 33
+   "score": 28
   },
   {
    "id": "499393c24791",
@@ -1069,7 +1164,7 @@
     "Python"
    ],
    "entry": false,
-   "score": 33
+   "score": 28
   },
   {
    "id": "d187bd87a927",
@@ -1088,7 +1183,7 @@
    "pay": "$108K \u2013 $120K \u2022 Offers Equity",
    "tools": [],
    "entry": true,
-   "score": 33
+   "score": 28
   },
   {
    "id": "faf9ebab42da",
@@ -1109,7 +1204,7 @@
     "SQL"
    ],
    "entry": false,
-   "score": 33
+   "score": 28
   },
   {
    "id": "431d046c424b",
@@ -1130,7 +1225,7 @@
     "SQL"
    ],
    "entry": false,
-   "score": 33
+   "score": 28
   },
   {
    "id": "6b7ecc35d6f7",
@@ -1149,7 +1244,7 @@
    "pay": "$266K \u2013 $295K \u2022 Offers Equity",
    "tools": [],
    "entry": false,
-   "score": 33
+   "score": 28
   },
   {
    "id": "1a08dc179f76",
@@ -1168,7 +1263,7 @@
    "pay": "$180K \u2013 $200K \u2022 Offers Equity",
    "tools": [],
    "entry": false,
-   "score": 33
+   "score": 28
   },
   {
    "id": "d4e8e3d26780",
@@ -1187,7 +1282,7 @@
    "pay": "$108K \u2013 $120K \u2022 Offers Equity",
    "tools": [],
    "entry": true,
-   "score": 33
+   "score": 28
   },
   {
    "id": "c86aa9cb8eae",
@@ -1206,7 +1301,7 @@
    "pay": "$171K \u2013 $190K \u2022 Offers Equity",
    "tools": [],
    "entry": true,
-   "score": 33
+   "score": 28
   },
   {
    "id": "6b9976c40751",
@@ -1228,7 +1323,7 @@
     "Salesforce"
    ],
    "entry": false,
-   "score": 33
+   "score": 28
   },
   {
    "id": "12f958e5df40",
@@ -1340,7 +1435,7 @@
    "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/GEORGIA---VIRTUAL---GA01/Operations-Business-Analyst--Rental-Recovery_Req197446-1",
    "ats": "workday",
    "posted": "2026-11-02",
-   "posted_text": "Posted 25 Days Ago",
+   "posted_text": "Posted 26 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": 5,
    "pay": "$65,000",
@@ -1422,7 +1517,7 @@
    "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/PENNANT-PARK-ATLANTA---9141/Operations-Business-Analyst_Req198274-1",
    "ats": "workday",
    "posted": "2026-11-09",
-   "posted_text": "Posted 18 Days Ago",
+   "posted_text": "Posted 19 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": 1,
    "pay": null,
@@ -1460,7 +1555,7 @@
    "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA/Brokerage-Registered-Client-Service-Associate_R0121239",
    "ats": "workday",
    "posted": "2026-11-03",
-   "posted_text": "Posted 24 Days Ago",
+   "posted_text": "Posted 25 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": 3,
    "pay": null,
@@ -1481,7 +1576,7 @@
    "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA/Deposit-Pricing-Analyst_R0121010",
    "ats": "workday",
    "posted": "2026-11-16",
-   "posted_text": "Posted 11 Days Ago",
+   "posted_text": "Posted 12 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": 2,
    "pay": null,
@@ -1502,7 +1597,7 @@
    "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA/Fraud-Specialist-I_R0121104",
    "ats": "workday",
    "posted": "2026-11-12",
-   "posted_text": "Posted 15 Days Ago",
+   "posted_text": "Posted 16 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": 1,
    "pay": null,
@@ -1521,7 +1616,7 @@
    "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA/WCD-Corporate-and-Leverage-Finance-Associate_R0120899",
    "ats": "workday",
    "posted": "2026-10-30",
-   "posted_text": "Posted 28 Days Ago",
+   "posted_text": "Posted 29 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": 6,
    "pay": null,
@@ -1546,7 +1641,7 @@
    "pay": "$230K \u2013 $250K \u2022 Offers Equity \u2022 OTE 80/20",
    "tools": [],
    "entry": false,
-   "score": 23
+   "score": 18
   },
   {
    "id": "97affe55db41",
@@ -1565,7 +1660,7 @@
    "pay": "$230K \u2013 $250K \u2022 Offers Equity \u2022 OTE 80/20",
    "tools": [],
    "entry": false,
-   "score": 23
+   "score": 18
   },
   {
    "id": "19f881f81bee",
@@ -1599,7 +1694,7 @@
    "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Product-Support-Specialist_Req199465",
    "ats": "workday",
    "posted": "2026-11-18",
-   "posted_text": "Posted 9 Days Ago",
+   "posted_text": "Posted 10 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": 1,
    "pay": "$50,000",

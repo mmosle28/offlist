@@ -19,8 +19,8 @@
  },
  "Agent So Fearth": {
   "first": "2026-11-27",
-  "found": false,
-  "last_try": "2000-01-01",
+  "found": true,
+  "last_try": "2026-11-28",
   "slugs": [
    "agentsofearth",
    "agent-so-fearth",
@@ -43,6 +43,16 @@
   "last_try": "2026-11-27",
   "slugs": [
    "deloitte"
+  ]
+ },
+ "Entertainment Travel Associates": {
+  "first": "2026-11-28",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "entertainmenttravelassociates",
+   "entertainment-travel-associates",
+   "entertainment"
   ]
  },
  "Evidence Based Associates": {
@@ -71,6 +81,16 @@
   "last_try": "2026-11-25",
   "slugs": [
    "foxfruit"
+  ]
+ },
+ "Greenberg Traurig LLP": {
+  "first": "2026-11-28",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "greenbergtraurigllp",
+   "greenberg-traurig-llp",
+   "greenberg"
   ]
  },
  "Guidehouse": {
@@ -132,7 +152,7 @@
  "Modalways": {
   "first": "2026-11-27",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-11-28",
   "slugs": [
    "modalways"
   ]
@@ -200,7 +220,7 @@
  "Scan.com": {
   "first": "2026-11-22",
   "found": true,
-  "last_try": "2026-11-27",
+  "last_try": "2026-11-28",
   "slugs": [
    "scancom",
    "scan-com",
@@ -216,6 +236,16 @@
    "southern-national-roofing"
   ]
  },
+ "Stratford Davis": {
+  "first": "2026-11-28",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "stratforddavis",
+   "stratford-davis",
+   "stratford"
+  ]
+ },
  "The Mortgage Dealer": {
   "first": "2026-11-22",
   "found": false,
@@ -224,6 +254,14 @@
    "mortgagedealer",
    "mortgage-dealer",
    "mortgage"
+  ]
+ },
+ "The Piedmont Group": {
+  "first": "2026-11-28",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "piedmont"
   ]
  },
  "Tidal Wave Management": {
