@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:20Z",
+ "updated": "2026-11-29T18:48Z",
  "companies": [
   {
    "name": "Bakkt",
@@ -39,6 +39,34 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: cardlytics, cardlyticsinc)",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Entertainment Travel Associates",
+   "ats": "guess",
+   "key": [
+    "entertainmenttravelassociates",
+    "entertainment-travel-associates",
+    "entertainment"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: entertainmenttravelassociates, entertainment-travel-associates, entertainment)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
+   "name": "Greenberg Traurig LLP",
+   "ats": "guess",
+   "key": [
+    "greenbergtraurigllp",
+    "greenberg-traurig-llp",
+    "greenberg"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: greenbergtraurigllp, greenberg-traurig-llp, greenberg)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -89,18 +117,6 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: mailchimp)",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Modalways",
-   "ats": "guess",
-   "key": [
-    "modalways"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: modalways)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -221,6 +237,20 @@
    "matched": 0
   },
   {
+   "name": "Stratford Davis",
+   "ats": "guess",
+   "key": [
+    "stratforddavis",
+    "stratford-davis",
+    "stratford"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: stratforddavis, stratford-davis, stratford)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Terminus",
    "ats": "guess",
    "key": [
@@ -242,6 +272,18 @@
    "fetched": 0,
    "error": "HTTP 404",
    "feed": true,
+   "matched": 0
+  },
+  {
+   "name": "The Piedmont Group",
+   "ats": "guess",
+   "key": [
+    "piedmont"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: piedmont)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -357,10 +399,10 @@
    "ats": "adzuna",
    "key": null,
    "ok": true,
-   "fetched": 211,
+   "fetched": 208,
    "error": null,
    "feed": true,
-   "matched": 32
+   "matched": 29
   },
   {
    "name": "Agent So Fearth",
@@ -427,7 +469,7 @@
    "ats": "greenhouse",
    "key": "brex",
    "ok": true,
-   "fetched": 266,
+   "fetched": 262,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -457,7 +499,7 @@
    "ats": "workday",
    "key": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers",
    "ok": true,
-   "fetched": 146,
+   "fetched": 134,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -477,7 +519,7 @@
    "ats": "workday",
    "key": "https://elevancehealth.wd1.myworkdayjobs.com/ANT",
    "ok": true,
-   "fetched": 157,
+   "fetched": 162,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -487,7 +529,7 @@
    "ats": "workday",
    "key": "https://equifax.wd5.myworkdayjobs.com/External",
    "ok": true,
-   "fetched": 167,
+   "fetched": 161,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -547,7 +589,7 @@
    "ats": "workday",
    "key": "https://tsys.wd1.myworkdayjobs.com/TSYS",
    "ok": true,
-   "fetched": 324,
+   "fetched": 320,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -627,7 +669,7 @@
    "ats": "greenhouse",
    "key": "hubspotjobs",
    "ok": true,
-   "fetched": 141,
+   "fetched": 140,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -717,7 +759,7 @@
    "ats": "ashby",
    "key": "openai",
    "ok": true,
-   "fetched": 876,
+   "fetched": 877,
    "error": null,
    "discovered": false,
    "matched": 10
@@ -727,7 +769,7 @@
    "ats": "greenhouse",
    "key": "pindropsecurity",
    "ok": true,
-   "fetched": 21,
+   "fetched": 20,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -767,7 +809,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 297,
+   "fetched": 310,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -827,7 +869,7 @@
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 298,
+   "fetched": 296,
    "error": null,
    "discovered": false,
    "matched": 0
