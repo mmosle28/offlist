@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:37Z",
+ "updated": "2026-11-30T14:41Z",
  "companies": [
   {
    "name": "Bakkt",
@@ -38,16 +38,6 @@
    "ok": false,
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: cardlytics, cardlyticsinc)",
-   "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Cox Enterprises",
-   "ats": "jibe",
-   "key": "https://jobs.coxenterprises.com",
-   "ok": false,
-   "fetched": 0,
-   "error": "HTTP 404",
    "discovered": false,
    "matched": 0
   },
@@ -252,6 +242,18 @@
    "discovered": false,
    "manual": true,
    "url": "https://www.governmentjobs.com/careers/atlantaregional",
+   "matched": 0
+  },
+  {
+   "name": "Cox Enterprises",
+   "ats": "manual",
+   "key": "https://jobs.coxenterprises.com/",
+   "ok": false,
+   "fetched": 0,
+   "error": null,
+   "discovered": false,
+   "manual": true,
+   "url": "https://jobs.coxenterprises.com/",
    "matched": 0
   },
   {
@@ -525,7 +527,7 @@
    "ats": "workday",
    "key": "https://genpt.wd1.myworkdayjobs.com/Careers",
    "ok": true,
-   "fetched": 462,
+   "fetched": 463,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -735,7 +737,7 @@
    "ats": "oracle",
    "key": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch",
    "ok": true,
-   "fetched": 560,
+   "fetched": 559,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -785,7 +787,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 314,
+   "fetched": 311,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -835,7 +837,7 @@
    "ats": "workday",
    "key": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot",
    "ok": true,
-   "fetched": 637,
+   "fetched": 636,
    "error": null,
    "discovered": false,
    "matched": 9
