@@ -232,3 +232,77 @@ class TestDiscovery(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestMoreSystems(unittest.TestCase):
+    """iCIMS, SuccessFactors, Oracle and Jibe careers sites."""
+
+    def test_detect_new_links(self):
+        d = sources.detect_from_url
+        self.assertEqual(d("https://careers-acme.icims.com/jobs/search?ss=1")[0], "icims")
+        self.assertEqual(d("https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/requisitions")[0], "oracle")
+        self.assertEqual(d("https://acme.jobs2web.com/search/?q=")[0], "successfactors")
+        self.assertEqual(d("https://jobs.newellbrands.com/job/Atlanta-Procurement-Analyst-Geor/1413934300/")[0], "successfactors")
+        self.assertEqual(d("https://www.acme.com/careers")[0], None)
+
+    def test_icims(self):
+        page = '''<div class="row"><div class="title">
+          <a href="https://careers-acme.icims.com/jobs/1234/business-analyst/job?in_iframe=1" class="iCIMS_Anchor" title="1234 - Business Analyst">
+          <span class="sr-only field-label">Title</span><h3>Business Analyst</h3></a></div>
+          <div class="header left"><span class="sr-only field-label">Job Locations</span>
+          <span>US-GA-Atlanta</span></div>
+          <a href="https://careers-acme.icims.com/jobs/1234/business-analyst/job?mode=apply">Apply</a></div>
+          <div class="row"><a href="https://careers-acme.icims.com/jobs/99/ops-coordinator/job?in_iframe=1" title="99 - Ops Coordinator">
+          <h3>Ops Coordinator</h3></a><span class="field-label">Job Locations</span> <span>US-Remote</span></div>'''
+        jobs = sources.parse_icims(page, "https://careers-acme.icims.com")
+        self.assertEqual([j["title"] for j in jobs], ["Business Analyst", "Ops Coordinator"])
+        self.assertEqual(jobs[0]["location"], "US-GA-Atlanta")
+        self.assertEqual(jobs[0]["url"], "https://careers-acme.icims.com/jobs/1234/business-analyst/job")
+        self.assertTrue(jobs[1]["remote"])
+
+    def test_successfactors(self):
+        page = '''<table><tr class="data-row"><td class="colTitle"><span class="jobTitle hidden-phone">
+          <a href="/job/Atlanta-Procurement-Analyst-Geor/1413934300/" class="jobTitle-link">Procurement Analyst</a></span>
+          <div class="visible-phone"><a href="/job/Atlanta-Procurement-Analyst-Geor/1413934300/" class="jobTitle-link">Procurement Analyst</a></div></td>
+          <td class="colLocation"><span class="jobLocation">Atlanta, GA, US</span></td>
+          <td class="colDate"><span class="jobDate">Nov 20, 2026</span></td></tr>
+          <tr class="data-row"><td><a href="/job/Remote-Data-Analyst/1400000001/" class="jobTitle-link">Data Analyst</a>
+          <span class="jobLocation">Remote, US</span></td></tr></table>'''
+        jobs = sources.parse_successfactors(page, "https://jobs.newellbrands.com")
+        self.assertEqual([j["title"] for j in jobs], ["Procurement Analyst", "Data Analyst"])
+        self.assertEqual(jobs[0]["location"], "Atlanta, GA, US")
+        self.assertEqual(jobs[0]["url"], "https://jobs.newellbrands.com/job/Atlanta-Procurement-Analyst-Geor/1413934300/")
+        self.assertEqual(jobs[0]["posted_text"], "Nov 20, 2026")
+
+    def test_page_structured_data(self):
+        page = '''<html><script type="application/ld+json">{"@context":"https://schema.org","@type":"JobPosting",
+          "title":"Analyst","datePosted":"2026-11-20","description":"&lt;p&gt;Entry level. No experience required.&lt;/p&gt;"}</script></html>'''
+        ld = sources.job_posting_ld(page)
+        self.assertEqual(ld["datePosted"], "2026-11-20")
+        self.assertIn("No experience required", html_to_text(ld["description"]))
+
+    def test_oracle(self):
+        payload = {"items": [{"TotalJobsCount": 1, "requisitionList": [{
+            "Id": "555", "Title": "Junior Analyst", "PrimaryLocation": "Atlanta, GA, United States",
+            "PostedDate": "2026-11-21", "ShortDescriptionStr": "<p>Great role</p>", "WorkplaceType": "Hybrid"}]}]}
+        host = "https://eeho.fa.us2.oraclecloud.com"
+        jobs = sources.parse_oracle(payload, host, "CX_1")
+        self.assertEqual(jobs[0]["title"], "Junior Analyst")
+        self.assertEqual(jobs[0]["url"], host + "/hcmUI/CandidateExperience/en/sites/CX_1/job/555")
+        self.assertEqual(jobs[0]["posted"], "2026-11-21")
+        self.assertIn("Id=%22555%22,siteNumber=CX_1", jobs[0]["_detail"])
+
+    def test_jibe(self):
+        payload = {"totalCount": 1, "jobs": [{"data": {
+            "title": "Operations Analyst", "full_location": "Atlanta, GA", "slug": "4321",
+            "posted_date": "2026-11-22T00:00:00+0000", "description": "<b>No experience needed</b>"}}]}
+        jobs = sources.parse_jibe(payload, "https://careers.acme.com")
+        self.assertEqual(jobs[0]["url"], "https://careers.acme.com/jobs/4321")
+        self.assertEqual(jobs[0]["posted"], "2026-11-22")
+        self.assertEqual(jobs[0]["description"], "No experience needed")
+
+    def test_config_keys_resolve(self):
+        e = {"name": "Acme", "successfactors": "https://jobs.acme.com"}
+        self.assertEqual(runner.resolve(e, {}), ("successfactors", "https://jobs.acme.com"))
+        e = {"name": "Acme", "jibe": "https://careers.acme.com"}
+        self.assertEqual(runner.resolve(e, {})[0], "jibe")

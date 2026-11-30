@@ -54,7 +54,7 @@ def resolve(entry, cache):
     """Return (ats, key) for a company entry, or (None, reason)."""
     if entry.get("manual"):
         return "manual", entry["manual"]
-    for ats in sources.FETCHERS:
+    for ats in list(sources.FETCHERS) + list(sources.LINK_FETCHERS):
         if entry.get(ats):
             return ats, entry[ats]
     if entry.get("url"):
@@ -82,7 +82,7 @@ def fetch_company(entry, cache, search_terms):
         return status, []
     try:
         if ats == "guess":
-            last = "not found on Greenhouse, Lever, Ashby or SmartRecruiters"
+            last = "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS"
             slugs = key if isinstance(key, list) else [key]
             jobs, found = [], False
             for slug in slugs:
@@ -98,11 +98,22 @@ def fetch_company(entry, cache, search_terms):
                         break
                 if found:
                     break
+            for slug in ([] if found else slugs):
+                board = f"https://careers-{slug}.icims.com"
+                try:
+                    jobs = sources.fetch_icims(board, search_terms, max_pages=1)
+                except sources.FetchError:
+                    continue
+                if jobs:
+                    cache[name] = {"ats": "icims", "key": board}
+                    status.update(ats="icims", key=board)
+                    found = True
+                    break
             if not found:
                 status["error"] = last + " (tried: " + ", ".join(slugs) + ")"
                 return status, []
-        elif ats == "workday":
-            jobs = sources.fetch_workday(key, search_terms)
+        elif ats in sources.LINK_FETCHERS:
+            jobs = sources.LINK_FETCHERS[ats](key, search_terms)
         else:
             jobs = sources.FETCHERS[ats](key)
     except sources.FetchError as e:
@@ -127,6 +138,11 @@ def enrich(job):
             job["posted"] = job.get("posted") or start
         elif job["ats"] == "smartrecruiters":
             job["description"] = sources.smartrecruiters_detail(job)
+        elif job["ats"] in ("icims", "successfactors"):
+            job["description"], posted = sources.page_detail(job)
+            job["posted"] = job.get("posted") or posted
+        elif job["ats"] == "oracle":
+            job["description"] = sources.oracle_detail(job)
     except Exception:
         pass
     return job

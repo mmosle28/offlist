@@ -8,7 +8,7 @@ offlist does three things about that:
 
 1. **Names the hidden roles.** A plain-English guide to job families an IS or business grad fits, what each job actually is, and the titles to search for.
 2. **Discovers employers.** Every morning it searches job feeds that span thousands of employers (The Muse, and Adzuna when a key is set) for entry level roles around Atlanta. Any company it finds there gets added to the watch list, so the list of careers sites grows on its own.
-3. **Finds them at the source.** Every morning a GitHub Action reads the public job feeds behind company careers pages (Greenhouse, Lever, Ashby, SmartRecruiters and Workday), keeps only those role families in metro Atlanta, Augusta, Georgia or remote, drops senior titles, and flags postings that ask for 3+ years of experience. Results publish to a phone-friendly site on GitHub Pages.
+3. **Finds them at the source.** Every morning a GitHub Action reads the public job feeds behind company careers pages (Greenhouse, Lever, Ashby, SmartRecruiters, Workday, iCIMS, SAP SuccessFactors and Oracle), keeps only those role families in metro Atlanta, Augusta, Georgia or remote, drops senior titles, and flags postings that ask for 3+ years of experience. Results publish to a phone-friendly site on GitHub Pages.
 
 ## How it works
 

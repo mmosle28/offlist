@@ -2,11 +2,16 @@
 #
 # Add a company with ONE of these:
 #   url:    paste the company's careers page link. Works for Greenhouse, Lever, Ashby,
-#           SmartRecruiters and Workday links (myworkdayjobs.com). Easiest option.
+#           SmartRecruiters, Workday (myworkdayjobs.com), iCIMS (icims.com) and
+#           Oracle (oraclecloud.com) links. Easiest option.
 #   guess:  a short name, or a list of names to try, e.g. [flocksafety, flock].
-#           offlist tries each on Greenhouse, Lever, Ashby and SmartRecruiters and
-#           remembers whichever works.
+#           offlist tries each on Greenhouse, Lever, Ashby, SmartRecruiters and iCIMS
+#           and remembers whichever works.
 #   greenhouse / lever / ashby / smartrecruiters: the board name, if you know it.
+#   successfactors: the careers site address for SAP SuccessFactors sites, which often
+#           sit on the company's own domain (job links look like /job/City-Title/1234567/).
+#   jibe:   the careers site address for sites whose job links look like /jobs/1234
+#           or /en/jobs/r123/ (they load jobs from /api/jobs).
 #   manual: a careers link for a company whose system offlist can't read yet.
 #           It shows on the site's Companies tab as a link to check by hand.
 #
@@ -87,7 +92,7 @@ companies:
 
   # Big Atlanta employers on systems offlist can't read yet: check these by hand
   - {name: Delta Air Lines, manual: "https://www.delta.com/us/en/careers/overview"}
-  - {name: Cox Enterprises, manual: "https://jobs.coxenterprises.com/"}
+  - {name: Cox Enterprises, jibe: "https://jobs.coxenterprises.com"}
   - {name: Atlanta Regional Commission, manual: "https://www.governmentjobs.com/careers/atlantaregional"}
   - {name: Southern Company / Georgia Power, manual: "https://southerncompany.jobs/"}
   - {name: NCR Voyix, manual: "https://www.ncrvoyix.com/careers"}
@@ -95,3 +100,8 @@ companies:
   - {name: Sage, manual: "https://www.sage.com/en-us/company/careers/job-search/"}
   - {name: HD Supply, manual: "https://hdsupply.jobs/"}
   - {name: UPS, manual: "https://www.jobs-ups.com/"}
+
+  # Brands behind everyday products
+  - {name: Newell Brands, successfactors: "https://jobs.newellbrands.com"}   # Elmer's, Sharpie, Expo, Yankee Candle, Graco
+  - {name: Oracle, url: "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch"}
+  - {name: Yamaha Motor, manual: "https://careers.yamaha-motor.com/"}   # US headquarters moving to Kennesaw through 2028
