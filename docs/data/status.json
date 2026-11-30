@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:48Z",
+ "updated": "2026-11-30T14:37Z",
  "companies": [
   {
    "name": "Bakkt",
@@ -11,7 +11,7 @@
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: bakkt, bakktholdings, bakktinc)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: bakkt, bakktholdings, bakktinc)",
    "discovered": false,
    "matched": 0
   },
@@ -24,7 +24,7 @@
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: bitpay, bitpayinc)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: bitpay, bitpayinc)",
    "discovered": false,
    "matched": 0
   },
@@ -37,36 +37,18 @@
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: cardlytics, cardlyticsinc)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: cardlytics, cardlyticsinc)",
    "discovered": false,
    "matched": 0
   },
   {
-   "name": "Entertainment Travel Associates",
-   "ats": "guess",
-   "key": [
-    "entertainmenttravelassociates",
-    "entertainment-travel-associates",
-    "entertainment"
-   ],
+   "name": "Cox Enterprises",
+   "ats": "jibe",
+   "key": "https://jobs.coxenterprises.com",
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: entertainmenttravelassociates, entertainment-travel-associates, entertainment)",
-   "discovered": true,
-   "matched": 0
-  },
-  {
-   "name": "Greenberg Traurig LLP",
-   "ats": "guess",
-   "key": [
-    "greenbergtraurigllp",
-    "greenberg-traurig-llp",
-    "greenberg"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: greenbergtraurigllp, greenberg-traurig-llp, greenberg)",
-   "discovered": true,
+   "error": "HTTP 404",
+   "discovered": false,
    "matched": 0
   },
   {
@@ -77,7 +59,7 @@
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: hebbia)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: hebbia)",
    "discovered": false,
    "matched": 0
   },
@@ -90,7 +72,7 @@
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: ingeniousmed, ingenious-med)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: ingeniousmed, ingenious-med)",
    "discovered": false,
    "matched": 0
   },
@@ -103,7 +85,7 @@
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: insightsoftware, insight-software)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: insightsoftware, insight-software)",
    "discovered": false,
    "matched": 0
   },
@@ -115,7 +97,7 @@
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: mailchimp)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: mailchimp)",
    "discovered": false,
    "matched": 0
   },
@@ -128,7 +110,7 @@
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: parkmobile, parkmobilellc)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: parkmobile, parkmobilellc)",
    "discovered": false,
    "matched": 0
   },
@@ -141,7 +123,7 @@
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: patientco, patient-co)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: patientco, patient-co)",
    "discovered": false,
    "matched": 0
   },
@@ -154,7 +136,7 @@
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: rently, rentlyinc)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: rently, rentlyinc)",
    "discovered": false,
    "matched": 0
   },
@@ -166,7 +148,7 @@
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: rippling)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: rippling)",
    "discovered": false,
    "matched": 0
   },
@@ -179,7 +161,7 @@
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: roadsync, road-sync)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: roadsync, road-sync)",
    "discovered": false,
    "matched": 0
   },
@@ -193,7 +175,7 @@
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: rubicon, rubicontechnologies, rubiconglobal)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: rubicon, rubicontechnologies, rubiconglobal)",
    "discovered": false,
    "matched": 0
   },
@@ -205,7 +187,7 @@
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: secureworks)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: secureworks)",
    "discovered": false,
    "matched": 0
   },
@@ -218,7 +200,7 @@
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: sharecare, sharecareinc)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: sharecare, sharecareinc)",
    "discovered": false,
    "matched": 0
   },
@@ -232,22 +214,8 @@
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: stord, stordinc, stord-inc)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: stord, stordinc, stord-inc)",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Stratford Davis",
-   "ats": "guess",
-   "key": [
-    "stratforddavis",
-    "stratford-davis",
-    "stratford"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: stratforddavis, stratford-davis, stratford)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -260,7 +228,7 @@
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: terminus, terminusplatform, terminussoftware)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: terminus, terminusplatform, terminussoftware)",
    "discovered": false,
    "matched": 0
   },
@@ -275,18 +243,6 @@
    "matched": 0
   },
   {
-   "name": "The Piedmont Group",
-   "ats": "guess",
-   "key": [
-    "piedmont"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby or SmartRecruiters (tried: piedmont)",
-   "discovered": true,
-   "matched": 0
-  },
-  {
    "name": "Atlanta Regional Commission",
    "ats": "manual",
    "key": "https://www.governmentjobs.com/careers/atlantaregional",
@@ -296,18 +252,6 @@
    "discovered": false,
    "manual": true,
    "url": "https://www.governmentjobs.com/careers/atlantaregional",
-   "matched": 0
-  },
-  {
-   "name": "Cox Enterprises",
-   "ats": "manual",
-   "key": "https://jobs.coxenterprises.com/",
-   "ok": false,
-   "fetched": 0,
-   "error": null,
-   "discovered": false,
-   "manual": true,
-   "url": "https://jobs.coxenterprises.com/",
    "matched": 0
   },
   {
@@ -395,6 +339,18 @@
    "matched": 0
   },
   {
+   "name": "Yamaha Motor",
+   "ats": "manual",
+   "key": "https://careers.yamaha-motor.com/",
+   "ok": false,
+   "fetched": 0,
+   "error": null,
+   "discovered": false,
+   "manual": true,
+   "url": "https://careers.yamaha-motor.com/",
+   "matched": 0
+  },
+  {
    "name": "Adzuna (search)",
    "ats": "adzuna",
    "key": null,
@@ -429,7 +385,7 @@
    "ats": "greenhouse",
    "key": "anthropic",
    "ok": true,
-   "fetched": 634,
+   "fetched": 627,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -449,7 +405,7 @@
    "ats": "greenhouse",
    "key": "bandwidth",
    "ok": true,
-   "fetched": 30,
+   "fetched": 29,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -489,7 +445,7 @@
    "ats": "greenhouse",
    "key": "carvana",
    "ok": true,
-   "fetched": 1552,
+   "fetched": 1550,
    "error": null,
    "discovered": false,
    "matched": 5
@@ -499,10 +455,10 @@
    "ats": "workday",
    "key": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers",
    "ok": true,
-   "fetched": 134,
+   "fetched": 131,
    "error": null,
    "discovered": false,
-   "matched": 0
+   "matched": 1
   },
   {
    "name": "Decagon",
@@ -519,7 +475,7 @@
    "ats": "workday",
    "key": "https://elevancehealth.wd1.myworkdayjobs.com/ANT",
    "ok": true,
-   "fetched": 162,
+   "fetched": 143,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -569,7 +525,7 @@
    "ats": "workday",
    "key": "https://genpt.wd1.myworkdayjobs.com/Careers",
    "ok": true,
-   "fetched": 476,
+   "fetched": 462,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -579,7 +535,7 @@
    "ats": "greenhouse",
    "key": "gleanwork",
    "ok": true,
-   "fetched": 121,
+   "fetched": 120,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -589,7 +545,7 @@
    "ats": "workday",
    "key": "https://tsys.wd1.myworkdayjobs.com/TSYS",
    "ok": true,
-   "fetched": 320,
+   "fetched": 322,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -619,7 +575,7 @@
    "ats": "greenhouse",
    "key": "gusto",
    "ok": true,
-   "fetched": 85,
+   "fetched": 86,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -629,7 +585,7 @@
    "ats": "ashby",
    "key": "hcompany",
    "ok": true,
-   "fetched": 27,
+   "fetched": 26,
    "error": null,
    "discovered": false,
    "matched": 3
@@ -649,7 +605,7 @@
    "ats": "ashby",
    "key": "harvey",
    "ok": true,
-   "fetched": 387,
+   "fetched": 384,
    "error": null,
    "discovered": false,
    "matched": 8
@@ -659,7 +615,7 @@
    "ats": "ashby",
    "key": "homebound",
    "ok": true,
-   "fetched": 8,
+   "fetched": 7,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -669,17 +625,17 @@
    "ats": "greenhouse",
    "key": "hubspotjobs",
    "ok": true,
-   "fetched": 140,
+   "fetched": 135,
    "error": null,
    "discovered": false,
-   "matched": 1
+   "matched": 0
   },
   {
    "name": "Kaseya",
    "ats": "greenhouse",
    "key": "kaseya",
    "ok": true,
-   "fetched": 87,
+   "fetched": 86,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -709,7 +665,7 @@
    "ats": "workday",
    "key": "https://manh.wd5.myworkdayjobs.com/External",
    "ok": true,
-   "fetched": 38,
+   "fetched": 36,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -720,6 +676,16 @@
    "key": "moment",
    "ok": true,
    "fetched": 13,
+   "error": null,
+   "discovered": false,
+   "matched": 1
+  },
+  {
+   "name": "Newell Brands",
+   "ats": "successfactors",
+   "key": "https://jobs.newellbrands.com",
+   "ok": true,
+   "fetched": 420,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -749,7 +715,7 @@
    "ats": "greenhouse",
    "key": "onetrust",
    "ok": true,
-   "fetched": 87,
+   "fetched": 89,
    "error": null,
    "discovered": false,
    "matched": 3
@@ -759,17 +725,27 @@
    "ats": "ashby",
    "key": "openai",
    "ok": true,
-   "fetched": 877,
+   "fetched": 873,
    "error": null,
    "discovered": false,
    "matched": 10
+  },
+  {
+   "name": "Oracle",
+   "ats": "oracle",
+   "key": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch",
+   "ok": true,
+   "fetched": 560,
+   "error": null,
+   "discovered": false,
+   "matched": 0
   },
   {
    "name": "Pindrop",
    "ats": "greenhouse",
    "key": "pindropsecurity",
    "ok": true,
-   "fetched": 20,
+   "fetched": 19,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -779,7 +755,7 @@
    "ats": "greenhouse",
    "key": "prizepicks",
    "ok": true,
-   "fetched": 29,
+   "fetched": 27,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -799,7 +775,7 @@
    "ats": "greenhouse",
    "key": "salesloft",
    "ok": true,
-   "fetched": 24,
+   "fetched": 23,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -809,7 +785,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 310,
+   "fetched": 314,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -859,7 +835,7 @@
    "ats": "workday",
    "key": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot",
    "ok": true,
-   "fetched": 638,
+   "fetched": 637,
    "error": null,
    "discovered": false,
    "matched": 9
@@ -869,7 +845,7 @@
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 296,
+   "fetched": 295,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -879,7 +855,7 @@
    "ats": "workday",
    "key": "https://truist.wd1.myworkdayjobs.com/Careers",
    "ok": true,
-   "fetched": 563,
+   "fetched": 556,
    "error": null,
    "discovered": false,
    "matched": 8
@@ -909,7 +885,7 @@
    "ats": "ashby",
    "key": "n8n",
    "ok": true,
-   "fetched": 77,
+   "fetched": 79,
    "error": null,
    "discovered": false,
    "matched": 2

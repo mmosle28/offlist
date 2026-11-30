@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T18:48Z",
+ "updated": "2026-11-30T14:37Z",
  "jobs": [
   {
    "id": "ffdfae039058",
@@ -20,26 +20,7 @@
     "Python"
    ],
    "entry": true,
-   "score": 93
-  },
-  {
-   "id": "7262ef311462",
-   "title": "Jr. Data Analyst",
-   "company": "Pronghorn Initiative Holdings LLC",
-   "family": "analyst",
-   "region": "atl",
-   "location": "Alpharetta, Fulton County",
-   "remote": false,
-   "url": "https://www.adzuna.com/details/5979064319?utm_medium=api&utm_source=103db4b0",
-   "ats": "adzuna",
-   "posted": "2026-11-25",
-   "posted_text": null,
-   "first_seen": "2026-11-26",
-   "min_years": null,
-   "pay": "$50,000",
-   "tools": [],
-   "entry": true,
-   "score": 83
+   "score": 88
   },
   {
    "id": "a10fe21e9fd4",
@@ -61,42 +42,23 @@
    "score": 80
   },
   {
-   "id": "fe7a0619cec8",
-   "title": "Data Analyst - Local f2f interview Junior level",
-   "company": "Nexiva Inc",
+   "id": "7262ef311462",
+   "title": "Jr. Data Analyst",
+   "company": "Pronghorn Initiative Holdings LLC",
    "family": "analyst",
    "region": "atl",
    "location": "Alpharetta, Fulton County",
    "remote": false,
-   "url": "https://www.adzuna.com/details/5979040255?utm_medium=api&utm_source=103db4b0",
+   "url": "https://www.adzuna.com/details/5979064319?utm_medium=api&utm_source=103db4b0",
    "ats": "adzuna",
    "posted": "2026-11-25",
    "posted_text": null,
    "first_seen": "2026-11-26",
    "min_years": null,
-   "pay": null,
+   "pay": "$50,000",
    "tools": [],
    "entry": true,
-   "score": 80
-  },
-  {
-   "id": "e9923d5a16d8",
-   "title": "Market Operations Leadership Development Program - New Graduate",
-   "company": "Carvana",
-   "family": "programs",
-   "region": "atl",
-   "location": "Atlanta, GA",
-   "remote": false,
-   "url": "https://www.carvana.com/careers/apply?gh_jid=8348311",
-   "ats": "greenhouse",
-   "posted": "2026-11-03",
-   "posted_text": null,
-   "first_seen": "2026-11-22",
-   "min_years": null,
-   "pay": null,
-   "tools": [],
-   "entry": true,
-   "score": 80
+   "score": 78
   },
   {
    "id": "b0a971cefa7d",
@@ -118,23 +80,42 @@
    "score": 78
   },
   {
-   "id": "786c18c592d5",
-   "title": "Junior Data Analyst",
-   "company": "Tidal Wave Management",
+   "id": "fe7a0619cec8",
+   "title": "Data Analyst - Local f2f interview Junior level",
+   "company": "Nexiva Inc",
    "family": "analyst",
    "region": "atl",
-   "location": "Peachtree Corners, Gwinnett County",
+   "location": "Alpharetta, Fulton County",
    "remote": false,
-   "url": "https://www.adzuna.com/details/5962908482?utm_medium=api&utm_source=103db4b0",
+   "url": "https://www.adzuna.com/details/5979040255?utm_medium=api&utm_source=103db4b0",
    "ats": "adzuna",
-   "posted": "2026-11-12",
+   "posted": "2026-11-25",
+   "posted_text": null,
+   "first_seen": "2026-11-26",
+   "min_years": null,
+   "pay": null,
+   "tools": [],
+   "entry": true,
+   "score": 75
+  },
+  {
+   "id": "e9923d5a16d8",
+   "title": "Market Operations Leadership Development Program - New Graduate",
+   "company": "Carvana",
+   "family": "programs",
+   "region": "atl",
+   "location": "Atlanta, GA",
+   "remote": false,
+   "url": "https://www.carvana.com/careers/apply?gh_jid=8348311",
+   "ats": "greenhouse",
+   "posted": "2026-11-03",
    "posted_text": null,
    "first_seen": "2026-11-22",
    "min_years": null,
-   "pay": "$65,000 - $75,000",
+   "pay": null,
    "tools": [],
    "entry": true,
-   "score": 78
+   "score": 75
   },
   {
    "id": "7d21a0fa8bef",
@@ -275,83 +256,22 @@
    "score": 73
   },
   {
-   "id": "72c07f35fb7b",
-   "title": "Business Intelligence Analyst - Game Ops",
-   "company": "PrizePicks",
+   "id": "786c18c592d5",
+   "title": "Junior Data Analyst",
+   "company": "Tidal Wave Management",
    "family": "analyst",
    "region": "atl",
-   "location": "Atlanta, GA preferred, Remote",
-   "remote": true,
-   "url": "http://prizepicks.com/position?gh_jid=7826517003",
-   "ats": "greenhouse",
-   "posted": "2026-08-07",
-   "posted_text": null,
-   "first_seen": "2026-11-22",
-   "min_years": null,
-   "pay": "$80,000 to $110,000",
-   "tools": [
-    "SQL",
-    "Python",
-    "Tableau"
-   ],
-   "entry": false,
-   "score": 73
-  },
-  {
-   "id": "885a9acdc830",
-   "title": "People Tech Business Systems Analyst",
-   "company": "Gusto",
-   "family": "systems",
-   "region": "atl",
-   "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid",
+   "location": "Peachtree Corners, Gwinnett County",
    "remote": false,
-   "url": "https://job-boards.greenhouse.io/gusto/jobs/8257482",
-   "ats": "greenhouse",
-   "posted": "2026-11-04",
+   "url": "https://www.adzuna.com/details/5962908482?utm_medium=api&utm_source=103db4b0",
+   "ats": "adzuna",
+   "posted": "2026-11-12",
    "posted_text": null,
    "first_seen": "2026-11-22",
    "min_years": null,
-   "pay": "$107,000/yr",
-   "tools": [],
-   "entry": false,
-   "score": 73
-  },
-  {
-   "id": "8063640993e7",
-   "title": "Accounts Receivable Associate",
-   "company": "Scan.com",
-   "family": "other",
-   "region": "atl",
-   "location": "Atlanta Office",
-   "remote": false,
-   "url": "https://jobs.ashbyhq.com/scan-com/6b3074e4-27e9-4785-add1-753f8457200d",
-   "ats": "ashby",
-   "posted": "2026-10-07",
-   "posted_text": null,
-   "first_seen": "2026-11-22",
-   "min_years": null,
-   "pay": "$60,000 - $70,000",
+   "pay": "$65,000 - $75,000",
    "tools": [],
    "entry": true,
-   "score": 73
-  },
-  {
-   "id": "5d4d0a888c89",
-   "title": "Market Implementation Specialist",
-   "company": "Scan.com",
-   "family": "implementation",
-   "region": "remote",
-   "location": "US Remote",
-   "remote": true,
-   "url": "https://jobs.ashbyhq.com/scan-com/e7f092f6-8cc6-4076-9bdb-2cefd563123b",
-   "ats": "ashby",
-   "posted": "2026-11-09",
-   "posted_text": null,
-   "first_seen": "2026-11-22",
-   "min_years": null,
-   "pay": "$80,000 - $90,000",
-   "tools": [],
-   "entry": false,
    "score": 73
   },
   {
@@ -395,6 +315,86 @@
    "score": 70
   },
   {
+   "id": "72c07f35fb7b",
+   "title": "Business Intelligence Analyst - Game Ops",
+   "company": "PrizePicks",
+   "family": "analyst",
+   "region": "atl",
+   "location": "Atlanta, GA preferred, Remote",
+   "remote": true,
+   "url": "http://prizepicks.com/position?gh_jid=7826517003",
+   "ats": "greenhouse",
+   "posted": "2026-08-07",
+   "posted_text": null,
+   "first_seen": "2026-11-22",
+   "min_years": null,
+   "pay": "$80,000 to $110,000",
+   "tools": [
+    "SQL",
+    "Python",
+    "Tableau"
+   ],
+   "entry": false,
+   "score": 68
+  },
+  {
+   "id": "885a9acdc830",
+   "title": "People Tech Business Systems Analyst",
+   "company": "Gusto",
+   "family": "systems",
+   "region": "atl",
+   "location": "Atlanta, GA - Hybrid; Denver, CO - Hybrid; New York, NY - Hybrid; San Francisco, CA - Hybrid; Scottsdale, AZ - Hybrid",
+   "remote": false,
+   "url": "https://job-boards.greenhouse.io/gusto/jobs/8257482",
+   "ats": "greenhouse",
+   "posted": "2026-11-04",
+   "posted_text": null,
+   "first_seen": "2026-11-22",
+   "min_years": null,
+   "pay": "$107,000/yr",
+   "tools": [],
+   "entry": false,
+   "score": 68
+  },
+  {
+   "id": "8063640993e7",
+   "title": "Accounts Receivable Associate",
+   "company": "Scan.com",
+   "family": "other",
+   "region": "atl",
+   "location": "Atlanta Office",
+   "remote": false,
+   "url": "https://jobs.ashbyhq.com/scan-com/6b3074e4-27e9-4785-add1-753f8457200d",
+   "ats": "ashby",
+   "posted": "2026-10-07",
+   "posted_text": null,
+   "first_seen": "2026-11-22",
+   "min_years": null,
+   "pay": "$60,000 - $70,000",
+   "tools": [],
+   "entry": true,
+   "score": 68
+  },
+  {
+   "id": "5d4d0a888c89",
+   "title": "Market Implementation Specialist",
+   "company": "Scan.com",
+   "family": "implementation",
+   "region": "remote",
+   "location": "US Remote",
+   "remote": true,
+   "url": "https://jobs.ashbyhq.com/scan-com/e7f092f6-8cc6-4076-9bdb-2cefd563123b",
+   "ats": "ashby",
+   "posted": "2026-11-09",
+   "posted_text": null,
+   "first_seen": "2026-11-22",
+   "min_years": null,
+   "pay": "$80,000 - $90,000",
+   "tools": [],
+   "entry": false,
+   "score": 68
+  },
+  {
    "id": "06f9ac3757b3",
    "title": "Logistics Associate",
    "company": "Carvana",
@@ -411,7 +411,7 @@
    "pay": null,
    "tools": [],
    "entry": true,
-   "score": 70
+   "score": 65
   },
   {
    "id": "a5c7eb751299",
@@ -424,7 +424,7 @@
    "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Logistics-Analyst--Workforce-Operations_Req198452",
    "ats": "workday",
    "posted": "2026-11-16",
-   "posted_text": "Posted 13 Days Ago",
+   "posted_text": "Posted 14 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": null,
    "pay": null,
@@ -434,7 +434,7 @@
     "Tableau"
    ],
    "entry": false,
-   "score": 70
+   "score": 65
   },
   {
    "id": "bc5ce3712ab8",
@@ -447,13 +447,13 @@
    "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Business-Analyst---Field-Capital_Req199196",
    "ats": "workday",
    "posted": "2026-11-16",
-   "posted_text": "Posted 13 Days Ago",
+   "posted_text": "Posted 14 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": null,
    "pay": null,
    "tools": [],
    "entry": false,
-   "score": 70
+   "score": 65
   },
   {
    "id": "16155a4e857b",
@@ -466,7 +466,7 @@
    "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/OPERATIONS-BUSINESS-ANALYST_Req198317-1",
    "ats": "workday",
    "posted": "2026-11-17",
-   "posted_text": "Posted 12 Days Ago",
+   "posted_text": "Posted 13 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": null,
    "pay": null,
@@ -477,7 +477,7 @@
     "Power BI"
    ],
    "entry": false,
-   "score": 70
+   "score": 65
   },
   {
    "id": "9498ca468098",
@@ -500,7 +500,7 @@
     "Salesforce"
    ],
    "entry": false,
-   "score": 70
+   "score": 65
   },
   {
    "id": "081d55643c45",
@@ -574,44 +574,6 @@
    "first_seen": "2026-11-27",
    "min_years": null,
    "pay": "$45,760 - $62,400",
-   "tools": [],
-   "entry": true,
-   "score": 63
-  },
-  {
-   "id": "22ae5dbcb755",
-   "title": "Entry Level Marketing Representative",
-   "company": "Southern National Roofing",
-   "family": "other",
-   "region": "atl",
-   "location": "Marietta, Cobb County",
-   "remote": false,
-   "url": "https://www.adzuna.com/details/5958528972?utm_medium=api&utm_source=103db4b0",
-   "ats": "adzuna",
-   "posted": "2026-11-08",
-   "posted_text": null,
-   "first_seen": "2026-11-26",
-   "min_years": null,
-   "pay": "$40,000 - $70,000",
-   "tools": [],
-   "entry": true,
-   "score": 63
-  },
-  {
-   "id": "8cd5deaacf53",
-   "title": "IM Entry Level Analyst Program - Jr. Credit Research Analyst",
-   "company": "Voya Financial",
-   "family": "other",
-   "region": "atl",
-   "location": "Atlanta, Fulton County",
-   "remote": false,
-   "url": "https://www.adzuna.com/details/5979797206?utm_medium=api&utm_source=103db4b0",
-   "ats": "adzuna",
-   "posted": "2026-11-26",
-   "posted_text": null,
-   "first_seen": "2026-11-26",
-   "min_years": null,
-   "pay": "$75,000 - $90,000",
    "tools": [],
    "entry": true,
    "score": 63
@@ -731,25 +693,6 @@
    "score": 60
   },
   {
-   "id": "9bdfb398929e",
-   "title": "Entry Level Communications Assistant",
-   "company": "Nexxaworks",
-   "family": "other",
-   "region": "atl",
-   "location": "Atlanta, Fulton County",
-   "remote": false,
-   "url": "https://www.adzuna.com/details/5962301978?utm_medium=api&utm_source=103db4b0",
-   "ats": "adzuna",
-   "posted": "2026-11-11",
-   "posted_text": null,
-   "first_seen": "2026-11-26",
-   "min_years": null,
-   "pay": null,
-   "tools": [],
-   "entry": true,
-   "score": 60
-  },
-  {
    "id": "98d17ac67d59",
    "title": "Renewals Specialist - Remote (US East Coast)",
    "company": "n8n",
@@ -792,23 +735,42 @@
    "score": 60
   },
   {
-   "id": "6a63a8556134",
-   "title": "Virtual Apron Support Specialist \u2013 Millwork (Remote)",
-   "company": "The Home Depot",
-   "family": "success",
-   "region": "ga",
-   "location": "GEORGIA - VIRTUAL - GA01",
+   "id": "22ae5dbcb755",
+   "title": "Entry Level Marketing Representative",
+   "company": "Southern National Roofing",
+   "family": "other",
+   "region": "atl",
+   "location": "Marietta, Cobb County",
    "remote": false,
-   "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/GEORGIA---VIRTUAL---GA01/Virtual-Apron-Support-Specialist---Millwork--Remote-_Req198135",
-   "ats": "workday",
-   "posted": "2026-11-04",
-   "posted_text": "Posted 25 Days Ago",
-   "first_seen": "2026-11-22",
+   "url": "https://www.adzuna.com/details/5958528972?utm_medium=api&utm_source=103db4b0",
+   "ats": "adzuna",
+   "posted": "2026-11-08",
+   "posted_text": null,
+   "first_seen": "2026-11-26",
    "min_years": null,
-   "pay": null,
+   "pay": "$40,000 - $70,000",
    "tools": [],
-   "entry": false,
-   "score": 60
+   "entry": true,
+   "score": 58
+  },
+  {
+   "id": "8cd5deaacf53",
+   "title": "IM Entry Level Analyst Program - Jr. Credit Research Analyst",
+   "company": "Voya Financial",
+   "family": "other",
+   "region": "atl",
+   "location": "Atlanta, Fulton County",
+   "remote": false,
+   "url": "https://www.adzuna.com/details/5979797206?utm_medium=api&utm_source=103db4b0",
+   "ats": "adzuna",
+   "posted": "2026-11-26",
+   "posted_text": null,
+   "first_seen": "2026-11-26",
+   "min_years": null,
+   "pay": "$75,000 - $90,000",
+   "tools": [],
+   "entry": true,
+   "score": 58
   },
   {
    "id": "313edaad7652",
@@ -849,42 +811,23 @@
    "score": 58
   },
   {
-   "id": "1eb9dc81bec6",
-   "title": "Junior mortgage Processor",
-   "company": "The Mortgage Dealer",
+   "id": "9bdfb398929e",
+   "title": "Entry Level Communications Assistant",
+   "company": "Nexxaworks",
    "family": "other",
    "region": "atl",
    "location": "Atlanta, Fulton County",
    "remote": false,
-   "url": "https://www.adzuna.com/details/5961509968?utm_medium=api&utm_source=103db4b0",
+   "url": "https://www.adzuna.com/details/5962301978?utm_medium=api&utm_source=103db4b0",
    "ats": "adzuna",
    "posted": "2026-11-11",
    "posted_text": null,
-   "first_seen": "2026-11-22",
+   "first_seen": "2026-11-26",
    "min_years": null,
-   "pay": "$52,000 - $54,080",
+   "pay": null,
    "tools": [],
    "entry": true,
-   "score": 58
-  },
-  {
-   "id": "e16a0cbc598d",
-   "title": "System Implementation Specialist",
-   "company": "Mindray North America",
-   "family": "implementation",
-   "region": "atl",
-   "location": "Atlanta, Fulton County",
-   "remote": false,
-   "url": "https://www.adzuna.com/details/5973915647?utm_medium=api&utm_source=103db4b0",
-   "ats": "adzuna",
-   "posted": "2026-11-21",
-   "posted_text": null,
-   "first_seen": "2026-11-22",
-   "min_years": null,
-   "pay": "$80,000 - $90,000",
-   "tools": [],
-   "entry": false,
-   "score": 58
+   "score": 55
   },
   {
    "id": "bfd41ace3837",
@@ -906,6 +849,63 @@
    "score": 55
   },
   {
+   "id": "6a63a8556134",
+   "title": "Virtual Apron Support Specialist \u2013 Millwork (Remote)",
+   "company": "The Home Depot",
+   "family": "success",
+   "region": "ga",
+   "location": "GEORGIA - VIRTUAL - GA01",
+   "remote": false,
+   "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/GEORGIA---VIRTUAL---GA01/Virtual-Apron-Support-Specialist---Millwork--Remote-_Req198135",
+   "ats": "workday",
+   "posted": "2026-11-04",
+   "posted_text": "Posted 26 Days Ago",
+   "first_seen": "2026-11-22",
+   "min_years": null,
+   "pay": null,
+   "tools": [],
+   "entry": false,
+   "score": 55
+  },
+  {
+   "id": "1eb9dc81bec6",
+   "title": "Junior mortgage Processor",
+   "company": "The Mortgage Dealer",
+   "family": "other",
+   "region": "atl",
+   "location": "Atlanta, Fulton County",
+   "remote": false,
+   "url": "https://www.adzuna.com/details/5961509968?utm_medium=api&utm_source=103db4b0",
+   "ats": "adzuna",
+   "posted": "2026-11-11",
+   "posted_text": null,
+   "first_seen": "2026-11-22",
+   "min_years": null,
+   "pay": "$52,000 - $54,080",
+   "tools": [],
+   "entry": true,
+   "score": 53
+  },
+  {
+   "id": "e16a0cbc598d",
+   "title": "System Implementation Specialist",
+   "company": "Mindray North America",
+   "family": "implementation",
+   "region": "atl",
+   "location": "Atlanta, Fulton County",
+   "remote": false,
+   "url": "https://www.adzuna.com/details/5973915647?utm_medium=api&utm_source=103db4b0",
+   "ats": "adzuna",
+   "posted": "2026-11-21",
+   "posted_text": null,
+   "first_seen": "2026-11-22",
+   "min_years": null,
+   "pay": "$80,000 - $90,000",
+   "tools": [],
+   "entry": false,
+   "score": 53
+  },
+  {
    "id": "f051ec4af4bb",
    "title": "Junior Marketing Coordinator",
    "company": "Tidewater Consulting",
@@ -922,7 +922,7 @@
    "pay": null,
    "tools": [],
    "entry": true,
-   "score": 55
+   "score": 50
   },
   {
    "id": "1246a2125069",
@@ -941,7 +941,7 @@
    "pay": null,
    "tools": [],
    "entry": true,
-   "score": 55
+   "score": 50
   },
   {
    "id": "55e482654058",
@@ -960,7 +960,7 @@
    "pay": null,
    "tools": [],
    "entry": true,
-   "score": 55
+   "score": 50
   },
   {
    "id": "0f6531696bb6",
@@ -979,7 +979,45 @@
    "pay": null,
    "tools": [],
    "entry": false,
-   "score": 55
+   "score": 50
+  },
+  {
+   "id": "e8eccf994fba",
+   "title": "International Trade & Compliance - Global Trade Management Business Analyst",
+   "company": "Newell Brands",
+   "family": "analyst",
+   "region": "remote",
+   "location": "Remote, Remote, US",
+   "remote": true,
+   "url": "https://jobs.newellbrands.com/job/Remote-International-Trade-&amp;-Compliance-Global-Trade-Management-Business-Analyst-Remo/1453420000/",
+   "ats": "successfactors",
+   "posted": null,
+   "posted_text": null,
+   "first_seen": "2026-11-30",
+   "min_years": 4,
+   "pay": "$91,200 to $125,400",
+   "tools": [],
+   "entry": false,
+   "score": 33
+  },
+  {
+   "id": "ce1dd4029f48",
+   "title": "Customer Engagement Associate",
+   "company": "Coca-Cola",
+   "family": "other",
+   "region": "remote",
+   "location": "US \u2013 REMOTE",
+   "remote": true,
+   "url": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/US--REMOTE/Customer-Engagement-Associate_R-149161",
+   "ats": "workday",
+   "posted": "2026-11-30",
+   "posted_text": "Posted Today",
+   "first_seen": "2026-11-30",
+   "min_years": 2,
+   "pay": null,
+   "tools": [],
+   "entry": true,
+   "score": 30
   },
   {
    "id": "57bf0da046fe",
@@ -1287,7 +1325,7 @@
     "Salesforce"
    ],
    "entry": false,
-   "score": 28
+   "score": 23
   },
   {
    "id": "2a7d50ef663b",
@@ -1306,7 +1344,7 @@
    "pay": "$88,979",
    "tools": [],
    "entry": false,
-   "score": 28
+   "score": 23
   },
   {
    "id": "ca843fe976a8",
@@ -1327,7 +1365,7 @@
     "Python"
    ],
    "entry": false,
-   "score": 28
+   "score": 23
   },
   {
    "id": "614433667530",
@@ -1346,26 +1384,7 @@
    "pay": "$100,406",
    "tools": [],
    "entry": false,
-   "score": 28
-  },
-  {
-   "id": "328b9c179b20",
-   "title": "Associate, Corporate Development",
-   "company": "HubSpot",
-   "family": "other",
-   "region": "remote",
-   "location": "Remote - USA",
-   "remote": true,
-   "url": "https://www.hubspot.com/careers/jobs/8044961?gh_jid=8044961",
-   "ats": "greenhouse",
-   "posted": "2026-10-02",
-   "posted_text": null,
-   "first_seen": "2026-11-22",
-   "min_years": 2,
-   "pay": "$105,800",
-   "tools": [],
-   "entry": true,
-   "score": 28
+   "score": 23
   },
   {
    "id": "65a8dbe7f603",
@@ -1378,7 +1397,7 @@
    "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/GEORGIA---VIRTUAL---GA01/Operations-Business-Analyst--Rental-Recovery_Req197446-1",
    "ats": "workday",
    "posted": "2026-11-02",
-   "posted_text": "Posted 27 Days Ago",
+   "posted_text": "Posted 28 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": 5,
    "pay": "$65,000",
@@ -1386,7 +1405,7 @@
     "SQL"
    ],
    "entry": false,
-   "score": 28
+   "score": 23
   },
   {
    "id": "47e402ee1faa",
@@ -1407,7 +1426,7 @@
     "Salesforce"
    ],
    "entry": false,
-   "score": 25
+   "score": 20
   },
   {
    "id": "eaeff1cbaff0",
@@ -1426,7 +1445,7 @@
    "pay": null,
    "tools": [],
    "entry": true,
-   "score": 25
+   "score": 20
   },
   {
    "id": "d67abd852d48",
@@ -1447,7 +1466,7 @@
     "Salesforce"
    ],
    "entry": false,
-   "score": 25
+   "score": 20
   },
   {
    "id": "51fdf421a6b6",
@@ -1460,13 +1479,13 @@
    "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/PENNANT-PARK-ATLANTA---9141/Operations-Business-Analyst_Req198274-1",
    "ats": "workday",
    "posted": "2026-11-09",
-   "posted_text": "Posted 20 Days Ago",
+   "posted_text": "Posted 21 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": 1,
    "pay": null,
    "tools": [],
    "entry": false,
-   "score": 25
+   "score": 20
   },
   {
    "id": "95e19df9c927",
@@ -1485,7 +1504,7 @@
    "pay": null,
    "tools": [],
    "entry": false,
-   "score": 25
+   "score": 20
   },
   {
    "id": "814187e8dda2",
@@ -1498,7 +1517,7 @@
    "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA/Brokerage-Registered-Client-Service-Associate_R0121239",
    "ats": "workday",
    "posted": "2026-11-03",
-   "posted_text": "Posted 26 Days Ago",
+   "posted_text": "Posted 27 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": 3,
    "pay": null,
@@ -1506,7 +1525,7 @@
     "Salesforce"
    ],
    "entry": true,
-   "score": 25
+   "score": 20
   },
   {
    "id": "6ecb7e6b9c4d",
@@ -1519,7 +1538,7 @@
    "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA/Deposit-Pricing-Analyst_R0121010",
    "ats": "workday",
    "posted": "2026-11-16",
-   "posted_text": "Posted 13 Days Ago",
+   "posted_text": "Posted 14 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": 2,
    "pay": null,
@@ -1527,7 +1546,7 @@
     "SQL"
    ],
    "entry": false,
-   "score": 25
+   "score": 20
   },
   {
    "id": "89178a6f675d",
@@ -1540,13 +1559,13 @@
    "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA/Fraud-Specialist-I_R0121104",
    "ats": "workday",
    "posted": "2026-11-12",
-   "posted_text": "Posted 17 Days Ago",
+   "posted_text": "Posted 18 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": 1,
    "pay": null,
    "tools": [],
    "entry": true,
-   "score": 25
+   "score": 20
   },
   {
    "id": "de9e16933bcd",
@@ -1559,13 +1578,13 @@
    "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA/WCD-Corporate-and-Leverage-Finance-Associate_R0120899",
    "ats": "workday",
    "posted": "2026-10-30",
-   "posted_text": "Posted 30 Days Ago",
+   "posted_text": "Posted 30+ Days Ago",
    "first_seen": "2026-11-22",
    "min_years": 6,
    "pay": null,
    "tools": [],
    "entry": true,
-   "score": 25
+   "score": 20
   },
   {
    "id": "183461bc9c33",
@@ -1606,6 +1625,25 @@
    "score": 18
   },
   {
+   "id": "b8cbc8a65b38",
+   "title": "Customer Support Analyst",
+   "company": "OneTrust",
+   "family": "success",
+   "region": "atl",
+   "location": "Atlanta, Georgia",
+   "remote": false,
+   "url": "https://job-boards.greenhouse.io/onetrust/jobs/8305898",
+   "ats": "greenhouse",
+   "posted": "2026-11-23",
+   "posted_text": null,
+   "first_seen": "2026-11-23",
+   "min_years": 1,
+   "pay": null,
+   "tools": [],
+   "entry": false,
+   "score": 15
+  },
+  {
    "id": "19f881f81bee",
    "title": "Customer Success Adoption Specialist",
    "company": "Samsara",
@@ -1624,7 +1662,7 @@
     "Salesforce"
    ],
    "entry": false,
-   "score": 18
+   "score": 13
   },
   {
    "id": "122811bcc6f1",
@@ -1637,32 +1675,13 @@
    "url": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot/job/STORE-SUPPORT-CENTER-ATLANTA---9090/Product-Support-Specialist_Req199465",
    "ats": "workday",
    "posted": "2026-11-18",
-   "posted_text": "Posted 11 Days Ago",
+   "posted_text": "Posted 12 Days Ago",
    "first_seen": "2026-11-22",
    "min_years": 1,
    "pay": "$50,000",
    "tools": [],
    "entry": false,
-   "score": 18
-  },
-  {
-   "id": "b8cbc8a65b38",
-   "title": "Customer Support Analyst",
-   "company": "OneTrust",
-   "family": "success",
-   "region": "atl",
-   "location": "Atlanta, Georgia",
-   "remote": false,
-   "url": "https://job-boards.greenhouse.io/onetrust/jobs/8305898",
-   "ats": "greenhouse",
-   "posted": "2026-11-23",
-   "posted_text": null,
-   "first_seen": "2026-11-23",
-   "min_years": 1,
-   "pay": null,
-   "tools": [],
-   "entry": false,
-   "score": 15
+   "score": 13
   }
  ]
 }
