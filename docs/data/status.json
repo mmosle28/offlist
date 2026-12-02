@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:30Z",
+ "updated": "2026-12-02T08:07Z",
  "companies": [
   {
    "name": "Bakkt",
@@ -38,6 +38,56 @@
    "ok": false,
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: cardlytics, cardlyticsinc)",
+   "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Coca-Cola",
+   "ats": "workday",
+   "key": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers",
+   "ok": false,
+   "fetched": 0,
+   "error": "HTTP 429",
+   "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Elevance Health",
+   "ats": "workday",
+   "key": "https://elevancehealth.wd1.myworkdayjobs.com/ANT",
+   "ok": false,
+   "fetched": 0,
+   "error": "HTTP 429",
+   "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Equifax",
+   "ats": "workday",
+   "key": "https://equifax.wd5.myworkdayjobs.com/External",
+   "ok": false,
+   "fetched": 0,
+   "error": "HTTP 429",
+   "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Genuine Parts",
+   "ats": "workday",
+   "key": "https://genpt.wd1.myworkdayjobs.com/Careers",
+   "ok": false,
+   "fetched": 0,
+   "error": "HTTP 429",
+   "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Global Payments",
+   "ats": "workday",
+   "key": "https://tsys.wd1.myworkdayjobs.com/TSYS",
+   "ok": false,
+   "fetched": 0,
+   "error": "HTTP 429",
    "discovered": false,
    "matched": 0
   },
@@ -88,6 +138,16 @@
    "ok": false,
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: mailchimp)",
+   "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Manhattan Associates",
+   "ats": "workday",
+   "key": "https://manh.wd5.myworkdayjobs.com/External",
+   "ok": false,
+   "fetched": 0,
+   "error": "HTTP 429",
    "discovered": false,
    "matched": 0
   },
@@ -223,6 +283,16 @@
    "matched": 0
   },
   {
+   "name": "The Home Depot",
+   "ats": "workday",
+   "key": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot",
+   "ok": false,
+   "fetched": 0,
+   "error": "HTTP 429",
+   "discovered": false,
+   "matched": 0
+  },
+  {
    "name": "The Muse (search)",
    "ats": "themuse",
    "key": null,
@@ -230,6 +300,16 @@
    "fetched": 0,
    "error": "HTTP 404",
    "feed": true,
+   "matched": 0
+  },
+  {
+   "name": "Truist",
+   "ats": "workday",
+   "key": "https://truist.wd1.myworkdayjobs.com/Careers",
+   "ok": false,
+   "fetched": 0,
+   "error": "HTTP 429",
+   "discovered": false,
    "matched": 0
   },
   {
@@ -357,17 +437,17 @@
    "ats": "adzuna",
    "key": null,
    "ok": true,
-   "fetched": 207,
+   "fetched": 201,
    "error": null,
    "feed": true,
-   "matched": 28
+   "matched": 25
   },
   {
    "name": "Agent So Fearth",
    "ats": "ashby",
    "key": "agent",
    "ok": true,
-   "fetched": 25,
+   "fetched": 23,
    "error": null,
    "discovered": true,
    "matched": 0
@@ -377,7 +457,7 @@
    "ats": "greenhouse",
    "key": "agilysys",
    "ok": true,
-   "fetched": 12,
+   "fetched": 11,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -387,7 +467,7 @@
    "ats": "greenhouse",
    "key": "anthropic",
    "ok": true,
-   "fetched": 627,
+   "fetched": 636,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -397,7 +477,7 @@
    "ats": "greenhouse",
    "key": "axon",
    "ok": true,
-   "fetched": 460,
+   "fetched": 465,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -407,7 +487,7 @@
    "ats": "greenhouse",
    "key": "bandwidth",
    "ok": true,
-   "fetched": 30,
+   "fetched": 31,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -427,7 +507,7 @@
    "ats": "greenhouse",
    "key": "brex",
    "ok": true,
-   "fetched": 268,
+   "fetched": 271,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -437,7 +517,7 @@
    "ats": "greenhouse",
    "key": "calendly",
    "ok": true,
-   "fetched": 4,
+   "fetched": 5,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -447,47 +527,17 @@
    "ats": "greenhouse",
    "key": "carvana",
    "ok": true,
-   "fetched": 1548,
+   "fetched": 1544,
    "error": null,
    "discovered": false,
    "matched": 5
-  },
-  {
-   "name": "Coca-Cola",
-   "ats": "workday",
-   "key": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers",
-   "ok": true,
-   "fetched": 136,
-   "error": null,
-   "discovered": false,
-   "matched": 1
   },
   {
    "name": "Decagon",
    "ats": "ashby",
    "key": "decagon",
    "ok": true,
-   "fetched": 94,
-   "error": null,
-   "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Elevance Health",
-   "ats": "workday",
-   "key": "https://elevancehealth.wd1.myworkdayjobs.com/ANT",
-   "ok": true,
-   "fetched": 158,
-   "error": null,
-   "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Equifax",
-   "ats": "workday",
-   "key": "https://equifax.wd5.myworkdayjobs.com/External",
-   "ok": true,
-   "fetched": 153,
+   "fetched": 92,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -517,37 +567,17 @@
    "ats": "ashby",
    "key": "fullstory",
    "ok": true,
-   "fetched": 10,
+   "fetched": 12,
    "error": null,
    "discovered": false,
    "matched": 1
-  },
-  {
-   "name": "Genuine Parts",
-   "ats": "workday",
-   "key": "https://genpt.wd1.myworkdayjobs.com/Careers",
-   "ok": true,
-   "fetched": 472,
-   "error": null,
-   "discovered": false,
-   "matched": 0
   },
   {
    "name": "Glean",
    "ats": "greenhouse",
    "key": "gleanwork",
    "ok": true,
-   "fetched": 120,
-   "error": null,
-   "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Global Payments",
-   "ats": "workday",
-   "key": "https://tsys.wd1.myworkdayjobs.com/TSYS",
-   "ok": true,
-   "fetched": 324,
+   "fetched": 114,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -557,7 +587,7 @@
    "ats": "lever",
    "key": "greenlight",
    "ok": true,
-   "fetched": 13,
+   "fetched": 12,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -577,7 +607,7 @@
    "ats": "greenhouse",
    "key": "gusto",
    "ok": true,
-   "fetched": 83,
+   "fetched": 81,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -607,7 +637,7 @@
    "ats": "ashby",
    "key": "harvey",
    "ok": true,
-   "fetched": 378,
+   "fetched": 379,
    "error": null,
    "discovered": false,
    "matched": 8
@@ -627,7 +657,7 @@
    "ats": "greenhouse",
    "key": "hubspotjobs",
    "ok": true,
-   "fetched": 133,
+   "fetched": 87,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -637,7 +667,7 @@
    "ats": "greenhouse",
    "key": "kaseya",
    "ok": true,
-   "fetched": 86,
+   "fetched": 83,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -647,7 +677,7 @@
    "ats": "greenhouse",
    "key": "klaviyo",
    "ok": true,
-   "fetched": 125,
+   "fetched": 126,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -658,16 +688,6 @@
    "key": "litmos",
    "ok": true,
    "fetched": 12,
-   "error": null,
-   "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Manhattan Associates",
-   "ats": "workday",
-   "key": "https://manh.wd5.myworkdayjobs.com/External",
-   "ok": true,
-   "fetched": 35,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -687,7 +707,7 @@
    "ats": "successfactors",
    "key": "https://jobs.newellbrands.com",
    "ok": true,
-   "fetched": 420,
+   "fetched": 417,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -697,7 +717,7 @@
    "ats": "ashby",
    "key": "nooks",
    "ok": true,
-   "fetched": 65,
+   "fetched": 67,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -717,17 +737,17 @@
    "ats": "greenhouse",
    "key": "onetrust",
    "ok": true,
-   "fetched": 90,
+   "fetched": 95,
    "error": null,
    "discovered": false,
-   "matched": 3
+   "matched": 2
   },
   {
    "name": "OpenAI",
    "ats": "ashby",
    "key": "openai",
    "ok": true,
-   "fetched": 867,
+   "fetched": 862,
    "error": null,
    "discovered": false,
    "matched": 10
@@ -737,7 +757,7 @@
    "ats": "oracle",
    "key": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch",
    "ok": true,
-   "fetched": 558,
+   "fetched": 573,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -747,7 +767,7 @@
    "ats": "greenhouse",
    "key": "pindropsecurity",
    "ok": true,
-   "fetched": 20,
+   "fetched": 21,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -777,7 +797,7 @@
    "ats": "greenhouse",
    "key": "salesloft",
    "ok": true,
-   "fetched": 23,
+   "fetched": 20,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -787,7 +807,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 308,
+   "fetched": 297,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -797,7 +817,7 @@
    "ats": "ashby",
    "key": "scan-com",
    "ok": true,
-   "fetched": 17,
+   "fetched": 18,
    "error": null,
    "discovered": true,
    "matched": 2
@@ -807,7 +827,7 @@
    "ats": "ashby",
    "key": "Serval",
    "ok": true,
-   "fetched": 70,
+   "fetched": 71,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -827,47 +847,27 @@
    "ats": "ashby",
    "key": "simile",
    "ok": true,
-   "fetched": 15,
+   "fetched": 16,
    "error": null,
    "discovered": false,
    "matched": 4
-  },
-  {
-   "name": "The Home Depot",
-   "ats": "workday",
-   "key": "https://homedepot.wd5.myworkdayjobs.com/CareerDepot",
-   "ok": true,
-   "fetched": 638,
-   "error": null,
-   "discovered": false,
-   "matched": 9
   },
   {
    "name": "Toast",
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 293,
+   "fetched": 283,
    "error": null,
    "discovered": false,
    "matched": 0
-  },
-  {
-   "name": "Truist",
-   "ats": "workday",
-   "key": "https://truist.wd1.myworkdayjobs.com/Careers",
-   "ok": true,
-   "fetched": 549,
-   "error": null,
-   "discovered": false,
-   "matched": 8
   },
   {
    "name": "Vendavo",
    "ats": "lever",
    "key": "vendavo",
    "ok": true,
-   "fetched": 10,
+   "fetched": 11,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -887,7 +887,7 @@
    "ats": "ashby",
    "key": "n8n",
    "ok": true,
-   "fetched": 83,
+   "fetched": 87,
    "error": null,
    "discovered": false,
    "matched": 2
