@@ -20,7 +20,7 @@
  "Agent So Fearth": {
   "first": "2026-11-27",
   "found": true,
-  "last_try": "2026-12-02",
+  "last_try": "2026-12-03",
   "slugs": [
    "agentsofearth",
    "agent-so-fearth",
@@ -40,7 +40,7 @@
  "Cognizant": {
   "first": "2026-12-02",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-03",
   "slugs": [
    "cognizant"
   ]
@@ -89,6 +89,14 @@
   "last_try": "2026-11-25",
   "slugs": [
    "foxfruit"
+  ]
+ },
+ "GovCIO": {
+  "first": "2026-12-03",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "govcio"
   ]
  },
  "Greenberg Traurig LLP": {
@@ -228,7 +236,7 @@
  "Scan.com": {
   "first": "2026-11-22",
   "found": true,
-  "last_try": "2026-12-02",
+  "last_try": "2026-12-03",
   "slugs": [
    "scancom",
    "scan-com",
@@ -252,6 +260,14 @@
    "stratforddavis",
    "stratford-davis",
    "stratford"
+  ]
+ },
+ "Stryker": {
+  "first": "2026-12-03",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "stryker"
   ]
  },
  "The Mortgage Dealer": {
@@ -305,7 +321,7 @@
  "Year Up United": {
   "first": "2026-12-02",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-03",
   "slugs": [
    "yearupunited",
    "year-up-united",

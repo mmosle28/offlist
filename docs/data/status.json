@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:07Z",
+ "updated": "2026-12-03T12:45Z",
  "companies": [
   {
    "name": "Bakkt",
@@ -49,6 +49,18 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Cognizant",
+   "ats": "guess",
+   "key": [
+    "cognizant"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: cognizant)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -313,6 +325,20 @@
    "matched": 0
   },
   {
+   "name": "Year Up United",
+   "ats": "guess",
+   "key": [
+    "yearupunited",
+    "year-up-united",
+    "year"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: yearupunited, year-up-united, year)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Atlanta Regional Commission",
    "ats": "manual",
    "key": "https://www.governmentjobs.com/careers/atlantaregional",
@@ -437,17 +463,17 @@
    "ats": "adzuna",
    "key": null,
    "ok": true,
-   "fetched": 201,
+   "fetched": 203,
    "error": null,
    "feed": true,
-   "matched": 25
+   "matched": 20
   },
   {
    "name": "Agent So Fearth",
    "ats": "ashby",
    "key": "agent",
    "ok": true,
-   "fetched": 23,
+   "fetched": 24,
    "error": null,
    "discovered": true,
    "matched": 0
@@ -467,7 +493,7 @@
    "ats": "greenhouse",
    "key": "anthropic",
    "ok": true,
-   "fetched": 636,
+   "fetched": 647,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -477,7 +503,7 @@
    "ats": "greenhouse",
    "key": "axon",
    "ok": true,
-   "fetched": 465,
+   "fetched": 479,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -507,7 +533,7 @@
    "ats": "greenhouse",
    "key": "brex",
    "ok": true,
-   "fetched": 271,
+   "fetched": 274,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -527,7 +553,7 @@
    "ats": "greenhouse",
    "key": "carvana",
    "ok": true,
-   "fetched": 1544,
+   "fetched": 1519,
    "error": null,
    "discovered": false,
    "matched": 5
@@ -567,7 +593,7 @@
    "ats": "ashby",
    "key": "fullstory",
    "ok": true,
-   "fetched": 12,
+   "fetched": 13,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -577,7 +603,7 @@
    "ats": "greenhouse",
    "key": "gleanwork",
    "ok": true,
-   "fetched": 114,
+   "fetched": 113,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -607,17 +633,17 @@
    "ats": "greenhouse",
    "key": "gusto",
    "ok": true,
-   "fetched": 81,
+   "fetched": 82,
    "error": null,
    "discovered": false,
-   "matched": 1
+   "matched": 0
   },
   {
    "name": "H Company",
    "ats": "ashby",
    "key": "hcompany",
    "ok": true,
-   "fetched": 26,
+   "fetched": 27,
    "error": null,
    "discovered": false,
    "matched": 3
@@ -637,7 +663,7 @@
    "ats": "ashby",
    "key": "harvey",
    "ok": true,
-   "fetched": 379,
+   "fetched": 376,
    "error": null,
    "discovered": false,
    "matched": 8
@@ -647,7 +673,7 @@
    "ats": "ashby",
    "key": "homebound",
    "ok": true,
-   "fetched": 7,
+   "fetched": 8,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -657,17 +683,17 @@
    "ats": "greenhouse",
    "key": "hubspotjobs",
    "ok": true,
-   "fetched": 87,
+   "fetched": 71,
    "error": null,
    "discovered": false,
-   "matched": 0
+   "matched": 1
   },
   {
    "name": "Kaseya",
    "ats": "greenhouse",
    "key": "kaseya",
    "ok": true,
-   "fetched": 83,
+   "fetched": 87,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -677,7 +703,7 @@
    "ats": "greenhouse",
    "key": "klaviyo",
    "ok": true,
-   "fetched": 126,
+   "fetched": 129,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -717,7 +743,7 @@
    "ats": "ashby",
    "key": "nooks",
    "ok": true,
-   "fetched": 67,
+   "fetched": 66,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -747,10 +773,10 @@
    "ats": "ashby",
    "key": "openai",
    "ok": true,
-   "fetched": 862,
+   "fetched": 875,
    "error": null,
    "discovered": false,
-   "matched": 10
+   "matched": 11
   },
   {
    "name": "Oracle",
@@ -767,7 +793,7 @@
    "ats": "greenhouse",
    "key": "pindropsecurity",
    "ok": true,
-   "fetched": 21,
+   "fetched": 20,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -777,7 +803,7 @@
    "ats": "greenhouse",
    "key": "prizepicks",
    "ok": true,
-   "fetched": 30,
+   "fetched": 29,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -797,7 +823,7 @@
    "ats": "greenhouse",
    "key": "salesloft",
    "ok": true,
-   "fetched": 20,
+   "fetched": 17,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -827,7 +853,7 @@
    "ats": "ashby",
    "key": "Serval",
    "ok": true,
-   "fetched": 71,
+   "fetched": 72,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -837,7 +863,7 @@
    "ats": "ashby",
    "key": "sierra",
    "ok": true,
-   "fetched": 201,
+   "fetched": 199,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -857,7 +883,7 @@
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 283,
+   "fetched": 281,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -867,7 +893,7 @@
    "ats": "lever",
    "key": "vendavo",
    "ok": true,
-   "fetched": 11,
+   "fetched": 10,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -887,7 +913,7 @@
    "ats": "ashby",
    "key": "n8n",
    "ok": true,
-   "fetched": 87,
+   "fetched": 85,
    "error": null,
    "discovered": false,
    "matched": 2
