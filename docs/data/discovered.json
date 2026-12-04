@@ -20,11 +20,21 @@
  "Agent So Fearth": {
   "first": "2026-11-27",
   "found": true,
-  "last_try": "2026-12-03",
+  "last_try": "2026-12-04",
   "slugs": [
    "agentsofearth",
    "agent-so-fearth",
    "agent"
+  ]
+ },
+ "Batchelor & Kimball": {
+  "first": "2026-12-04",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "batchelorkimball",
+   "batchelor-kimball",
+   "batchelor"
   ]
  },
  "Cerner Technologies": {
@@ -51,6 +61,14 @@
   "last_try": "2026-11-27",
   "slugs": [
    "deloitte"
+  ]
+ },
+ "EMCOR Group": {
+  "first": "2026-12-04",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "emcor"
   ]
  },
  "Entertainment Travel Associates": {
@@ -94,7 +112,7 @@
  "GovCIO": {
   "first": "2026-12-03",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-04",
   "slugs": [
    "govcio"
   ]
@@ -197,6 +215,16 @@
    "pidgin"
   ]
  },
+ "ProSidian Consulting, LLC": {
+  "first": "2026-12-04",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "prosidianconsulting",
+   "prosidian-consulting",
+   "prosidian"
+  ]
+ },
  "Pronghorn": {
   "first": "2026-11-25",
   "found": false,
@@ -236,7 +264,7 @@
  "Scan.com": {
   "first": "2026-11-22",
   "found": true,
-  "last_try": "2026-12-03",
+  "last_try": "2026-12-04",
   "slugs": [
    "scancom",
    "scan-com",
@@ -265,7 +293,7 @@
  "Stryker": {
   "first": "2026-12-03",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-04",
   "slugs": [
    "stryker"
   ]
@@ -306,6 +334,15 @@
    "tidewaterconsulting",
    "tidewater-consulting",
    "tidewater"
+  ]
+ },
+ "US DEFAULT GROUP, INC.": {
+  "first": "2026-12-04",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "usdefault",
+   "us-default"
   ]
  },
  "Voya Financial": {
