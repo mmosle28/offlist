@@ -2,7 +2,7 @@
  "1406 Consulting": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-11-22",
+  "last_try": "2026-12-06",
   "slugs": [
    "1406consulting",
    "1406-consulting",
@@ -20,7 +20,7 @@
  "Agent So Fearth": {
   "first": "2026-11-27",
   "found": true,
-  "last_try": "2026-12-05",
+  "last_try": "2026-12-06",
   "slugs": [
    "agentsofearth",
    "agent-so-fearth",
@@ -30,7 +30,7 @@
  "AtkinsR\u00e9alis": {
   "first": "2026-12-05",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-06",
   "slugs": [
    "atkinsralis",
    "atkinsr-alis",
@@ -50,7 +50,7 @@
  "Cerner Technologies": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-11-22",
+  "last_try": "2026-12-06",
   "slugs": [
    "cernertechnologies",
    "cerner-technologies",
@@ -94,7 +94,7 @@
  "Evidence Based Associates": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-11-22",
+  "last_try": "2026-12-06",
   "slugs": [
    "evidencebasedassociates",
    "evidence-based-associates",
@@ -104,7 +104,7 @@
  "Ferguson Enterprises, LLC.": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-11-22",
+  "last_try": "2026-12-06",
   "slugs": [
    "fergusonenterprises",
    "ferguson-enterprises",
@@ -114,7 +114,7 @@
  "Forever Exteriors": {
   "first": "2026-12-05",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-06",
   "slugs": [
    "foreverexteriors",
    "forever-exteriors",
@@ -150,7 +150,7 @@
  "Guidehouse": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-11-22",
+  "last_try": "2026-12-06",
   "slugs": [
    "guidehouse"
   ]
@@ -167,8 +167,8 @@
  },
  "Hired by Matrix": {
   "first": "2026-12-05",
-  "found": false,
-  "last_try": "2000-01-01",
+  "found": true,
+  "last_try": "2026-12-06",
   "slugs": [
    "hiredbymatrix",
    "hired-by-matrix",
@@ -188,7 +188,7 @@
  "INTRALOT": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-11-22",
+  "last_try": "2026-12-06",
   "slugs": [
    "intralot"
   ]
@@ -203,10 +203,20 @@
    "integrated"
   ]
  },
+ "Jonas Software": {
+  "first": "2026-12-06",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "jonassoftware",
+   "jonas-software",
+   "jonas"
+  ]
+ },
  "Mindray North America": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-11-22",
+  "last_try": "2026-12-06",
   "slugs": [
    "mindraynorthamerica",
    "mindray-north-america",
@@ -232,7 +242,7 @@
  "Nexxaworks": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-11-22",
+  "last_try": "2026-12-06",
   "slugs": [
    "nexxaworks"
   ]
@@ -247,8 +257,8 @@
  },
  "Piedmont Driving Club": {
   "first": "2026-12-05",
-  "found": false,
-  "last_try": "2000-01-01",
+  "found": true,
+  "last_try": "2026-12-06",
   "slugs": [
    "piedmontdrivingclub",
    "piedmont-driving-club",
@@ -258,7 +268,7 @@
  "ProSidian Consulting, LLC": {
   "first": "2026-12-04",
   "found": true,
-  "last_try": "2026-12-05",
+  "last_try": "2026-12-06",
   "slugs": [
    "prosidianconsulting",
    "prosidian-consulting",
@@ -286,7 +296,7 @@
  "PwC": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-11-22",
+  "last_try": "2026-12-06",
   "slugs": [
    "pwc"
   ]
@@ -304,7 +314,7 @@
  "Scan.com": {
   "first": "2026-11-22",
   "found": true,
-  "last_try": "2026-12-05",
+  "last_try": "2026-12-06",
   "slugs": [
    "scancom",
    "scan-com",
@@ -341,7 +351,7 @@
  "The Mortgage Dealer": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-11-22",
+  "last_try": "2026-12-06",
   "slugs": [
    "mortgagedealer",
    "mortgage-dealer",
@@ -359,7 +369,7 @@
  "Tidal Wave Management": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-11-22",
+  "last_try": "2026-12-06",
   "slugs": [
    "tidalwavemanagement",
    "tidal-wave-management",
@@ -369,7 +379,7 @@
  "Tidewater Consulting": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-11-22",
+  "last_try": "2026-12-06",
   "slugs": [
    "tidewaterconsulting",
    "tidewater-consulting",
@@ -383,6 +393,14 @@
   "slugs": [
    "usdefault",
    "us-default"
+  ]
+ },
+ "Virtucom, Inc.": {
+  "first": "2026-12-06",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "virtucom"
   ]
  },
  "Voya Financial": {

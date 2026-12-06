@@ -71,6 +71,10 @@
   "ats": "ashby",
   "key": "harvey"
  },
+ "Hired by Matrix": {
+  "ats": "smartrecruiters",
+  "key": "hiredbymatrix"
+ },
  "Homebound": {
   "ats": "ashby",
   "key": "homebound"
@@ -98,6 +102,10 @@
  "OpenAI": {
   "ats": "ashby",
   "key": "openai"
+ },
+ "Piedmont Driving Club": {
+  "ats": "icims",
+  "key": "https://careers-piedmont.icims.com"
  },
  "Pindrop": {
   "ats": "greenhouse",

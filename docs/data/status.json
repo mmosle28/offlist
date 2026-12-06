@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-05T18:51Z",
+ "updated": "2026-12-06T18:48Z",
  "companies": [
+  {
+   "name": "1406 Consulting",
+   "ats": "guess",
+   "key": [
+    "1406consulting",
+    "1406-consulting",
+    "1406"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: 1406consulting, 1406-consulting, 1406)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
+   "name": "AtkinsR\u00e9alis",
+   "ats": "guess",
+   "key": [
+    "atkinsralis",
+    "atkinsr-alis",
+    "atkinsr"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: atkinsralis, atkinsr-alis, atkinsr)",
+   "discovered": true,
+   "matched": 0
+  },
   {
    "name": "Bakkt",
    "ats": "guess",
@@ -13,20 +41,6 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: bakkt, bakktholdings, bakktinc)",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Batchelor & Kimball",
-   "ats": "guess",
-   "key": [
-    "batchelorkimball",
-    "batchelor-kimball",
-    "batchelor"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: batchelorkimball, batchelor-kimball, batchelor)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -56,6 +70,20 @@
    "matched": 0
   },
   {
+   "name": "Cerner Technologies",
+   "ats": "guess",
+   "key": [
+    "cernertechnologies",
+    "cerner-technologies",
+    "cerner"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: cernertechnologies, cerner-technologies, cerner)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Coca-Cola",
    "ats": "workday",
    "key": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers",
@@ -63,18 +91,6 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "EMCOR Group",
-   "ats": "guess",
-   "key": [
-    "emcor"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: emcor)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -98,6 +114,48 @@
    "matched": 0
   },
   {
+   "name": "Evidence Based Associates",
+   "ats": "guess",
+   "key": [
+    "evidencebasedassociates",
+    "evidence-based-associates",
+    "evidence"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: evidencebasedassociates, evidence-based-associates, evidence)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
+   "name": "Ferguson Enterprises, LLC.",
+   "ats": "guess",
+   "key": [
+    "fergusonenterprises",
+    "ferguson-enterprises",
+    "ferguson"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: fergusonenterprises, ferguson-enterprises, ferguson)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
+   "name": "Forever Exteriors",
+   "ats": "guess",
+   "key": [
+    "foreverexteriors",
+    "forever-exteriors",
+    "forever"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: foreverexteriors, forever-exteriors, forever)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Genuine Parts",
    "ats": "workday",
    "key": "https://genpt.wd1.myworkdayjobs.com/Careers",
@@ -118,6 +176,18 @@
    "matched": 0
   },
   {
+   "name": "Guidehouse",
+   "ats": "guess",
+   "key": [
+    "guidehouse"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: guidehouse)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Hebbia",
    "ats": "guess",
    "key": [
@@ -127,6 +197,18 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: hebbia)",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "INTRALOT",
+   "ats": "guess",
+   "key": [
+    "intralot"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: intralot)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -178,13 +260,29 @@
    "matched": 0
   },
   {
-   "name": "Newell Brands",
-   "ats": "successfactors",
-   "key": "https://jobs.newellbrands.com",
+   "name": "Mindray North America",
+   "ats": "guess",
+   "key": [
+    "mindraynorthamerica",
+    "mindray-north-america",
+    "mindray"
+   ],
    "ok": false,
    "fetched": 0,
-   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-   "discovered": false,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: mindraynorthamerica, mindray-north-america, mindray)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
+   "name": "Nexxaworks",
+   "ats": "guess",
+   "key": [
+    "nexxaworks"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: nexxaworks)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -211,6 +309,18 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: patientco, patient-co)",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "PwC",
+   "ats": "guess",
+   "key": [
+    "pwc"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: pwc)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -329,6 +439,20 @@
    "matched": 0
   },
   {
+   "name": "The Mortgage Dealer",
+   "ats": "guess",
+   "key": [
+    "mortgagedealer",
+    "mortgage-dealer",
+    "mortgage"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: mortgagedealer, mortgage-dealer, mortgage)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "The Muse (search)",
    "ats": "themuse",
    "key": null,
@@ -339,6 +463,34 @@
    "matched": 0
   },
   {
+   "name": "Tidal Wave Management",
+   "ats": "guess",
+   "key": [
+    "tidalwavemanagement",
+    "tidal-wave-management",
+    "tidal"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: tidalwavemanagement, tidal-wave-management, tidal)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
+   "name": "Tidewater Consulting",
+   "ats": "guess",
+   "key": [
+    "tidewaterconsulting",
+    "tidewater-consulting",
+    "tidewater"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: tidewaterconsulting, tidewater-consulting, tidewater)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Truist",
    "ats": "workday",
    "key": "https://truist.wd1.myworkdayjobs.com/Careers",
@@ -346,19 +498,6 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "US DEFAULT GROUP, INC.",
-   "ats": "guess",
-   "key": [
-    "usdefault",
-    "us-default"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: usdefault, us-default)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -486,10 +625,10 @@
    "ats": "adzuna",
    "key": null,
    "ok": true,
-   "fetched": 211,
+   "fetched": 212,
    "error": null,
    "feed": true,
-   "matched": 30
+   "matched": 31
   },
   {
    "name": "Agent So Fearth",
@@ -526,7 +665,7 @@
    "ats": "greenhouse",
    "key": "axon",
    "ok": true,
-   "fetched": 479,
+   "fetched": 478,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -616,7 +755,7 @@
    "ats": "ashby",
    "key": "fullstory",
    "ok": true,
-   "fetched": 12,
+   "fetched": 13,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -692,6 +831,16 @@
    "matched": 10
   },
   {
+   "name": "Hired by Matrix",
+   "ats": "smartrecruiters",
+   "key": "hiredbymatrix",
+   "ok": true,
+   "fetched": 1,
+   "error": null,
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Homebound",
    "ats": "ashby",
    "key": "homebound",
@@ -706,7 +855,7 @@
    "ats": "greenhouse",
    "key": "hubspotjobs",
    "ok": true,
-   "fetched": 65,
+   "fetched": 63,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -747,6 +896,16 @@
    "key": "moment",
    "ok": true,
    "fetched": 13,
+   "error": null,
+   "discovered": false,
+   "matched": 1
+  },
+  {
+   "name": "Newell Brands",
+   "ats": "successfactors",
+   "key": "https://jobs.newellbrands.com",
+   "ok": true,
+   "fetched": 403,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -796,10 +955,20 @@
    "ats": "oracle",
    "key": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch",
    "ok": true,
-   "fetched": 594,
+   "fetched": 593,
    "error": null,
    "discovered": false,
    "matched": 0
+  },
+  {
+   "name": "Piedmont Driving Club",
+   "ats": "icims",
+   "key": "https://careers-piedmont.icims.com",
+   "ok": true,
+   "fetched": 197,
+   "error": null,
+   "discovered": true,
+   "matched": 2
   },
   {
    "name": "Pindrop",
@@ -856,7 +1025,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 291,
+   "fetched": 298,
    "error": null,
    "discovered": false,
    "matched": 5
@@ -906,7 +1075,7 @@
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 293,
+   "fetched": 294,
    "error": null,
    "discovered": false,
    "matched": 0
