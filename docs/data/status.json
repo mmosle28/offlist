@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-08T22:00Z",
+ "updated": "2026-12-10T01:00Z",
  "companies": [
-  {
-   "name": "Adoreal",
-   "ats": "guess",
-   "key": [
-    "adoreal"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: adoreal)",
-   "discovered": true,
-   "matched": 0
-  },
   {
    "name": "Adzuna (search)",
    "ats": "adzuna",
@@ -94,6 +82,18 @@
    "matched": 0
   },
   {
+   "name": "Foxfruit",
+   "ats": "guess",
+   "key": [
+    "foxfruit"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: foxfruit)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Genuine Parts",
    "ats": "workday",
    "key": "https://genpt.wd1.myworkdayjobs.com/Careers",
@@ -111,20 +111,6 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Gwinnett Technical College",
-   "ats": "guess",
-   "key": [
-    "gwinnetttechnicalcollege",
-    "gwinnett-technical-college",
-    "gwinnett"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: gwinnetttechnicalcollege, gwinnett-technical-college, gwinnett)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -163,6 +149,20 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: insightsoftware, insight-software)",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Integrated Technology Strategies, Inc.",
+   "ats": "guess",
+   "key": [
+    "integratedtechnologystrategies",
+    "integrated-technology-strategies",
+    "integrated"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: integratedtechnologystrategies, integrated-technology-strategies, integrated)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -214,16 +214,26 @@
    "matched": 0
   },
   {
-   "name": "Raymond James Financial, Inc.",
+   "name": "Pidgin",
    "ats": "guess",
    "key": [
-    "raymondjamesfinancial",
-    "raymond-james-financial",
-    "raymond"
+    "pidgin"
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: raymondjamesfinancial, raymond-james-financial, raymond)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: pidgin)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
+   "name": "Pronghorn",
+   "ats": "guess",
+   "key": [
+    "pronghorn"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: pronghorn)",
    "discovered": true,
    "matched": 0
   },
@@ -363,20 +373,6 @@
    "matched": 0
   },
   {
-   "name": "Voya Financial",
-   "ats": "guess",
-   "key": [
-    "voyafinancial",
-    "voya-financial",
-    "voya"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: voyafinancial, voya-financial, voya)",
-   "discovered": true,
-   "matched": 0
-  },
-  {
    "name": "Atlanta Regional Commission",
    "ats": "manual",
    "key": "https://www.governmentjobs.com/careers/atlantaregional",
@@ -511,7 +507,7 @@
    "ats": "greenhouse",
    "key": "agilysys",
    "ok": true,
-   "fetched": 11,
+   "fetched": 12,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -521,7 +517,7 @@
    "ats": "greenhouse",
    "key": "anthropic",
    "ok": true,
-   "fetched": 678,
+   "fetched": 683,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -541,7 +537,7 @@
    "ats": "greenhouse",
    "key": "bandwidth",
    "ok": true,
-   "fetched": 31,
+   "fetched": 33,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -561,7 +557,7 @@
    "ats": "greenhouse",
    "key": "brex",
    "ok": true,
-   "fetched": 261,
+   "fetched": 271,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -581,7 +577,7 @@
    "ats": "greenhouse",
    "key": "carvana",
    "ok": true,
-   "fetched": 1507,
+   "fetched": 1499,
    "error": null,
    "discovered": false,
    "matched": 6
@@ -591,7 +587,7 @@
    "ats": "ashby",
    "key": "decagon",
    "ok": true,
-   "fetched": 91,
+   "fetched": 89,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -631,7 +627,7 @@
    "ats": "greenhouse",
    "key": "gleanwork",
    "ok": true,
-   "fetched": 115,
+   "fetched": 112,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -661,7 +657,7 @@
    "ats": "greenhouse",
    "key": "gusto",
    "ok": true,
-   "fetched": 82,
+   "fetched": 80,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -681,7 +677,7 @@
    "ats": "ashby",
    "key": "happyrobot.ai",
    "ok": true,
-   "fetched": 33,
+   "fetched": 34,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -721,7 +717,7 @@
    "ats": "greenhouse",
    "key": "hubspotjobs",
    "ok": true,
-   "fetched": 60,
+   "fetched": 51,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -731,7 +727,7 @@
    "ats": "greenhouse",
    "key": "kaseya",
    "ok": true,
-   "fetched": 85,
+   "fetched": 84,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -741,7 +737,7 @@
    "ats": "greenhouse",
    "key": "klaviyo",
    "ok": true,
-   "fetched": 126,
+   "fetched": 125,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -751,7 +747,7 @@
    "ats": "greenhouse",
    "key": "litmos",
    "ok": true,
-   "fetched": 14,
+   "fetched": 13,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -771,7 +767,7 @@
    "ats": "successfactors",
    "key": "https://jobs.newellbrands.com",
    "ok": true,
-   "fetched": 391,
+   "fetched": 392,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -801,7 +797,7 @@
    "ats": "greenhouse",
    "key": "onetrust",
    "ok": true,
-   "fetched": 97,
+   "fetched": 102,
    "error": null,
    "discovered": false,
    "matched": 3
@@ -811,7 +807,7 @@
    "ats": "ashby",
    "key": "openai",
    "ok": true,
-   "fetched": 883,
+   "fetched": 877,
    "error": null,
    "discovered": false,
    "matched": 11
@@ -821,7 +817,7 @@
    "ats": "oracle",
    "key": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch",
    "ok": true,
-   "fetched": 594,
+   "fetched": 587,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -831,10 +827,10 @@
    "ats": "icims",
    "key": "https://careers-piedmont.icims.com",
    "ok": true,
-   "fetched": 219,
+   "fetched": 210,
    "error": null,
    "discovered": true,
-   "matched": 1
+   "matched": 0
   },
   {
    "name": "Pindrop",
@@ -851,7 +847,7 @@
    "ats": "greenhouse",
    "key": "prizepicks",
    "ok": true,
-   "fetched": 23,
+   "fetched": 25,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -891,7 +887,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 306,
+   "fetched": 313,
    "error": null,
    "discovered": false,
    "matched": 5
@@ -901,7 +897,7 @@
    "ats": "ashby",
    "key": "scan-com",
    "ok": true,
-   "fetched": 18,
+   "fetched": 17,
    "error": null,
    "discovered": true,
    "matched": 1
@@ -921,7 +917,7 @@
    "ats": "ashby",
    "key": "sierra",
    "ok": true,
-   "fetched": 199,
+   "fetched": 198,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -941,17 +937,17 @@
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 274,
+   "fetched": 275,
    "error": null,
    "discovered": false,
-   "matched": 0
+   "matched": 1
   },
   {
    "name": "Vendavo",
    "ats": "lever",
    "key": "vendavo",
    "ok": true,
-   "fetched": 10,
+   "fetched": 9,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -961,7 +957,7 @@
    "ats": "ashby",
    "key": "writer",
    "ok": true,
-   "fetched": 47,
+   "fetched": 48,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -971,7 +967,7 @@
    "ats": "ashby",
    "key": "n8n",
    "ok": true,
-   "fetched": 83,
+   "fetched": 81,
    "error": null,
    "discovered": false,
    "matched": 1
