@@ -1,16 +1,6 @@
 {
- "updated": "2026-12-10T01:00Z",
+ "updated": "2026-12-11T03:40Z",
  "companies": [
-  {
-   "name": "Adzuna (search)",
-   "ats": "adzuna",
-   "key": null,
-   "ok": false,
-   "fetched": 0,
-   "error": "HTTP 503",
-   "feed": true,
-   "matched": 0
-  },
   {
    "name": "Bakkt",
    "ats": "guess",
@@ -62,6 +52,18 @@
    "matched": 0
   },
   {
+   "name": "Deloitte",
+   "ats": "guess",
+   "key": [
+    "deloitte"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: deloitte)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Elevance Health",
    "ats": "workday",
    "key": "https://elevancehealth.wd1.myworkdayjobs.com/ANT",
@@ -79,18 +81,6 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Foxfruit",
-   "ats": "guess",
-   "key": [
-    "foxfruit"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: foxfruit)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -152,20 +142,6 @@
    "matched": 0
   },
   {
-   "name": "Integrated Technology Strategies, Inc.",
-   "ats": "guess",
-   "key": [
-    "integratedtechnologystrategies",
-    "integrated-technology-strategies",
-    "integrated"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: integratedtechnologystrategies, integrated-technology-strategies, integrated)",
-   "discovered": true,
-   "matched": 0
-  },
-  {
    "name": "Mailchimp",
    "ats": "guess",
    "key": [
@@ -185,6 +161,28 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Newell Brands",
+   "ats": "successfactors",
+   "key": "https://jobs.newellbrands.com",
+   "ok": false,
+   "fetched": 0,
+   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
+   "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Nexiva Inc",
+   "ats": "guess",
+   "key": [
+    "nexiva"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: nexiva)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -214,26 +212,16 @@
    "matched": 0
   },
   {
-   "name": "Pidgin",
+   "name": "Pronghorn Initiative Holdings LLC",
    "ats": "guess",
    "key": [
-    "pidgin"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: pidgin)",
-   "discovered": true,
-   "matched": 0
-  },
-  {
-   "name": "Pronghorn",
-   "ats": "guess",
-   "key": [
+    "pronghorninitiative",
+    "pronghorn-initiative",
     "pronghorn"
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: pronghorn)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: pronghorninitiative, pronghorn-initiative, pronghorn)",
    "discovered": true,
    "matched": 0
   },
@@ -312,6 +300,19 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: sharecare, sharecareinc)",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Southern National Roofing",
+   "ats": "guess",
+   "key": [
+    "southernnationalroofing",
+    "southern-national-roofing"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: southernnationalroofing, southern-national-roofing)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -493,11 +494,21 @@
    "matched": 0
   },
   {
+   "name": "Adzuna (search)",
+   "ats": "adzuna",
+   "key": null,
+   "ok": true,
+   "fetched": 209,
+   "error": null,
+   "feed": true,
+   "matched": 27
+  },
+  {
    "name": "Agent So Fearth",
    "ats": "ashby",
    "key": "agent",
    "ok": true,
-   "fetched": 25,
+   "fetched": 22,
    "error": null,
    "discovered": true,
    "matched": 0
@@ -507,7 +518,7 @@
    "ats": "greenhouse",
    "key": "agilysys",
    "ok": true,
-   "fetched": 12,
+   "fetched": 16,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -517,7 +528,7 @@
    "ats": "greenhouse",
    "key": "anthropic",
    "ok": true,
-   "fetched": 683,
+   "fetched": 705,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -527,7 +538,7 @@
    "ats": "greenhouse",
    "key": "axon",
    "ok": true,
-   "fetched": 462,
+   "fetched": 470,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -537,7 +548,7 @@
    "ats": "greenhouse",
    "key": "bandwidth",
    "ok": true,
-   "fetched": 33,
+   "fetched": 35,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -547,7 +558,7 @@
    "ats": "greenhouse",
    "key": "bark",
    "ok": true,
-   "fetched": 1,
+   "fetched": 0,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -557,7 +568,7 @@
    "ats": "greenhouse",
    "key": "brex",
    "ok": true,
-   "fetched": 271,
+   "fetched": 278,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -577,10 +588,10 @@
    "ats": "greenhouse",
    "key": "carvana",
    "ok": true,
-   "fetched": 1499,
+   "fetched": 1496,
    "error": null,
    "discovered": false,
-   "matched": 6
+   "matched": 3
   },
   {
    "name": "Decagon",
@@ -617,7 +628,7 @@
    "ats": "ashby",
    "key": "fullstory",
    "ok": true,
-   "fetched": 13,
+   "fetched": 14,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -627,7 +638,7 @@
    "ats": "greenhouse",
    "key": "gleanwork",
    "ok": true,
-   "fetched": 112,
+   "fetched": 109,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -657,7 +668,7 @@
    "ats": "greenhouse",
    "key": "gusto",
    "ok": true,
-   "fetched": 80,
+   "fetched": 84,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -677,7 +688,7 @@
    "ats": "ashby",
    "key": "happyrobot.ai",
    "ok": true,
-   "fetched": 34,
+   "fetched": 35,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -687,7 +698,7 @@
    "ats": "ashby",
    "key": "harvey",
    "ok": true,
-   "fetched": 351,
+   "fetched": 343,
    "error": null,
    "discovered": false,
    "matched": 3
@@ -727,7 +738,7 @@
    "ats": "greenhouse",
    "key": "kaseya",
    "ok": true,
-   "fetched": 84,
+   "fetched": 79,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -737,7 +748,7 @@
    "ats": "greenhouse",
    "key": "klaviyo",
    "ok": true,
-   "fetched": 125,
+   "fetched": 128,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -763,21 +774,11 @@
    "matched": 1
   },
   {
-   "name": "Newell Brands",
-   "ats": "successfactors",
-   "key": "https://jobs.newellbrands.com",
-   "ok": true,
-   "fetched": 392,
-   "error": null,
-   "discovered": false,
-   "matched": 1
-  },
-  {
    "name": "Nooks",
    "ats": "ashby",
    "key": "nooks",
    "ok": true,
-   "fetched": 67,
+   "fetched": 66,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -797,7 +798,7 @@
    "ats": "greenhouse",
    "key": "onetrust",
    "ok": true,
-   "fetched": 102,
+   "fetched": 100,
    "error": null,
    "discovered": false,
    "matched": 3
@@ -807,7 +808,7 @@
    "ats": "ashby",
    "key": "openai",
    "ok": true,
-   "fetched": 877,
+   "fetched": 902,
    "error": null,
    "discovered": false,
    "matched": 11
@@ -817,7 +818,7 @@
    "ats": "oracle",
    "key": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch",
    "ok": true,
-   "fetched": 587,
+   "fetched": 611,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -827,10 +828,10 @@
    "ats": "icims",
    "key": "https://careers-piedmont.icims.com",
    "ok": true,
-   "fetched": 210,
+   "fetched": 209,
    "error": null,
    "discovered": true,
-   "matched": 0
+   "matched": 1
   },
   {
    "name": "Pindrop",
@@ -847,10 +848,10 @@
    "ats": "greenhouse",
    "key": "prizepicks",
    "ok": true,
-   "fetched": 25,
+   "fetched": 24,
    "error": null,
    "discovered": false,
-   "matched": 1
+   "matched": 2
   },
   {
    "name": "ProSidian Consulting, LLC",
@@ -877,7 +878,7 @@
    "ats": "greenhouse",
    "key": "salesloft",
    "ok": true,
-   "fetched": 18,
+   "fetched": 17,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -887,7 +888,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 313,
+   "fetched": 309,
    "error": null,
    "discovered": false,
    "matched": 5
@@ -927,7 +928,7 @@
    "ats": "ashby",
    "key": "simile",
    "ok": true,
-   "fetched": 17,
+   "fetched": 18,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -937,10 +938,10 @@
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 275,
+   "fetched": 278,
    "error": null,
    "discovered": false,
-   "matched": 1
+   "matched": 0
   },
   {
    "name": "Vendavo",
@@ -957,7 +958,7 @@
    "ats": "ashby",
    "key": "writer",
    "ok": true,
-   "fetched": 48,
+   "fetched": 49,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -967,7 +968,7 @@
    "ats": "ashby",
    "key": "n8n",
    "ok": true,
-   "fetched": 81,
+   "fetched": 84,
    "error": null,
    "discovered": false,
    "matched": 1
