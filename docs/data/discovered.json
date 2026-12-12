@@ -11,12 +11,20 @@
  },
  "3MP Atlanta": {
   "first": "2026-12-11",
-  "found": false,
-  "last_try": "2000-01-01",
+  "found": true,
+  "last_try": "2026-12-12",
   "slugs": [
    "3mpatlanta",
    "3mp-atlanta",
    "3mp"
+  ]
+ },
+ "AIL": {
+  "first": "2026-12-12",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "ail"
   ]
  },
  "Adoreal": {
@@ -30,7 +38,7 @@
  "Agent So Fearth": {
   "first": "2026-11-27",
   "found": true,
-  "last_try": "2026-12-11",
+  "last_try": "2026-12-12",
   "slugs": [
    "agentsofearth",
    "agent-so-fearth",
@@ -178,7 +186,7 @@
  "Hired by Matrix": {
   "first": "2026-12-05",
   "found": true,
-  "last_try": "2026-12-11",
+  "last_try": "2026-12-12",
   "slugs": [
    "hiredbymatrix",
    "hired-by-matrix",
@@ -205,8 +213,8 @@
  },
  "Incident IQ": {
   "first": "2026-12-11",
-  "found": false,
-  "last_try": "2000-01-01",
+  "found": true,
+  "last_try": "2026-12-12",
   "slugs": [
    "incidentiq",
    "incident-iq",
@@ -226,7 +234,7 @@
  "Jobot": {
   "first": "2026-12-11",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-12",
   "slugs": [
    "jobot"
   ]
@@ -254,7 +262,7 @@
  "Modalways": {
   "first": "2026-11-27",
   "found": false,
-  "last_try": "2026-11-28",
+  "last_try": "2026-12-12",
   "slugs": [
    "modalways"
   ]
@@ -286,7 +294,7 @@
  "Piedmont Driving Club": {
   "first": "2026-12-05",
   "found": true,
-  "last_try": "2026-12-11",
+  "last_try": "2026-12-12",
   "slugs": [
    "piedmontdrivingclub",
    "piedmont-driving-club",
@@ -296,7 +304,7 @@
  "ProSidian Consulting, LLC": {
   "first": "2026-12-04",
   "found": true,
-  "last_try": "2026-12-11",
+  "last_try": "2026-12-12",
   "slugs": [
    "prosidianconsulting",
    "prosidian-consulting",
@@ -342,7 +350,7 @@
  "Scan.com": {
   "first": "2026-11-22",
   "found": true,
-  "last_try": "2026-12-11",
+  "last_try": "2026-12-12",
   "slugs": [
    "scancom",
    "scan-com",

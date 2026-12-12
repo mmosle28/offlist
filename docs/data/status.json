@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:40Z",
+ "updated": "2026-12-12T03:31Z",
  "companies": [
   {
    "name": "Bakkt",
@@ -49,18 +49,6 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Deloitte",
-   "ats": "guess",
-   "key": [
-    "deloitte"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: deloitte)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -142,6 +130,18 @@
    "matched": 0
   },
   {
+   "name": "Jobot",
+   "ats": "guess",
+   "key": [
+    "jobot"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: jobot)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Mailchimp",
    "ats": "guess",
    "key": [
@@ -164,24 +164,14 @@
    "matched": 0
   },
   {
-   "name": "Newell Brands",
-   "ats": "successfactors",
-   "key": "https://jobs.newellbrands.com",
-   "ok": false,
-   "fetched": 0,
-   "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>",
-   "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Nexiva Inc",
+   "name": "Modalways",
    "ats": "guess",
    "key": [
-    "nexiva"
+    "modalways"
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: nexiva)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: modalways)",
    "discovered": true,
    "matched": 0
   },
@@ -209,20 +199,6 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: patientco, patient-co)",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Pronghorn Initiative Holdings LLC",
-   "ats": "guess",
-   "key": [
-    "pronghorninitiative",
-    "pronghorn-initiative",
-    "pronghorn"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: pronghorninitiative, pronghorn-initiative, pronghorn)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -300,19 +276,6 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: sharecare, sharecareinc)",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Southern National Roofing",
-   "ats": "guess",
-   "key": [
-    "southernnationalroofing",
-    "southern-national-roofing"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: southernnationalroofing, southern-national-roofing)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -494,14 +457,24 @@
    "matched": 0
   },
   {
+   "name": "3MP Atlanta",
+   "ats": "smartrecruiters",
+   "key": "3mpatlanta",
+   "ok": true,
+   "fetched": 1,
+   "error": null,
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Adzuna (search)",
    "ats": "adzuna",
    "key": null,
    "ok": true,
-   "fetched": 209,
+   "fetched": 206,
    "error": null,
    "feed": true,
-   "matched": 27
+   "matched": 26
   },
   {
    "name": "Agent So Fearth",
@@ -528,7 +501,7 @@
    "ats": "greenhouse",
    "key": "anthropic",
    "ok": true,
-   "fetched": 705,
+   "fetched": 717,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -538,7 +511,7 @@
    "ats": "greenhouse",
    "key": "axon",
    "ok": true,
-   "fetched": 470,
+   "fetched": 466,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -548,7 +521,7 @@
    "ats": "greenhouse",
    "key": "bandwidth",
    "ok": true,
-   "fetched": 35,
+   "fetched": 40,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -568,7 +541,7 @@
    "ats": "greenhouse",
    "key": "brex",
    "ok": true,
-   "fetched": 278,
+   "fetched": 285,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -588,7 +561,7 @@
    "ats": "greenhouse",
    "key": "carvana",
    "ok": true,
-   "fetched": 1496,
+   "fetched": 1547,
    "error": null,
    "discovered": false,
    "matched": 3
@@ -598,7 +571,7 @@
    "ats": "ashby",
    "key": "decagon",
    "ok": true,
-   "fetched": 89,
+   "fetched": 88,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -638,7 +611,7 @@
    "ats": "greenhouse",
    "key": "gleanwork",
    "ok": true,
-   "fetched": 109,
+   "fetched": 108,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -668,7 +641,7 @@
    "ats": "greenhouse",
    "key": "gusto",
    "ok": true,
-   "fetched": 84,
+   "fetched": 85,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -678,7 +651,7 @@
    "ats": "ashby",
    "key": "hcompany",
    "ok": true,
-   "fetched": 27,
+   "fetched": 28,
    "error": null,
    "discovered": false,
    "matched": 3
@@ -688,7 +661,7 @@
    "ats": "ashby",
    "key": "happyrobot.ai",
    "ok": true,
-   "fetched": 35,
+   "fetched": 34,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -698,10 +671,10 @@
    "ats": "ashby",
    "key": "harvey",
    "ok": true,
-   "fetched": 343,
+   "fetched": 337,
    "error": null,
    "discovered": false,
-   "matched": 3
+   "matched": 6
   },
   {
    "name": "Hired by Matrix",
@@ -734,11 +707,21 @@
    "matched": 1
   },
   {
+   "name": "Incident IQ",
+   "ats": "greenhouse",
+   "key": "incidentiq",
+   "ok": true,
+   "fetched": 2,
+   "error": null,
+   "discovered": true,
+   "matched": 1
+  },
+  {
    "name": "Kaseya",
    "ats": "greenhouse",
    "key": "kaseya",
    "ok": true,
-   "fetched": 79,
+   "fetched": 81,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -748,7 +731,7 @@
    "ats": "greenhouse",
    "key": "klaviyo",
    "ok": true,
-   "fetched": 128,
+   "fetched": 126,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -758,7 +741,7 @@
    "ats": "greenhouse",
    "key": "litmos",
    "ok": true,
-   "fetched": 13,
+   "fetched": 14,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -774,11 +757,21 @@
    "matched": 1
   },
   {
+   "name": "Newell Brands",
+   "ats": "successfactors",
+   "key": "https://jobs.newellbrands.com",
+   "ok": true,
+   "fetched": 393,
+   "error": null,
+   "discovered": false,
+   "matched": 2
+  },
+  {
    "name": "Nooks",
    "ats": "ashby",
    "key": "nooks",
    "ok": true,
-   "fetched": 66,
+   "fetched": 65,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -798,7 +791,7 @@
    "ats": "greenhouse",
    "key": "onetrust",
    "ok": true,
-   "fetched": 100,
+   "fetched": 102,
    "error": null,
    "discovered": false,
    "matched": 3
@@ -808,10 +801,10 @@
    "ats": "ashby",
    "key": "openai",
    "ok": true,
-   "fetched": 902,
+   "fetched": 905,
    "error": null,
    "discovered": false,
-   "matched": 11
+   "matched": 10
   },
   {
    "name": "Oracle",
@@ -828,17 +821,17 @@
    "ats": "icims",
    "key": "https://careers-piedmont.icims.com",
    "ok": true,
-   "fetched": 209,
+   "fetched": 207,
    "error": null,
    "discovered": true,
-   "matched": 1
+   "matched": 2
   },
   {
    "name": "Pindrop",
    "ats": "greenhouse",
    "key": "pindropsecurity",
    "ok": true,
-   "fetched": 23,
+   "fetched": 21,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -848,7 +841,7 @@
    "ats": "greenhouse",
    "key": "prizepicks",
    "ok": true,
-   "fetched": 24,
+   "fetched": 22,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -888,7 +881,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 309,
+   "fetched": 314,
    "error": null,
    "discovered": false,
    "matched": 5
@@ -918,7 +911,7 @@
    "ats": "ashby",
    "key": "sierra",
    "ok": true,
-   "fetched": 198,
+   "fetched": 201,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -938,7 +931,7 @@
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 278,
+   "fetched": 268,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -948,7 +941,7 @@
    "ats": "lever",
    "key": "vendavo",
    "ok": true,
-   "fetched": 9,
+   "fetched": 8,
    "error": null,
    "discovered": false,
    "matched": 0
