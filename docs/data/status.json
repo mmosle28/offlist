@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-15T07:49Z",
+ "updated": "2026-12-16T04:48Z",
  "companies": [
+  {
+   "name": "Accenture",
+   "ats": "guess",
+   "key": [
+    "accenture"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: accenture)",
+   "discovered": true,
+   "matched": 0
+  },
   {
    "name": "Bakkt",
    "ats": "guess",
@@ -49,6 +61,18 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "CyberCoders",
+   "ats": "guess",
+   "key": [
+    "cybercoders"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: cybercoders)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -255,20 +279,6 @@
    "matched": 0
   },
   {
-   "name": "Smurfit Westrock",
-   "ats": "guess",
-   "key": [
-    "smurfitwestrock",
-    "smurfit-westrock",
-    "smurfit"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: smurfitwestrock, smurfit-westrock, smurfit)",
-   "discovered": true,
-   "matched": 0
-  },
-  {
    "name": "Stord",
    "ats": "guess",
    "key": [
@@ -461,10 +471,10 @@
    "ats": "adzuna",
    "key": null,
    "ok": true,
-   "fetched": 202,
+   "fetched": 203,
    "error": null,
    "feed": true,
-   "matched": 28
+   "matched": 27
   },
   {
    "name": "Agent So Fearth",
@@ -491,7 +501,7 @@
    "ats": "greenhouse",
    "key": "anthropic",
    "ok": true,
-   "fetched": 718,
+   "fetched": 720,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -501,7 +511,7 @@
    "ats": "greenhouse",
    "key": "axon",
    "ok": true,
-   "fetched": 468,
+   "fetched": 461,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -531,7 +541,7 @@
    "ats": "greenhouse",
    "key": "brex",
    "ok": true,
-   "fetched": 280,
+   "fetched": 273,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -551,10 +561,10 @@
    "ats": "greenhouse",
    "key": "carvana",
    "ok": true,
-   "fetched": 1509,
+   "fetched": 1510,
    "error": null,
    "discovered": false,
-   "matched": 3
+   "matched": 4
   },
   {
    "name": "Decagon",
@@ -631,7 +641,7 @@
    "ats": "greenhouse",
    "key": "gusto",
    "ok": true,
-   "fetched": 85,
+   "fetched": 88,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -651,7 +661,7 @@
    "ats": "ashby",
    "key": "happyrobot.ai",
    "ok": true,
-   "fetched": 34,
+   "fetched": 38,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -661,7 +671,7 @@
    "ats": "ashby",
    "key": "harvey",
    "ok": true,
-   "fetched": 340,
+   "fetched": 341,
    "error": null,
    "discovered": false,
    "matched": 8
@@ -691,10 +701,10 @@
    "ats": "greenhouse",
    "key": "hubspotjobs",
    "ok": true,
-   "fetched": 50,
+   "fetched": 36,
    "error": null,
    "discovered": false,
-   "matched": 1
+   "matched": 0
   },
   {
    "name": "Incident IQ",
@@ -711,7 +721,7 @@
    "ats": "greenhouse",
    "key": "kaseya",
    "ok": true,
-   "fetched": 80,
+   "fetched": 82,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -721,7 +731,7 @@
    "ats": "greenhouse",
    "key": "klaviyo",
    "ok": true,
-   "fetched": 127,
+   "fetched": 128,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -751,10 +761,10 @@
    "ats": "successfactors",
    "key": "https://jobs.newellbrands.com",
    "ok": true,
-   "fetched": 386,
+   "fetched": 387,
    "error": null,
    "discovered": false,
-   "matched": 2
+   "matched": 3
   },
   {
    "name": "Nooks",
@@ -781,7 +791,7 @@
    "ats": "greenhouse",
    "key": "onetrust",
    "ok": true,
-   "fetched": 102,
+   "fetched": 103,
    "error": null,
    "discovered": false,
    "matched": 3
@@ -791,7 +801,7 @@
    "ats": "ashby",
    "key": "openai",
    "ok": true,
-   "fetched": 906,
+   "fetched": 902,
    "error": null,
    "discovered": false,
    "matched": 10
@@ -801,7 +811,7 @@
    "ats": "oracle",
    "key": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch",
    "ok": true,
-   "fetched": 601,
+   "fetched": 603,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -811,10 +821,10 @@
    "ats": "icims",
    "key": "https://careers-piedmont.icims.com",
    "ok": true,
-   "fetched": 204,
+   "fetched": 207,
    "error": null,
    "discovered": true,
-   "matched": 0
+   "matched": 1
   },
   {
    "name": "Pindrop",
@@ -871,7 +881,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 318,
+   "fetched": 304,
    "error": null,
    "discovered": false,
    "matched": 5
@@ -881,7 +891,7 @@
    "ats": "ashby",
    "key": "scan-com",
    "ok": true,
-   "fetched": 16,
+   "fetched": 17,
    "error": null,
    "discovered": true,
    "matched": 1
@@ -921,17 +931,17 @@
    "ats": "icims",
    "key": "https://careers-piedmont.icims.com",
    "ok": true,
-   "fetched": 204,
+   "fetched": 207,
    "error": null,
    "discovered": true,
-   "matched": 0
+   "matched": 1
   },
   {
    "name": "Toast",
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 258,
+   "fetched": 305,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -951,7 +961,7 @@
    "ats": "ashby",
    "key": "writer",
    "ok": true,
-   "fetched": 49,
+   "fetched": 50,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -961,7 +971,7 @@
    "ats": "ashby",
    "key": "n8n",
    "ok": true,
-   "fetched": 80,
+   "fetched": 78,
    "error": null,
    "discovered": false,
    "matched": 1
