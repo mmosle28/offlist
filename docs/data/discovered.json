@@ -492,5 +492,15 @@
    "year-up-united",
    "year"
   ]
+ },
+ "ZOLL Medical": {
+  "first": "2026-12-16",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "zollmedical",
+   "zoll-medical",
+   "zoll"
+  ]
  }
 }
