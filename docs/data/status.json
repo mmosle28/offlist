@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:59Z",
+ "updated": "2026-12-17T16:45Z",
  "companies": [
   {
    "name": "Bakkt",
@@ -49,6 +49,18 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Cognizant",
+   "ats": "guess",
+   "key": [
+    "cognizant"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: cognizant)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -178,6 +190,16 @@
    "matched": 0
   },
   {
+   "name": "Piedmont Driving Club",
+   "ats": "icims",
+   "key": "https://careers-piedmont.icims.com",
+   "ok": false,
+   "fetched": 0,
+   "error": "HTTP 520",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Rently",
    "ats": "guess",
    "key": [
@@ -303,6 +325,16 @@
    "matched": 0
   },
   {
+   "name": "The Piedmont Group",
+   "ats": "icims",
+   "key": "https://careers-piedmont.icims.com",
+   "ok": false,
+   "fetched": 0,
+   "error": "HTTP 520",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Truist",
    "ats": "workday",
    "key": "https://truist.wd1.myworkdayjobs.com/Careers",
@@ -310,6 +342,34 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Year Up United",
+   "ats": "guess",
+   "key": [
+    "yearupunited",
+    "year-up-united",
+    "year"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: yearupunited, year-up-united, year)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
+   "name": "ZOLL Medical",
+   "ats": "guess",
+   "key": [
+    "zollmedical",
+    "zoll-medical",
+    "zoll"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: zollmedical, zoll-medical, zoll)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -447,10 +507,10 @@
    "ats": "adzuna",
    "key": null,
    "ok": true,
-   "fetched": 205,
+   "fetched": 197,
    "error": null,
    "feed": true,
-   "matched": 29
+   "matched": 27
   },
   {
    "name": "Agent So Fearth",
@@ -477,7 +537,7 @@
    "ats": "greenhouse",
    "key": "anthropic",
    "ok": true,
-   "fetched": 719,
+   "fetched": 720,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -487,7 +547,7 @@
    "ats": "greenhouse",
    "key": "axon",
    "ok": true,
-   "fetched": 462,
+   "fetched": 456,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -497,7 +557,7 @@
    "ats": "greenhouse",
    "key": "bandwidth",
    "ok": true,
-   "fetched": 39,
+   "fetched": 41,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -517,7 +577,7 @@
    "ats": "greenhouse",
    "key": "brex",
    "ok": true,
-   "fetched": 272,
+   "fetched": 274,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -537,7 +597,7 @@
    "ats": "greenhouse",
    "key": "carvana",
    "ok": true,
-   "fetched": 1511,
+   "fetched": 1495,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -547,7 +607,7 @@
    "ats": "ashby",
    "key": "decagon",
    "ok": true,
-   "fetched": 88,
+   "fetched": 90,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -587,7 +647,7 @@
    "ats": "greenhouse",
    "key": "gleanwork",
    "ok": true,
-   "fetched": 109,
+   "fetched": 108,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -597,7 +657,7 @@
    "ats": "lever",
    "key": "greenlight",
    "ok": true,
-   "fetched": 10,
+   "fetched": 9,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -617,7 +677,7 @@
    "ats": "greenhouse",
    "key": "gusto",
    "ok": true,
-   "fetched": 89,
+   "fetched": 88,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -637,7 +697,7 @@
    "ats": "ashby",
    "key": "happyrobot.ai",
    "ok": true,
-   "fetched": 39,
+   "fetched": 40,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -647,7 +707,7 @@
    "ats": "ashby",
    "key": "harvey",
    "ok": true,
-   "fetched": 338,
+   "fetched": 321,
    "error": null,
    "discovered": false,
    "matched": 8
@@ -677,7 +737,7 @@
    "ats": "greenhouse",
    "key": "hubspotjobs",
    "ok": true,
-   "fetched": 34,
+   "fetched": 35,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -697,7 +757,7 @@
    "ats": "greenhouse",
    "key": "kaseya",
    "ok": true,
-   "fetched": 81,
+   "fetched": 82,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -707,7 +767,7 @@
    "ats": "greenhouse",
    "key": "klaviyo",
    "ok": true,
-   "fetched": 132,
+   "fetched": 134,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -737,7 +797,7 @@
    "ats": "successfactors",
    "key": "https://jobs.newellbrands.com",
    "ok": true,
-   "fetched": 386,
+   "fetched": 389,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -767,7 +827,7 @@
    "ats": "greenhouse",
    "key": "onetrust",
    "ok": true,
-   "fetched": 107,
+   "fetched": 109,
    "error": null,
    "discovered": false,
    "matched": 3
@@ -777,7 +837,7 @@
    "ats": "ashby",
    "key": "openai",
    "ok": true,
-   "fetched": 905,
+   "fetched": 894,
    "error": null,
    "discovered": false,
    "matched": 10
@@ -787,20 +847,10 @@
    "ats": "oracle",
    "key": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch",
    "ok": true,
-   "fetched": 611,
+   "fetched": 612,
    "error": null,
    "discovered": false,
    "matched": 0
-  },
-  {
-   "name": "Piedmont Driving Club",
-   "ats": "icims",
-   "key": "https://careers-piedmont.icims.com",
-   "ok": true,
-   "fetched": 199,
-   "error": null,
-   "discovered": true,
-   "matched": 1
   },
   {
    "name": "Pindrop",
@@ -857,7 +907,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 303,
+   "fetched": 302,
    "error": null,
    "discovered": false,
    "matched": 5
@@ -867,7 +917,7 @@
    "ats": "ashby",
    "key": "scan-com",
    "ok": true,
-   "fetched": 17,
+   "fetched": 18,
    "error": null,
    "discovered": true,
    "matched": 0
@@ -887,7 +937,7 @@
    "ats": "ashby",
    "key": "sierra",
    "ok": true,
-   "fetched": 199,
+   "fetched": 198,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -903,21 +953,11 @@
    "matched": 4
   },
   {
-   "name": "The Piedmont Group",
-   "ats": "icims",
-   "key": "https://careers-piedmont.icims.com",
-   "ok": true,
-   "fetched": 199,
-   "error": null,
-   "discovered": true,
-   "matched": 1
-  },
-  {
    "name": "Toast",
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 310,
+   "fetched": 302,
    "error": null,
    "discovered": false,
    "matched": 0
