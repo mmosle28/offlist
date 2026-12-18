@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:45Z",
+ "updated": "2026-12-18T16:25Z",
  "companies": [
   {
    "name": "Bakkt",
@@ -52,18 +52,6 @@
    "matched": 0
   },
   {
-   "name": "Cognizant",
-   "ats": "guess",
-   "key": [
-    "cognizant"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: cognizant)",
-   "discovered": true,
-   "matched": 0
-  },
-  {
    "name": "Elevance Health",
    "ats": "workday",
    "key": "https://elevancehealth.wd1.myworkdayjobs.com/ANT",
@@ -101,6 +89,18 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "GovCIO",
+   "ats": "guess",
+   "key": [
+    "govcio"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: govcio)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -187,16 +187,6 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: patientco, patient-co)",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Piedmont Driving Club",
-   "ats": "icims",
-   "key": "https://careers-piedmont.icims.com",
-   "ok": false,
-   "fetched": 0,
-   "error": "HTTP 520",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -291,6 +281,18 @@
    "matched": 0
   },
   {
+   "name": "Stryker",
+   "ats": "guess",
+   "key": [
+    "stryker"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: stryker)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Terminus",
    "ats": "guess",
    "key": [
@@ -325,16 +327,6 @@
    "matched": 0
   },
   {
-   "name": "The Piedmont Group",
-   "ats": "icims",
-   "key": "https://careers-piedmont.icims.com",
-   "ok": false,
-   "fetched": 0,
-   "error": "HTTP 520",
-   "discovered": true,
-   "matched": 0
-  },
-  {
    "name": "Truist",
    "ats": "workday",
    "key": "https://truist.wd1.myworkdayjobs.com/Careers",
@@ -342,34 +334,6 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Year Up United",
-   "ats": "guess",
-   "key": [
-    "yearupunited",
-    "year-up-united",
-    "year"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: yearupunited, year-up-united, year)",
-   "discovered": true,
-   "matched": 0
-  },
-  {
-   "name": "ZOLL Medical",
-   "ats": "guess",
-   "key": [
-    "zollmedical",
-    "zoll-medical",
-    "zoll"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: zollmedical, zoll-medical, zoll)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -507,10 +471,10 @@
    "ats": "adzuna",
    "key": null,
    "ok": true,
-   "fetched": 197,
+   "fetched": 189,
    "error": null,
    "feed": true,
-   "matched": 27
+   "matched": 25
   },
   {
    "name": "Agent So Fearth",
@@ -547,7 +511,7 @@
    "ats": "greenhouse",
    "key": "axon",
    "ok": true,
-   "fetched": 456,
+   "fetched": 448,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -557,7 +521,7 @@
    "ats": "greenhouse",
    "key": "bandwidth",
    "ok": true,
-   "fetched": 41,
+   "fetched": 40,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -597,7 +561,7 @@
    "ats": "greenhouse",
    "key": "carvana",
    "ok": true,
-   "fetched": 1495,
+   "fetched": 1483,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -607,7 +571,7 @@
    "ats": "ashby",
    "key": "decagon",
    "ok": true,
-   "fetched": 90,
+   "fetched": 89,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -647,7 +611,7 @@
    "ats": "greenhouse",
    "key": "gleanwork",
    "ok": true,
-   "fetched": 108,
+   "fetched": 114,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -677,7 +641,7 @@
    "ats": "greenhouse",
    "key": "gusto",
    "ok": true,
-   "fetched": 88,
+   "fetched": 79,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -697,7 +661,7 @@
    "ats": "ashby",
    "key": "happyrobot.ai",
    "ok": true,
-   "fetched": 40,
+   "fetched": 41,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -707,7 +671,7 @@
    "ats": "ashby",
    "key": "harvey",
    "ok": true,
-   "fetched": 321,
+   "fetched": 319,
    "error": null,
    "discovered": false,
    "matched": 8
@@ -737,7 +701,7 @@
    "ats": "greenhouse",
    "key": "hubspotjobs",
    "ok": true,
-   "fetched": 35,
+   "fetched": 31,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -757,7 +721,7 @@
    "ats": "greenhouse",
    "key": "kaseya",
    "ok": true,
-   "fetched": 82,
+   "fetched": 79,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -767,7 +731,7 @@
    "ats": "greenhouse",
    "key": "klaviyo",
    "ok": true,
-   "fetched": 134,
+   "fetched": 132,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -797,7 +761,7 @@
    "ats": "successfactors",
    "key": "https://jobs.newellbrands.com",
    "ok": true,
-   "fetched": 389,
+   "fetched": 383,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -827,7 +791,7 @@
    "ats": "greenhouse",
    "key": "onetrust",
    "ok": true,
-   "fetched": 109,
+   "fetched": 108,
    "error": null,
    "discovered": false,
    "matched": 3
@@ -837,17 +801,17 @@
    "ats": "ashby",
    "key": "openai",
    "ok": true,
-   "fetched": 894,
+   "fetched": 900,
    "error": null,
    "discovered": false,
-   "matched": 10
+   "matched": 11
   },
   {
    "name": "Oracle",
    "ats": "oracle",
    "key": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch",
    "ok": true,
-   "fetched": 612,
+   "fetched": 624,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -857,7 +821,7 @@
    "ats": "greenhouse",
    "key": "pindropsecurity",
    "ok": true,
-   "fetched": 20,
+   "fetched": 17,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -907,7 +871,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 302,
+   "fetched": 308,
    "error": null,
    "discovered": false,
    "matched": 5
@@ -927,7 +891,7 @@
    "ats": "ashby",
    "key": "Serval",
    "ok": true,
-   "fetched": 70,
+   "fetched": 71,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -937,7 +901,7 @@
    "ats": "ashby",
    "key": "sierra",
    "ok": true,
-   "fetched": 198,
+   "fetched": 195,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -957,17 +921,17 @@
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 302,
+   "fetched": 297,
    "error": null,
    "discovered": false,
-   "matched": 0
+   "matched": 1
   },
   {
    "name": "Vendavo",
    "ats": "lever",
    "key": "vendavo",
    "ok": true,
-   "fetched": 8,
+   "fetched": 9,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -987,7 +951,7 @@
    "ats": "ashby",
    "key": "n8n",
    "ok": true,
-   "fetched": 76,
+   "fetched": 78,
    "error": null,
    "discovered": false,
    "matched": 1
