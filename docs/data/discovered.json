@@ -12,11 +12,19 @@
  "3MP Atlanta": {
   "first": "2026-12-11",
   "found": true,
-  "last_try": "2026-12-18",
+  "last_try": "2026-12-19",
   "slugs": [
    "3mpatlanta",
    "3mp-atlanta",
    "3mp"
+  ]
+ },
+ "ADP": {
+  "first": "2026-12-19",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "adp"
   ]
  },
  "AIL": {
@@ -35,6 +43,16 @@
    "accenture"
   ]
  },
+ "Accura Engineering": {
+  "first": "2026-12-19",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "accuraengineering",
+   "accura-engineering",
+   "accura"
+  ]
+ },
  "Adoreal": {
   "first": "2026-11-23",
   "found": false,
@@ -46,11 +64,19 @@
  "Agent So Fearth": {
   "first": "2026-11-27",
   "found": true,
-  "last_try": "2026-12-18",
+  "last_try": "2026-12-19",
   "slugs": [
    "agentsofearth",
    "agent-so-fearth",
    "agent"
+  ]
+ },
+ "Amwins": {
+  "first": "2026-12-19",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "amwins"
   ]
  },
  "AtkinsR\u00e9alis": {
@@ -63,10 +89,20 @@
    "atkinsr"
   ]
  },
+ "Atlas Business Consultants Inc": {
+  "first": "2026-12-19",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "atlasbusinessconsultants",
+   "atlas-business-consultants",
+   "atlas"
+  ]
+ },
  "Batchelor & Kimball": {
   "first": "2026-12-04",
   "found": false,
-  "last_try": "2026-12-05",
+  "last_try": "2026-12-19",
   "slugs": [
    "batchelorkimball",
    "batchelor-kimball",
@@ -118,9 +154,17 @@
  "EMCOR Group": {
   "first": "2026-12-04",
   "found": false,
-  "last_try": "2026-12-05",
+  "last_try": "2026-12-19",
   "slugs": [
    "emcor"
+  ]
+ },
+ "Eliassen Group": {
+  "first": "2026-12-19",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "eliassen"
   ]
  },
  "Entertainment Travel Associates": {
@@ -210,7 +254,7 @@
  "Hired by Matrix": {
   "first": "2026-12-05",
   "found": true,
-  "last_try": "2026-12-18",
+  "last_try": "2026-12-19",
   "slugs": [
    "hiredbymatrix",
    "hired-by-matrix",
@@ -238,7 +282,7 @@
  "Incident IQ": {
   "first": "2026-12-11",
   "found": true,
-  "last_try": "2026-12-18",
+  "last_try": "2026-12-19",
   "slugs": [
    "incidentiq",
    "incident-iq",
@@ -294,7 +338,7 @@
  "Moodreact": {
   "first": "2026-12-18",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-19",
   "slugs": [
    "moodreact"
   ]
@@ -336,7 +380,7 @@
  "ProSidian Consulting, LLC": {
   "first": "2026-12-04",
   "found": true,
-  "last_try": "2026-12-18",
+  "last_try": "2026-12-19",
   "slugs": [
    "prosidianconsulting",
    "prosidian-consulting",
@@ -379,10 +423,20 @@
    "raymond"
   ]
  },
+ "Ryder System": {
+  "first": "2026-12-19",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "rydersystem",
+   "ryder-system",
+   "ryder"
+  ]
+ },
  "Scan.com": {
   "first": "2026-11-22",
   "found": true,
-  "last_try": "2026-12-18",
+  "last_try": "2026-12-19",
   "slugs": [
    "scancom",
    "scan-com",
@@ -467,7 +521,7 @@
  "US DEFAULT GROUP, INC.": {
   "first": "2026-12-04",
   "found": false,
-  "last_try": "2026-12-05",
+  "last_try": "2026-12-19",
   "slugs": [
    "usdefault",
    "us-default"
