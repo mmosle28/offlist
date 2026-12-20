@@ -2,7 +2,7 @@
  "1406 Consulting": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-12-06",
+  "last_try": "2026-12-20",
   "slugs": [
    "1406consulting",
    "1406-consulting",
@@ -12,7 +12,7 @@
  "3MP Atlanta": {
   "first": "2026-12-11",
   "found": true,
-  "last_try": "2026-12-19",
+  "last_try": "2026-12-20",
   "slugs": [
    "3mpatlanta",
    "3mp-atlanta",
@@ -22,7 +22,7 @@
  "ADP": {
   "first": "2026-12-19",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-20",
   "slugs": [
    "adp"
   ]
@@ -46,7 +46,7 @@
  "Accura Engineering": {
   "first": "2026-12-19",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-20",
   "slugs": [
    "accuraengineering",
    "accura-engineering",
@@ -64,7 +64,7 @@
  "Agent So Fearth": {
   "first": "2026-11-27",
   "found": true,
-  "last_try": "2026-12-19",
+  "last_try": "2026-12-20",
   "slugs": [
    "agentsofearth",
    "agent-so-fearth",
@@ -73,8 +73,8 @@
  },
  "Amwins": {
   "first": "2026-12-19",
-  "found": false,
-  "last_try": "2000-01-01",
+  "found": true,
+  "last_try": "2026-12-20",
   "slugs": [
    "amwins"
   ]
@@ -82,7 +82,7 @@
  "AtkinsR\u00e9alis": {
   "first": "2026-12-05",
   "found": false,
-  "last_try": "2026-12-06",
+  "last_try": "2026-12-20",
   "slugs": [
    "atkinsralis",
    "atkinsr-alis",
@@ -91,8 +91,8 @@
  },
  "Atlas Business Consultants Inc": {
   "first": "2026-12-19",
-  "found": false,
-  "last_try": "2000-01-01",
+  "found": true,
+  "last_try": "2026-12-20",
   "slugs": [
    "atlasbusinessconsultants",
    "atlas-business-consultants",
@@ -112,7 +112,7 @@
  "Cerner Technologies": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-12-06",
+  "last_try": "2026-12-20",
   "slugs": [
    "cernertechnologies",
    "cerner-technologies",
@@ -162,7 +162,7 @@
  "Eliassen Group": {
   "first": "2026-12-19",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-20",
   "slugs": [
    "eliassen"
   ]
@@ -180,7 +180,7 @@
  "Evidence Based Associates": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-12-06",
+  "last_try": "2026-12-20",
   "slugs": [
    "evidencebasedassociates",
    "evidence-based-associates",
@@ -190,7 +190,7 @@
  "Ferguson Enterprises, LLC.": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-12-06",
+  "last_try": "2026-12-20",
   "slugs": [
    "fergusonenterprises",
    "ferguson-enterprises",
@@ -200,7 +200,7 @@
  "Forever Exteriors": {
   "first": "2026-12-05",
   "found": false,
-  "last_try": "2026-12-06",
+  "last_try": "2026-12-20",
   "slugs": [
    "foreverexteriors",
    "forever-exteriors",
@@ -236,7 +236,7 @@
  "Guidehouse": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-12-06",
+  "last_try": "2026-12-20",
   "slugs": [
    "guidehouse"
   ]
@@ -254,7 +254,7 @@
  "Hired by Matrix": {
   "first": "2026-12-05",
   "found": true,
-  "last_try": "2026-12-19",
+  "last_try": "2026-12-20",
   "slugs": [
    "hiredbymatrix",
    "hired-by-matrix",
@@ -274,7 +274,7 @@
  "INTRALOT": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-12-06",
+  "last_try": "2026-12-20",
   "slugs": [
    "intralot"
   ]
@@ -282,7 +282,7 @@
  "Incident IQ": {
   "first": "2026-12-11",
   "found": true,
-  "last_try": "2026-12-19",
+  "last_try": "2026-12-20",
   "slugs": [
    "incidentiq",
    "incident-iq",
@@ -317,14 +317,32 @@
    "jonas"
   ]
  },
+ "Leidos": {
+  "first": "2026-12-20",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "leidos"
+  ]
+ },
  "Mindray North America": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-12-06",
+  "last_try": "2026-12-20",
   "slugs": [
    "mindraynorthamerica",
    "mindray-north-america",
    "mindray"
+  ]
+ },
+ "Mod Op": {
+  "first": "2026-12-20",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "modop",
+   "mod-op",
+   "mod"
   ]
  },
  "Modalways": {
@@ -354,7 +372,7 @@
  "Nexxaworks": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-12-06",
+  "last_try": "2026-12-20",
   "slugs": [
    "nexxaworks"
   ]
@@ -380,7 +398,7 @@
  "ProSidian Consulting, LLC": {
   "first": "2026-12-04",
   "found": true,
-  "last_try": "2026-12-19",
+  "last_try": "2026-12-20",
   "slugs": [
    "prosidianconsulting",
    "prosidian-consulting",
@@ -408,7 +426,7 @@
  "PwC": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-12-06",
+  "last_try": "2026-12-20",
   "slugs": [
    "pwc"
   ]
@@ -426,7 +444,7 @@
  "Ryder System": {
   "first": "2026-12-19",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-20",
   "slugs": [
    "rydersystem",
    "ryder-system",
@@ -436,7 +454,7 @@
  "Scan.com": {
   "first": "2026-11-22",
   "found": true,
-  "last_try": "2026-12-19",
+  "last_try": "2026-12-20",
   "slugs": [
    "scancom",
    "scan-com",
@@ -483,7 +501,7 @@
  "The Mortgage Dealer": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-12-06",
+  "last_try": "2026-12-20",
   "slugs": [
    "mortgagedealer",
    "mortgage-dealer",
@@ -501,7 +519,7 @@
  "Tidal Wave Management": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-12-06",
+  "last_try": "2026-12-20",
   "slugs": [
    "tidalwavemanagement",
    "tidal-wave-management",
@@ -511,7 +529,7 @@
  "Tidewater Consulting": {
   "first": "2026-11-22",
   "found": false,
-  "last_try": "2026-12-06",
+  "last_try": "2026-12-20",
   "slugs": [
    "tidewaterconsulting",
    "tidewater-consulting",
