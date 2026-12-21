@@ -12,7 +12,7 @@
  "3MP Atlanta": {
   "first": "2026-12-11",
   "found": true,
-  "last_try": "2026-12-20",
+  "last_try": "2026-12-21",
   "slugs": [
    "3mpatlanta",
    "3mp-atlanta",
@@ -64,7 +64,7 @@
  "Agent So Fearth": {
   "first": "2026-11-27",
   "found": true,
-  "last_try": "2026-12-20",
+  "last_try": "2026-12-21",
   "slugs": [
    "agentsofearth",
    "agent-so-fearth",
@@ -74,7 +74,7 @@
  "Amwins": {
   "first": "2026-12-19",
   "found": true,
-  "last_try": "2026-12-20",
+  "last_try": "2026-12-21",
   "slugs": [
    "amwins"
   ]
@@ -92,7 +92,7 @@
  "Atlas Business Consultants Inc": {
   "first": "2026-12-19",
   "found": true,
-  "last_try": "2026-12-20",
+  "last_try": "2026-12-21",
   "slugs": [
    "atlasbusinessconsultants",
    "atlas-business-consultants",
@@ -107,6 +107,16 @@
    "batchelorkimball",
    "batchelor-kimball",
    "batchelor"
+  ]
+ },
+ "Canary Hiring Technologies": {
+  "first": "2026-12-21",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "canaryhiringtechnologies",
+   "canary-hiring-technologies",
+   "canary"
   ]
  },
  "Cerner Technologies": {
@@ -254,7 +264,7 @@
  "Hired by Matrix": {
   "first": "2026-12-05",
   "found": true,
-  "last_try": "2026-12-20",
+  "last_try": "2026-12-21",
   "slugs": [
    "hiredbymatrix",
    "hired-by-matrix",
@@ -282,7 +292,7 @@
  "Incident IQ": {
   "first": "2026-12-11",
   "found": true,
-  "last_try": "2026-12-20",
+  "last_try": "2026-12-21",
   "slugs": [
    "incidentiq",
    "incident-iq",
@@ -310,7 +320,7 @@
  "Jonas Software": {
   "first": "2026-12-06",
   "found": false,
-  "last_try": "2026-12-07",
+  "last_try": "2026-12-21",
   "slugs": [
    "jonassoftware",
    "jonas-software",
@@ -320,7 +330,7 @@
  "Leidos": {
   "first": "2026-12-20",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-21",
   "slugs": [
    "leidos"
   ]
@@ -338,7 +348,7 @@
  "Mod Op": {
   "first": "2026-12-20",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-21",
   "slugs": [
    "modop",
    "mod-op",
@@ -398,7 +408,7 @@
  "ProSidian Consulting, LLC": {
   "first": "2026-12-04",
   "found": true,
-  "last_try": "2026-12-20",
+  "last_try": "2026-12-21",
   "slugs": [
    "prosidianconsulting",
    "prosidian-consulting",
@@ -454,7 +464,7 @@
  "Scan.com": {
   "first": "2026-11-22",
   "found": true,
-  "last_try": "2026-12-20",
+  "last_try": "2026-12-21",
   "slugs": [
    "scancom",
    "scan-com",
@@ -548,7 +558,7 @@
  "Virtucom, Inc.": {
   "first": "2026-12-06",
   "found": false,
-  "last_try": "2026-12-07",
+  "last_try": "2026-12-21",
   "slugs": [
    "virtucom"
   ]
