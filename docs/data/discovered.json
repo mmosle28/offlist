@@ -12,7 +12,7 @@
  "3MP Atlanta": {
   "first": "2026-12-11",
   "found": true,
-  "last_try": "2026-12-21",
+  "last_try": "2026-12-22",
   "slugs": [
    "3mpatlanta",
    "3mp-atlanta",
@@ -56,7 +56,7 @@
  "Adoreal": {
   "first": "2026-11-23",
   "found": false,
-  "last_try": "2026-12-08",
+  "last_try": "2026-12-22",
   "slugs": [
    "adoreal"
   ]
@@ -64,7 +64,7 @@
  "Agent So Fearth": {
   "first": "2026-11-27",
   "found": true,
-  "last_try": "2026-12-21",
+  "last_try": "2026-12-22",
   "slugs": [
    "agentsofearth",
    "agent-so-fearth",
@@ -74,7 +74,7 @@
  "Amwins": {
   "first": "2026-12-19",
   "found": true,
-  "last_try": "2026-12-21",
+  "last_try": "2026-12-22",
   "slugs": [
    "amwins"
   ]
@@ -92,7 +92,7 @@
  "Atlas Business Consultants Inc": {
   "first": "2026-12-19",
   "found": true,
-  "last_try": "2026-12-21",
+  "last_try": "2026-12-22",
   "slugs": [
    "atlasbusinessconsultants",
    "atlas-business-consultants",
@@ -112,7 +112,7 @@
  "Canary Hiring Technologies": {
   "first": "2026-12-21",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-22",
   "slugs": [
    "canaryhiringtechnologies",
    "canary-hiring-technologies",
@@ -254,7 +254,7 @@
  "Gwinnett Technical College": {
   "first": "2026-11-23",
   "found": false,
-  "last_try": "2026-12-08",
+  "last_try": "2026-12-22",
   "slugs": [
    "gwinnetttechnicalcollege",
    "gwinnett-technical-college",
@@ -264,7 +264,7 @@
  "Hired by Matrix": {
   "first": "2026-12-05",
   "found": true,
-  "last_try": "2026-12-21",
+  "last_try": "2026-12-22",
   "slugs": [
    "hiredbymatrix",
    "hired-by-matrix",
@@ -289,10 +289,20 @@
    "intralot"
   ]
  },
+ "Improving Corporate Services": {
+  "first": "2026-12-22",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "improvingcorporateservices",
+   "improving-corporate-services",
+   "improving"
+  ]
+ },
  "Incident IQ": {
   "first": "2026-12-11",
   "found": true,
-  "last_try": "2026-12-21",
+  "last_try": "2026-12-22",
   "slugs": [
    "incidentiq",
    "incident-iq",
@@ -408,7 +418,7 @@
  "ProSidian Consulting, LLC": {
   "first": "2026-12-04",
   "found": true,
-  "last_try": "2026-12-21",
+  "last_try": "2026-12-22",
   "slugs": [
    "prosidianconsulting",
    "prosidian-consulting",
@@ -444,7 +454,7 @@
  "Raymond James Financial, Inc.": {
   "first": "2026-11-23",
   "found": false,
-  "last_try": "2026-12-08",
+  "last_try": "2026-12-22",
   "slugs": [
    "raymondjamesfinancial",
    "raymond-james-financial",
@@ -464,7 +474,7 @@
  "Scan.com": {
   "first": "2026-11-22",
   "found": true,
-  "last_try": "2026-12-21",
+  "last_try": "2026-12-22",
   "slugs": [
    "scancom",
    "scan-com",
@@ -566,7 +576,7 @@
  "Voya Financial": {
   "first": "2026-11-23",
   "found": false,
-  "last_try": "2026-12-08",
+  "last_try": "2026-12-22",
   "slugs": [
    "voyafinancial",
    "voya-financial",
