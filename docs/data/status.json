@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:29Z",
+ "updated": "2026-12-24T17:23Z",
  "companies": [
   {
    "name": "Bakkt",
@@ -52,6 +52,20 @@
    "matched": 0
   },
   {
+   "name": "Compass Group, North America",
+   "ats": "guess",
+   "key": [
+    "compassnorthamerica",
+    "compass-north-america",
+    "compass"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: compassnorthamerica, compass-north-america, compass)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Elevance Health",
    "ats": "workday",
    "key": "https://elevancehealth.wd1.myworkdayjobs.com/ANT",
@@ -69,6 +83,18 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Foxfruit",
+   "ats": "guess",
+   "key": [
+    "foxfruit"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: foxfruit)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -104,20 +130,6 @@
    "matched": 0
   },
   {
-   "name": "Improving Corporate Services",
-   "ats": "guess",
-   "key": [
-    "improvingcorporateservices",
-    "improving-corporate-services",
-    "improving"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: improvingcorporateservices, improving-corporate-services, improving)",
-   "discovered": true,
-   "matched": 0
-  },
-  {
    "name": "Ingenious Med",
    "ats": "guess",
    "key": [
@@ -141,6 +153,20 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: insightsoftware, insight-software)",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Integrated Technology Strategies, Inc.",
+   "ats": "guess",
+   "key": [
+    "integratedtechnologystrategies",
+    "integrated-technology-strategies",
+    "integrated"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: integratedtechnologystrategies, integrated-technology-strategies, integrated)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -189,6 +215,30 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: patientco, patient-co)",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Pidgin",
+   "ats": "guess",
+   "key": [
+    "pidgin"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: pidgin)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
+   "name": "Pronghorn",
+   "ats": "guess",
+   "key": [
+    "pronghorn"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: pronghorn)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -327,6 +377,20 @@
    "matched": 0
   },
   {
+   "name": "Turf Tank",
+   "ats": "guess",
+   "key": [
+    "turftank",
+    "turf-tank",
+    "turf"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: turftank, turf-tank, turf)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Atlanta Regional Commission",
    "ats": "manual",
    "key": "https://www.governmentjobs.com/careers/atlantaregional",
@@ -461,10 +525,10 @@
    "ats": "adzuna",
    "key": null,
    "ok": true,
-   "fetched": 202,
+   "fetched": 207,
    "error": null,
    "feed": true,
-   "matched": 31
+   "matched": 33
   },
   {
    "name": "Agent So Fearth",
@@ -501,7 +565,7 @@
    "ats": "greenhouse",
    "key": "anthropic",
    "ok": true,
-   "fetched": 737,
+   "fetched": 736,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -521,7 +585,7 @@
    "ats": "greenhouse",
    "key": "axon",
    "ok": true,
-   "fetched": 438,
+   "fetched": 448,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -551,7 +615,7 @@
    "ats": "greenhouse",
    "key": "brex",
    "ok": true,
-   "fetched": 279,
+   "fetched": 282,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -571,7 +635,7 @@
    "ats": "greenhouse",
    "key": "carvana",
    "ok": true,
-   "fetched": 1477,
+   "fetched": 1492,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -621,7 +685,7 @@
    "ats": "greenhouse",
    "key": "gleanwork",
    "ok": true,
-   "fetched": 113,
+   "fetched": 111,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -651,10 +715,10 @@
    "ats": "greenhouse",
    "key": "gusto",
    "ok": true,
-   "fetched": 83,
+   "fetched": 87,
    "error": null,
    "discovered": false,
-   "matched": 0
+   "matched": 1
   },
   {
    "name": "H Company",
@@ -681,7 +745,7 @@
    "ats": "ashby",
    "key": "harvey",
    "ok": true,
-   "fetched": 319,
+   "fetched": 329,
    "error": null,
    "discovered": false,
    "matched": 10
@@ -811,17 +875,17 @@
    "ats": "ashby",
    "key": "openai",
    "ok": true,
-   "fetched": 888,
+   "fetched": 884,
    "error": null,
    "discovered": false,
-   "matched": 9
+   "matched": 8
   },
   {
    "name": "Oracle",
    "ats": "oracle",
    "key": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch",
    "ok": true,
-   "fetched": 635,
+   "fetched": 637,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -871,7 +935,7 @@
    "ats": "greenhouse",
    "key": "salesloft",
    "ok": true,
-   "fetched": 20,
+   "fetched": 18,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -891,7 +955,7 @@
    "ats": "ashby",
    "key": "scan-com",
    "ok": true,
-   "fetched": 11,
+   "fetched": 10,
    "error": null,
    "discovered": true,
    "matched": 0
@@ -911,7 +975,7 @@
    "ats": "ashby",
    "key": "sierra",
    "ok": true,
-   "fetched": 194,
+   "fetched": 195,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -931,7 +995,7 @@
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 311,
+   "fetched": 307,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -951,7 +1015,7 @@
    "ats": "ashby",
    "key": "writer",
    "ok": true,
-   "fetched": 45,
+   "fetched": 46,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -961,7 +1025,7 @@
    "ats": "ashby",
    "key": "n8n",
    "ok": true,
-   "fetched": 76,
+   "fetched": 75,
    "error": null,
    "discovered": false,
    "matched": 1

@@ -12,7 +12,7 @@
  "3MP Atlanta": {
   "first": "2026-12-11",
   "found": true,
-  "last_try": "2026-12-23",
+  "last_try": "2026-12-24",
   "slugs": [
    "3mpatlanta",
    "3mp-atlanta",
@@ -64,17 +64,25 @@
  "Agent So Fearth": {
   "first": "2026-11-27",
   "found": true,
-  "last_try": "2026-12-23",
+  "last_try": "2026-12-24",
   "slugs": [
    "agentsofearth",
    "agent-so-fearth",
    "agent"
   ]
  },
+ "AmeriVet": {
+  "first": "2026-12-24",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "amerivet"
+  ]
+ },
  "Amwins": {
   "first": "2026-12-19",
   "found": true,
-  "last_try": "2026-12-23",
+  "last_try": "2026-12-24",
   "slugs": [
    "amwins"
   ]
@@ -92,7 +100,7 @@
  "Atlas Business Consultants Inc": {
   "first": "2026-12-19",
   "found": true,
-  "last_try": "2026-12-23",
+  "last_try": "2026-12-24",
   "slugs": [
    "atlasbusinessconsultants",
    "atlas-business-consultants",
@@ -140,7 +148,7 @@
  "Compass Group, North America": {
   "first": "2026-12-23",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-24",
   "slugs": [
    "compassnorthamerica",
    "compass-north-america",
@@ -230,7 +238,7 @@
  "Foxfruit": {
   "first": "2026-11-24",
   "found": false,
-  "last_try": "2026-12-10",
+  "last_try": "2026-12-24",
   "slugs": [
    "foxfruit"
   ]
@@ -274,7 +282,7 @@
  "Hired by Matrix": {
   "first": "2026-12-05",
   "found": true,
-  "last_try": "2026-12-23",
+  "last_try": "2026-12-24",
   "slugs": [
    "hiredbymatrix",
    "hired-by-matrix",
@@ -312,7 +320,7 @@
  "Incident IQ": {
   "first": "2026-12-11",
   "found": true,
-  "last_try": "2026-12-23",
+  "last_try": "2026-12-24",
   "slugs": [
    "incidentiq",
    "incident-iq",
@@ -322,7 +330,7 @@
  "Integrated Technology Strategies, Inc.": {
   "first": "2026-11-25",
   "found": false,
-  "last_try": "2026-12-10",
+  "last_try": "2026-12-24",
   "slugs": [
    "integratedtechnologystrategies",
    "integrated-technology-strategies",
@@ -410,7 +418,7 @@
  "Pidgin": {
   "first": "2026-11-24",
   "found": false,
-  "last_try": "2026-12-10",
+  "last_try": "2026-12-24",
   "slugs": [
    "pidgin"
   ]
@@ -428,7 +436,7 @@
  "ProSidian Consulting, LLC": {
   "first": "2026-12-04",
   "found": true,
-  "last_try": "2026-12-23",
+  "last_try": "2026-12-24",
   "slugs": [
    "prosidianconsulting",
    "prosidian-consulting",
@@ -438,7 +446,7 @@
  "Pronghorn": {
   "first": "2026-11-25",
   "found": false,
-  "last_try": "2026-12-10",
+  "last_try": "2026-12-24",
   "slugs": [
    "pronghorn"
   ]
@@ -484,7 +492,7 @@
  "Scan.com": {
   "first": "2026-11-22",
   "found": true,
-  "last_try": "2026-12-23",
+  "last_try": "2026-12-24",
   "slugs": [
    "scancom",
    "scan-com",
@@ -569,7 +577,7 @@
  "Turf Tank": {
   "first": "2026-12-23",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-24",
   "slugs": [
    "turftank",
    "turf-tank",
