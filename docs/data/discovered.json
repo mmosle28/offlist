@@ -12,7 +12,7 @@
  "3MP Atlanta": {
   "first": "2026-12-11",
   "found": true,
-  "last_try": "2026-12-24",
+  "last_try": "2026-12-25",
   "slugs": [
    "3mpatlanta",
    "3mp-atlanta",
@@ -64,7 +64,7 @@
  "Agent So Fearth": {
   "first": "2026-11-27",
   "found": true,
-  "last_try": "2026-12-24",
+  "last_try": "2026-12-25",
   "slugs": [
    "agentsofearth",
    "agent-so-fearth",
@@ -74,15 +74,24 @@
  "AmeriVet": {
   "first": "2026-12-24",
   "found": false,
-  "last_try": "2000-01-01",
+  "last_try": "2026-12-25",
   "slugs": [
    "amerivet"
+  ]
+ },
+ "American Income Life": {
+  "first": "2026-12-25",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "americanincomelife",
+   "american-income-life"
   ]
  },
  "Amwins": {
   "first": "2026-12-19",
   "found": true,
-  "last_try": "2026-12-24",
+  "last_try": "2026-12-25",
   "slugs": [
    "amwins"
   ]
@@ -100,7 +109,7 @@
  "Atlas Business Consultants Inc": {
   "first": "2026-12-19",
   "found": true,
-  "last_try": "2026-12-24",
+  "last_try": "2026-12-25",
   "slugs": [
    "atlasbusinessconsultants",
    "atlas-business-consultants",
@@ -174,7 +183,7 @@
  "Deloitte": {
   "first": "2026-11-26",
   "found": false,
-  "last_try": "2026-12-11",
+  "last_try": "2026-12-25",
   "slugs": [
    "deloitte"
   ]
@@ -282,7 +291,7 @@
  "Hired by Matrix": {
   "first": "2026-12-05",
   "found": true,
-  "last_try": "2026-12-24",
+  "last_try": "2026-12-25",
   "slugs": [
    "hiredbymatrix",
    "hired-by-matrix",
@@ -320,7 +329,7 @@
  "Incident IQ": {
   "first": "2026-12-11",
   "found": true,
-  "last_try": "2026-12-24",
+  "last_try": "2026-12-25",
   "slugs": [
    "incidentiq",
    "incident-iq",
@@ -402,7 +411,7 @@
  "Nexiva Inc": {
   "first": "2026-11-26",
   "found": false,
-  "last_try": "2026-12-11",
+  "last_try": "2026-12-25",
   "slugs": [
    "nexiva"
   ]
@@ -436,7 +445,7 @@
  "ProSidian Consulting, LLC": {
   "first": "2026-12-04",
   "found": true,
-  "last_try": "2026-12-24",
+  "last_try": "2026-12-25",
   "slugs": [
    "prosidianconsulting",
    "prosidian-consulting",
@@ -454,7 +463,7 @@
  "Pronghorn Initiative Holdings LLC": {
   "first": "2026-11-26",
   "found": false,
-  "last_try": "2026-12-11",
+  "last_try": "2026-12-25",
   "slugs": [
    "pronghorninitiative",
    "pronghorn-initiative",
@@ -489,10 +498,18 @@
    "ryder"
   ]
  },
+ "SOCOTEC": {
+  "first": "2026-12-25",
+  "found": false,
+  "last_try": "2000-01-01",
+  "slugs": [
+   "socotec"
+  ]
+ },
  "Scan.com": {
   "first": "2026-11-22",
   "found": true,
-  "last_try": "2026-12-24",
+  "last_try": "2026-12-25",
   "slugs": [
    "scancom",
    "scan-com",
@@ -512,7 +529,7 @@
  "Southern National Roofing": {
   "first": "2026-11-26",
   "found": false,
-  "last_try": "2026-12-11",
+  "last_try": "2026-12-25",
   "slugs": [
    "southernnationalroofing",
    "southern-national-roofing"

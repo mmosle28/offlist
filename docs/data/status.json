@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-24T17:23Z",
+ "updated": "2026-12-25T17:18Z",
  "companies": [
+  {
+   "name": "AmeriVet",
+   "ats": "guess",
+   "key": [
+    "amerivet"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: amerivet)",
+   "discovered": true,
+   "matched": 0
+  },
   {
    "name": "Bakkt",
    "ats": "guess",
@@ -52,16 +64,14 @@
    "matched": 0
   },
   {
-   "name": "Compass Group, North America",
+   "name": "Deloitte",
    "ats": "guess",
    "key": [
-    "compassnorthamerica",
-    "compass-north-america",
-    "compass"
+    "deloitte"
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: compassnorthamerica, compass-north-america, compass)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: deloitte)",
    "discovered": true,
    "matched": 0
   },
@@ -83,18 +93,6 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Foxfruit",
-   "ats": "guess",
-   "key": [
-    "foxfruit"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: foxfruit)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -156,20 +154,6 @@
    "matched": 0
   },
   {
-   "name": "Integrated Technology Strategies, Inc.",
-   "ats": "guess",
-   "key": [
-    "integratedtechnologystrategies",
-    "integrated-technology-strategies",
-    "integrated"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: integratedtechnologystrategies, integrated-technology-strategies, integrated)",
-   "discovered": true,
-   "matched": 0
-  },
-  {
    "name": "Mailchimp",
    "ats": "guess",
    "key": [
@@ -189,6 +173,18 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Nexiva Inc",
+   "ats": "guess",
+   "key": [
+    "nexiva"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: nexiva)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -218,26 +214,16 @@
    "matched": 0
   },
   {
-   "name": "Pidgin",
+   "name": "Pronghorn Initiative Holdings LLC",
    "ats": "guess",
    "key": [
-    "pidgin"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: pidgin)",
-   "discovered": true,
-   "matched": 0
-  },
-  {
-   "name": "Pronghorn",
-   "ats": "guess",
-   "key": [
+    "pronghorninitiative",
+    "pronghorn-initiative",
     "pronghorn"
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: pronghorn)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: pronghorninitiative, pronghorn-initiative, pronghorn)",
    "discovered": true,
    "matched": 0
   },
@@ -319,6 +305,19 @@
    "matched": 0
   },
   {
+   "name": "Southern National Roofing",
+   "ats": "guess",
+   "key": [
+    "southernnationalroofing",
+    "southern-national-roofing"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: southernnationalroofing, southern-national-roofing)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Stord",
    "ats": "guess",
    "key": [
@@ -374,20 +373,6 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Turf Tank",
-   "ats": "guess",
-   "key": [
-    "turftank",
-    "turf-tank",
-    "turf"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: turftank, turf-tank, turf)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -525,10 +510,10 @@
    "ats": "adzuna",
    "key": null,
    "ok": true,
-   "fetched": 207,
+   "fetched": 194,
    "error": null,
    "feed": true,
-   "matched": 33
+   "matched": 31
   },
   {
    "name": "Agent So Fearth",
@@ -585,7 +570,7 @@
    "ats": "greenhouse",
    "key": "axon",
    "ok": true,
-   "fetched": 448,
+   "fetched": 447,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -615,7 +600,7 @@
    "ats": "greenhouse",
    "key": "brex",
    "ok": true,
-   "fetched": 282,
+   "fetched": 283,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -635,7 +620,7 @@
    "ats": "greenhouse",
    "key": "carvana",
    "ok": true,
-   "fetched": 1492,
+   "fetched": 1495,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -645,7 +630,7 @@
    "ats": "ashby",
    "key": "decagon",
    "ok": true,
-   "fetched": 86,
+   "fetched": 87,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -795,7 +780,7 @@
    "ats": "greenhouse",
    "key": "kaseya",
    "ok": true,
-   "fetched": 67,
+   "fetched": 69,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -835,7 +820,7 @@
    "ats": "successfactors",
    "key": "https://jobs.newellbrands.com",
    "ok": true,
-   "fetched": 386,
+   "fetched": 384,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -875,7 +860,7 @@
    "ats": "ashby",
    "key": "openai",
    "ok": true,
-   "fetched": 884,
+   "fetched": 878,
    "error": null,
    "discovered": false,
    "matched": 8
@@ -885,7 +870,7 @@
    "ats": "oracle",
    "key": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch",
    "ok": true,
-   "fetched": 637,
+   "fetched": 638,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -895,7 +880,7 @@
    "ats": "greenhouse",
    "key": "pindropsecurity",
    "ok": true,
-   "fetched": 17,
+   "fetched": 16,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -945,7 +930,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 308,
+   "fetched": 314,
    "error": null,
    "discovered": false,
    "matched": 4
