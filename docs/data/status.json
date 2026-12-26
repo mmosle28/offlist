@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-25T17:18Z",
+ "updated": "2026-12-26T16:32Z",
  "companies": [
   {
-   "name": "AmeriVet",
+   "name": "American Income Life",
    "ats": "guess",
    "key": [
-    "amerivet"
+    "americanincomelife",
+    "american-income-life"
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: amerivet)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: americanincomelife, american-income-life)",
    "discovered": true,
    "matched": 0
   },
@@ -61,18 +62,6 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Deloitte",
-   "ats": "guess",
-   "key": [
-    "deloitte"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: deloitte)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -154,6 +143,18 @@
    "matched": 0
   },
   {
+   "name": "Jobot",
+   "ats": "guess",
+   "key": [
+    "jobot"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: jobot)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Mailchimp",
    "ats": "guess",
    "key": [
@@ -176,14 +177,14 @@
    "matched": 0
   },
   {
-   "name": "Nexiva Inc",
+   "name": "Modalways",
    "ats": "guess",
    "key": [
-    "nexiva"
+    "modalways"
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: nexiva)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: modalways)",
    "discovered": true,
    "matched": 0
   },
@@ -211,20 +212,6 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: patientco, patient-co)",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Pronghorn Initiative Holdings LLC",
-   "ats": "guess",
-   "key": [
-    "pronghorninitiative",
-    "pronghorn-initiative",
-    "pronghorn"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: pronghorninitiative, pronghorn-initiative, pronghorn)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -302,19 +289,6 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: sharecare, sharecareinc)",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Southern National Roofing",
-   "ats": "guess",
-   "key": [
-    "southernnationalroofing",
-    "southern-national-roofing"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: southernnationalroofing, southern-national-roofing)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -513,7 +487,7 @@
    "fetched": 194,
    "error": null,
    "feed": true,
-   "matched": 31
+   "matched": 28
   },
   {
    "name": "Agent So Fearth",
@@ -550,7 +524,7 @@
    "ats": "greenhouse",
    "key": "anthropic",
    "ok": true,
-   "fetched": 736,
+   "fetched": 737,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -790,7 +764,7 @@
    "ats": "greenhouse",
    "key": "klaviyo",
    "ok": true,
-   "fetched": 114,
+   "fetched": 113,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -870,7 +844,7 @@
    "ats": "oracle",
    "key": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch",
    "ok": true,
-   "fetched": 638,
+   "fetched": 637,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -916,6 +890,16 @@
    "matched": 0
   },
   {
+   "name": "SOCOTEC",
+   "ats": "smartrecruiters",
+   "key": "socotec",
+   "ok": true,
+   "fetched": 675,
+   "error": null,
+   "discovered": true,
+   "matched": 1
+  },
+  {
    "name": "Salesloft",
    "ats": "greenhouse",
    "key": "salesloft",
@@ -930,7 +914,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 314,
+   "fetched": 313,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -980,7 +964,7 @@
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 307,
+   "fetched": 306,
    "error": null,
    "discovered": false,
    "matched": 0

@@ -139,6 +139,10 @@
   "ats": "greenhouse",
   "key": "ramp"
  },
+ "SOCOTEC": {
+  "ats": "smartrecruiters",
+  "key": "socotec"
+ },
  "Salesloft": {
   "ats": "greenhouse",
   "key": "salesloft"
