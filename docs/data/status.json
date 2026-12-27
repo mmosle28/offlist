@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-26T16:32Z",
+ "updated": "2026-12-27T17:02Z",
  "companies": [
   {
-   "name": "American Income Life",
+   "name": "AIL",
    "ats": "guess",
    "key": [
-    "americanincomelife",
-    "american-income-life"
+    "ail"
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: americanincomelife, american-income-life)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: ail)",
    "discovered": true,
    "matched": 0
   },
@@ -65,6 +64,20 @@
    "matched": 0
   },
   {
+   "name": "Destination Careers",
+   "ats": "guess",
+   "key": [
+    "destinationcareers",
+    "destination-careers",
+    "destination"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: destinationcareers, destination-careers, destination)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Elevance Health",
    "ats": "workday",
    "key": "https://elevancehealth.wd1.myworkdayjobs.com/ANT",
@@ -72,6 +85,20 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Entertainment Travel Associates",
+   "ats": "guess",
+   "key": [
+    "entertainmenttravelassociates",
+    "entertainment-travel-associates",
+    "entertainment"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: entertainmenttravelassociates, entertainment-travel-associates, entertainment)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -102,6 +129,20 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Greenberg Traurig LLP",
+   "ats": "guess",
+   "key": [
+    "greenbergtraurigllp",
+    "greenberg-traurig-llp",
+    "greenberg"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: greenbergtraurigllp, greenberg-traurig-llp, greenberg)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -143,18 +184,6 @@
    "matched": 0
   },
   {
-   "name": "Jobot",
-   "ats": "guess",
-   "key": [
-    "jobot"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: jobot)",
-   "discovered": true,
-   "matched": 0
-  },
-  {
    "name": "Mailchimp",
    "ats": "guess",
    "key": [
@@ -174,18 +203,6 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Modalways",
-   "ats": "guess",
-   "key": [
-    "modalways"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: modalways)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -303,6 +320,20 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: stord, stordinc, stord-inc)",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Stratford Davis",
+   "ats": "guess",
+   "key": [
+    "stratforddavis",
+    "stratford-davis",
+    "stratford"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: stratforddavis, stratford-davis, stratford)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -484,7 +515,7 @@
    "ats": "adzuna",
    "key": null,
    "ok": true,
-   "fetched": 194,
+   "fetched": 190,
    "error": null,
    "feed": true,
    "matched": 28
@@ -524,7 +555,7 @@
    "ats": "greenhouse",
    "key": "anthropic",
    "ok": true,
-   "fetched": 737,
+   "fetched": 738,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -794,7 +825,7 @@
    "ats": "successfactors",
    "key": "https://jobs.newellbrands.com",
    "ok": true,
-   "fetched": 384,
+   "fetched": 382,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -824,7 +855,7 @@
    "ats": "greenhouse",
    "key": "onetrust",
    "ok": true,
-   "fetched": 117,
+   "fetched": 114,
    "error": null,
    "discovered": false,
    "matched": 3
@@ -844,7 +875,7 @@
    "ats": "oracle",
    "key": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch",
    "ok": true,
-   "fetched": 637,
+   "fetched": 634,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -914,7 +945,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 313,
+   "fetched": 319,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -964,7 +995,7 @@
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 306,
+   "fetched": 307,
    "error": null,
    "discovered": false,
    "matched": 0
