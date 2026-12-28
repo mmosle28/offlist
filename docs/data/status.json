@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-27T17:02Z",
+ "updated": "2026-12-28T20:57Z",
  "companies": [
-  {
-   "name": "AIL",
-   "ats": "guess",
-   "key": [
-    "ail"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: ail)",
-   "discovered": true,
-   "matched": 0
-  },
   {
    "name": "Bakkt",
    "ats": "guess",
@@ -64,16 +52,14 @@
    "matched": 0
   },
   {
-   "name": "Destination Careers",
+   "name": "Datavant",
    "ats": "guess",
    "key": [
-    "destinationcareers",
-    "destination-careers",
-    "destination"
+    "datavant"
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: destinationcareers, destination-careers, destination)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: datavant)",
    "discovered": true,
    "matched": 0
   },
@@ -85,20 +71,6 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Entertainment Travel Associates",
-   "ats": "guess",
-   "key": [
-    "entertainmenttravelassociates",
-    "entertainment-travel-associates",
-    "entertainment"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: entertainmenttravelassociates, entertainment-travel-associates, entertainment)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -129,20 +101,6 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Greenberg Traurig LLP",
-   "ats": "guess",
-   "key": [
-    "greenbergtraurigllp",
-    "greenberg-traurig-llp",
-    "greenberg"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: greenbergtraurigllp, greenberg-traurig-llp, greenberg)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -320,20 +278,6 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: stord, stordinc, stord-inc)",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Stratford Davis",
-   "ats": "guess",
-   "key": [
-    "stratforddavis",
-    "stratford-davis",
-    "stratford"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: stratforddavis, stratford-davis, stratford)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -518,7 +462,7 @@
    "fetched": 190,
    "error": null,
    "feed": true,
-   "matched": 28
+   "matched": 27
   },
   {
    "name": "Agent So Fearth",
@@ -535,7 +479,7 @@
    "ats": "greenhouse",
    "key": "agilysys",
    "ok": true,
-   "fetched": 16,
+   "fetched": 17,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -575,7 +519,7 @@
    "ats": "greenhouse",
    "key": "axon",
    "ok": true,
-   "fetched": 447,
+   "fetched": 444,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -625,7 +569,7 @@
    "ats": "greenhouse",
    "key": "carvana",
    "ok": true,
-   "fetched": 1495,
+   "fetched": 1494,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -635,7 +579,7 @@
    "ats": "ashby",
    "key": "decagon",
    "ok": true,
-   "fetched": 87,
+   "fetched": 86,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -705,7 +649,7 @@
    "ats": "greenhouse",
    "key": "gusto",
    "ok": true,
-   "fetched": 87,
+   "fetched": 86,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -715,7 +659,7 @@
    "ats": "ashby",
    "key": "hcompany",
    "ok": true,
-   "fetched": 29,
+   "fetched": 28,
    "error": null,
    "discovered": false,
    "matched": 3
@@ -735,7 +679,7 @@
    "ats": "ashby",
    "key": "harvey",
    "ok": true,
-   "fetched": 329,
+   "fetched": 323,
    "error": null,
    "discovered": false,
    "matched": 10
@@ -765,7 +709,7 @@
    "ats": "greenhouse",
    "key": "hubspotjobs",
    "ok": true,
-   "fetched": 33,
+   "fetched": 32,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -785,7 +729,7 @@
    "ats": "greenhouse",
    "key": "kaseya",
    "ok": true,
-   "fetched": 69,
+   "fetched": 67,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -795,7 +739,7 @@
    "ats": "greenhouse",
    "key": "klaviyo",
    "ok": true,
-   "fetched": 113,
+   "fetched": 112,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -825,10 +769,10 @@
    "ats": "successfactors",
    "key": "https://jobs.newellbrands.com",
    "ok": true,
-   "fetched": 382,
+   "fetched": 377,
    "error": null,
    "discovered": false,
-   "matched": 2
+   "matched": 1
   },
   {
    "name": "Nooks",
@@ -865,7 +809,7 @@
    "ats": "ashby",
    "key": "openai",
    "ok": true,
-   "fetched": 878,
+   "fetched": 875,
    "error": null,
    "discovered": false,
    "matched": 8
@@ -875,7 +819,7 @@
    "ats": "oracle",
    "key": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch",
    "ok": true,
-   "fetched": 634,
+   "fetched": 632,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -898,7 +842,7 @@
    "fetched": 17,
    "error": null,
    "discovered": false,
-   "matched": 0
+   "matched": 1
   },
   {
    "name": "ProSidian Consulting, LLC",
@@ -925,7 +869,7 @@
    "ats": "smartrecruiters",
    "key": "socotec",
    "ok": true,
-   "fetched": 675,
+   "fetched": 678,
    "error": null,
    "discovered": true,
    "matched": 1
@@ -945,7 +889,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 319,
+   "fetched": 320,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -955,7 +899,7 @@
    "ats": "ashby",
    "key": "scan-com",
    "ok": true,
-   "fetched": 10,
+   "fetched": 11,
    "error": null,
    "discovered": true,
    "matched": 0
@@ -995,7 +939,7 @@
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 307,
+   "fetched": 299,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -1025,7 +969,7 @@
    "ats": "ashby",
    "key": "n8n",
    "ok": true,
-   "fetched": 75,
+   "fetched": 78,
    "error": null,
    "discovered": false,
    "matched": 1
