@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:11Z",
+ "updated": "2026-12-30T21:15Z",
  "jobs": [
   {
    "id": "a410858c8ee0",
@@ -21,18 +21,18 @@
    "score": 75
   },
   {
-   "id": "1cbc54df5117",
-   "title": "Clinical Dietitian (New Grad / RD-Eligible)",
-   "company": "Compass Group, North America",
+   "id": "009aec7a8120",
+   "title": "Entry Level Property Inspector Trainee $40K-$75K",
+   "company": "Forever Exteriors",
    "family": "programs",
    "region": "atl",
-   "location": "Atlanta, Fulton County",
+   "location": "Suwanee, Gwinnett County",
    "remote": false,
-   "url": "https://www.adzuna.com/details/6018362355?utm_medium=api&utm_source=103db4b0",
+   "url": "https://www.adzuna.com/land/ad/6019369078?se=iBZ5GJYE8hGsuu2zhJYuQw&utm_medium=api&utm_source=103db4b0&v=8A704A668FB01BDDBFD57D9200923B55D0AFD440",
    "ats": "adzuna",
-   "posted": "2026-12-23",
+   "posted": "2026-12-24",
    "posted_text": null,
-   "first_seen": "2026-12-26",
+   "first_seen": "2026-12-30",
    "min_years": null,
    "pay": null,
    "tools": [],
@@ -176,6 +176,25 @@
    ],
    "entry": false,
    "score": 68
+  },
+  {
+   "id": "1cbc54df5117",
+   "title": "Clinical Dietitian (New Grad / RD-Eligible)",
+   "company": "Compass Group, North America",
+   "family": "programs",
+   "region": "atl",
+   "location": "Atlanta, Fulton County",
+   "remote": false,
+   "url": "https://www.adzuna.com/details/6018362355?utm_medium=api&utm_source=103db4b0",
+   "ats": "adzuna",
+   "posted": "2026-12-23",
+   "posted_text": null,
+   "first_seen": "2026-12-26",
+   "min_years": null,
+   "pay": null,
+   "tools": [],
+   "entry": true,
+   "score": 65
   },
   {
    "id": "2d520caef3a5",
@@ -332,41 +351,60 @@
    "score": 65
   },
   {
-   "id": "a5d1fcce3645",
-   "title": "Junior Litigation Associate",
-   "company": "Jobot",
+   "id": "6963d2cc23c0",
+   "title": "Client Representative - Entry Level Sales",
+   "company": "3MP Atlanta",
    "family": "other",
    "region": "atl",
-   "location": "Atlanta, Fulton County",
+   "location": "Smyrna, Cobb County",
    "remote": false,
-   "url": "https://www.adzuna.com/land/ad/6020593852?se=7B1mNbMD8hGyZu0Xnv_DFQ&utm_medium=api&utm_source=103db4b0&v=7025A99F7009AFC483F8D8B14A5E7A49B7D612F4",
+   "url": "https://www.adzuna.com/land/ad/6025722957?se=iBZ5GJYE8hGsuu2zhJYuQw&utm_medium=api&utm_source=103db4b0&v=B92BC812183956208F7FC161F93EF9BD417D1776",
    "ats": "adzuna",
-   "posted": "2026-12-25",
+   "posted": "2026-12-30",
    "posted_text": null,
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "min_years": null,
-   "pay": "$90,000 - $125,000",
+   "pay": null,
    "tools": [],
    "entry": true,
-   "score": 63
+   "score": 60
   },
   {
-   "id": "8a8b9c6f7fc8",
+   "id": "7f80e96e9e2d",
    "title": "Junior Technical Delivery Consultant",
    "company": "Improving Corporate Services",
    "family": "other",
    "region": "atl",
    "location": "Alpharetta, Fulton County",
    "remote": false,
-   "url": "https://www.adzuna.com/land/ad/6016268919?se=7B1mNbMD8hGyZu0Xnv_DFQ&utm_medium=api&utm_source=103db4b0&v=092D41BEF8FA92775B199FD6BC49FFCE3AC82C6B",
+   "url": "https://www.adzuna.com/land/ad/6016268919?se=FhWyG5YE8hGsuu2zhJYuQw&utm_medium=api&utm_source=103db4b0&v=092D41BEF8FA92775B199FD6BC49FFCE3AC82C6B",
    "ats": "adzuna",
    "posted": "2026-12-21",
    "posted_text": null,
-   "first_seen": "2026-12-29",
+   "first_seen": "2026-12-30",
    "min_years": null,
    "pay": null,
    "tools": [],
    "entry": true,
+   "score": 60
+  },
+  {
+   "id": "c4a9afc1ebc3",
+   "title": "ServiceNow Implementation Specialist HR",
+   "company": "Integrated Technology Strategies, Inc.",
+   "family": "implementation",
+   "region": "atl",
+   "location": "Atlanta, Fulton County",
+   "remote": false,
+   "url": "https://www.adzuna.com/land/ad/6025820290?se=AECXHJYE8hGsuu2zhJYuQw&utm_medium=api&utm_source=103db4b0&v=457490562053EDE47235C780CF23BC41062D1BAE",
+   "ats": "adzuna",
+   "posted": "2026-12-30",
+   "posted_text": null,
+   "first_seen": "2026-12-30",
+   "min_years": null,
+   "pay": null,
+   "tools": [],
+   "entry": false,
    "score": 60
   },
   {
@@ -405,7 +443,7 @@
    "pay": null,
    "tools": [],
    "entry": true,
-   "score": 60
+   "score": 55
   },
   {
    "id": "efb9629ddf97",
@@ -424,7 +462,7 @@
    "pay": null,
    "tools": [],
    "entry": false,
-   "score": 60
+   "score": 55
   },
   {
    "id": "d27b265f865b",
@@ -443,7 +481,7 @@
    "pay": null,
    "tools": [],
    "entry": false,
-   "score": 60
+   "score": 55
   },
   {
    "id": "40135d9aecef",
@@ -462,7 +500,7 @@
    "pay": null,
    "tools": [],
    "entry": false,
-   "score": 60
+   "score": 55
   },
   {
    "id": "3547057d795a",
@@ -481,7 +519,7 @@
    "pay": null,
    "tools": [],
    "entry": false,
-   "score": 60
+   "score": 55
   },
   {
    "id": "d1dfca86ee24",
@@ -500,7 +538,7 @@
    "pay": null,
    "tools": [],
    "entry": false,
-   "score": 60
+   "score": 55
   },
   {
    "id": "c2d0bd489a41",
@@ -519,7 +557,7 @@
    "pay": null,
    "tools": [],
    "entry": false,
-   "score": 60
+   "score": 55
   },
   {
    "id": "3d5d85bae5b6",
@@ -534,25 +572,6 @@
    "posted": "2026-12-22",
    "posted_text": null,
    "first_seen": "2026-12-23",
-   "min_years": null,
-   "pay": null,
-   "tools": [],
-   "entry": true,
-   "score": 55
-  },
-  {
-   "id": "37163c436118",
-   "title": "Junior Life & Financial Solutions Specialist",
-   "company": "Stratford Davis",
-   "family": "other",
-   "region": "atl",
-   "location": "Atlanta, Fulton County",
-   "remote": false,
-   "url": "https://www.adzuna.com/details/6015905927?utm_medium=api&utm_source=103db4b0",
-   "ats": "adzuna",
-   "posted": "2026-12-21",
-   "posted_text": null,
-   "first_seen": "2026-12-22",
    "min_years": null,
    "pay": null,
    "tools": [],
@@ -598,6 +617,25 @@
    ],
    "entry": false,
    "score": 55
+  },
+  {
+   "id": "37163c436118",
+   "title": "Junior Life & Financial Solutions Specialist",
+   "company": "Stratford Davis",
+   "family": "other",
+   "region": "atl",
+   "location": "Atlanta, Fulton County",
+   "remote": false,
+   "url": "https://www.adzuna.com/details/6015905927?utm_medium=api&utm_source=103db4b0",
+   "ats": "adzuna",
+   "posted": "2026-12-21",
+   "posted_text": null,
+   "first_seen": "2026-12-22",
+   "min_years": null,
+   "pay": null,
+   "tools": [],
+   "entry": true,
+   "score": 50
   },
   {
    "id": "b4446cc1926b",
@@ -673,7 +711,7 @@
    "pay": null,
    "tools": [],
    "entry": true,
-   "score": 30
+   "score": 25
   },
   {
    "id": "e60b8dd8e6f6",
@@ -1421,27 +1459,6 @@
    "pay": null,
    "tools": [],
    "entry": true,
-   "score": 20
-  },
-  {
-   "id": "d67abd852d48",
-   "title": "Salesforce Business Analyst",
-   "company": "Agilysys",
-   "family": "analyst",
-   "region": "atl",
-   "location": "Alpharetta, GA",
-   "remote": false,
-   "url": "https://job-boards.greenhouse.io/agilysys/jobs/4457811009",
-   "ats": "greenhouse",
-   "posted": "2026-10-19",
-   "posted_text": null,
-   "first_seen": "2026-11-22",
-   "min_years": 5,
-   "pay": null,
-   "tools": [
-    "Salesforce"
-   ],
-   "entry": false,
    "score": 20
   },
   {
