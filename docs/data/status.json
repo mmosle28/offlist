@@ -1,18 +1,6 @@
 {
- "updated": "2026-12-30T21:15Z",
+ "updated": "2026-12-31T17:59Z",
  "companies": [
-  {
-   "name": "Accenture",
-   "ats": "guess",
-   "key": [
-    "accenture"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: accenture)",
-   "discovered": true,
-   "matched": 0
-  },
   {
    "name": "Bakkt",
    "ats": "guess",
@@ -64,14 +52,14 @@
    "matched": 0
   },
   {
-   "name": "CyberCoders",
+   "name": "Cognizant",
    "ats": "guess",
    "key": [
-    "cybercoders"
+    "cognizant"
    ],
    "ok": false,
    "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: cybercoders)",
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: cognizant)",
    "discovered": true,
    "matched": 0
   },
@@ -202,6 +190,16 @@
    "matched": 0
   },
   {
+   "name": "Piedmont Driving Club",
+   "ats": "icims",
+   "key": "https://careers-piedmont.icims.com",
+   "ok": false,
+   "fetched": 0,
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Rently",
    "ats": "guess",
    "key": [
@@ -327,6 +325,16 @@
    "matched": 0
   },
   {
+   "name": "The Piedmont Group",
+   "ats": "icims",
+   "key": "https://careers-piedmont.icims.com",
+   "ok": false,
+   "fetched": 0,
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Truist",
    "ats": "workday",
    "key": "https://truist.wd1.myworkdayjobs.com/Careers",
@@ -334,6 +342,34 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "Year Up United",
+   "ats": "guess",
+   "key": [
+    "yearupunited",
+    "year-up-united",
+    "year"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: yearupunited, year-up-united, year)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
+   "name": "ZOLL Medical",
+   "ats": "guess",
+   "key": [
+    "zollmedical",
+    "zoll-medical",
+    "zoll"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: zollmedical, zoll-medical, zoll)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -471,7 +507,7 @@
    "ats": "adzuna",
    "key": null,
    "ok": true,
-   "fetched": 197,
+   "fetched": 186,
    "error": null,
    "feed": true,
    "matched": 23
@@ -501,7 +537,7 @@
    "ats": "greenhouse",
    "key": "amwins",
    "ok": true,
-   "fetched": 88,
+   "fetched": 89,
    "error": null,
    "discovered": true,
    "matched": 3
@@ -531,7 +567,7 @@
    "ats": "greenhouse",
    "key": "axon",
    "ok": true,
-   "fetched": 441,
+   "fetched": 442,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -541,7 +577,7 @@
    "ats": "greenhouse",
    "key": "bandwidth",
    "ok": true,
-   "fetched": 39,
+   "fetched": 36,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -581,7 +617,7 @@
    "ats": "greenhouse",
    "key": "carvana",
    "ok": true,
-   "fetched": 1440,
+   "fetched": 1444,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -691,7 +727,7 @@
    "ats": "ashby",
    "key": "harvey",
    "ok": true,
-   "fetched": 325,
+   "fetched": 324,
    "error": null,
    "discovered": false,
    "matched": 10
@@ -751,7 +787,7 @@
    "ats": "greenhouse",
    "key": "klaviyo",
    "ok": true,
-   "fetched": 110,
+   "fetched": 112,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -781,7 +817,7 @@
    "ats": "successfactors",
    "key": "https://jobs.newellbrands.com",
    "ok": true,
-   "fetched": 372,
+   "fetched": 371,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -841,7 +877,7 @@
    "ats": "greenhouse",
    "key": "pindropsecurity",
    "ok": true,
-   "fetched": 15,
+   "fetched": 12,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -901,7 +937,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 309,
+   "fetched": 305,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -921,7 +957,7 @@
    "ats": "ashby",
    "key": "Serval",
    "ok": true,
-   "fetched": 77,
+   "fetched": 78,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -951,7 +987,7 @@
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 289,
+   "fetched": 288,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -981,7 +1017,7 @@
    "ats": "ashby",
    "key": "n8n",
    "ok": true,
-   "fetched": 80,
+   "fetched": 79,
    "error": null,
    "discovered": false,
    "matched": 1
