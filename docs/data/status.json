@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:59Z",
+ "updated": "2027-01-01T18:22Z",
  "companies": [
   {
    "name": "Bakkt",
@@ -29,6 +29,20 @@
    "matched": 0
   },
   {
+   "name": "Black Book Executives",
+   "ats": "guess",
+   "key": [
+    "blackbookexecutives",
+    "black-book-executives",
+    "black"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: blackbookexecutives, black-book-executives, black)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Cardlytics",
    "ats": "guess",
    "key": [
@@ -49,18 +63,6 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Cognizant",
-   "ats": "guess",
-   "key": [
-    "cognizant"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: cognizant)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -101,6 +103,18 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
+   "matched": 0
+  },
+  {
+   "name": "GovCIO",
+   "ats": "guess",
+   "key": [
+    "govcio"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: govcio)",
+   "discovered": true,
    "matched": 0
   },
   {
@@ -187,16 +201,6 @@
    "fetched": 0,
    "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: patientco, patient-co)",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Piedmont Driving Club",
-   "ats": "icims",
-   "key": "https://careers-piedmont.icims.com",
-   "ok": false,
-   "fetched": 0,
-   "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -291,6 +295,18 @@
    "matched": 0
   },
   {
+   "name": "Stryker",
+   "ats": "guess",
+   "key": [
+    "stryker"
+   ],
+   "ok": false,
+   "fetched": 0,
+   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: stryker)",
+   "discovered": true,
+   "matched": 0
+  },
+  {
    "name": "Terminus",
    "ats": "guess",
    "key": [
@@ -325,16 +341,6 @@
    "matched": 0
   },
   {
-   "name": "The Piedmont Group",
-   "ats": "icims",
-   "key": "https://careers-piedmont.icims.com",
-   "ok": false,
-   "fetched": 0,
-   "error": "URLError: <urlopen error [Errno -2] Name or service not known>",
-   "discovered": true,
-   "matched": 0
-  },
-  {
    "name": "Truist",
    "ats": "workday",
    "key": "https://truist.wd1.myworkdayjobs.com/Careers",
@@ -342,34 +348,6 @@
    "fetched": 0,
    "error": "HTTP 429",
    "discovered": false,
-   "matched": 0
-  },
-  {
-   "name": "Year Up United",
-   "ats": "guess",
-   "key": [
-    "yearupunited",
-    "year-up-united",
-    "year"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: yearupunited, year-up-united, year)",
-   "discovered": true,
-   "matched": 0
-  },
-  {
-   "name": "ZOLL Medical",
-   "ats": "guess",
-   "key": [
-    "zollmedical",
-    "zoll-medical",
-    "zoll"
-   ],
-   "ok": false,
-   "fetched": 0,
-   "error": "not found on Greenhouse, Lever, Ashby, SmartRecruiters or iCIMS (tried: zollmedical, zoll-medical, zoll)",
-   "discovered": true,
    "matched": 0
   },
   {
@@ -507,10 +485,10 @@
    "ats": "adzuna",
    "key": null,
    "ok": true,
-   "fetched": 186,
+   "fetched": 194,
    "error": null,
    "feed": true,
-   "matched": 23
+   "matched": 25
   },
   {
    "name": "Agent So Fearth",
@@ -547,7 +525,7 @@
    "ats": "greenhouse",
    "key": "anthropic",
    "ok": true,
-   "fetched": 735,
+   "fetched": 736,
    "error": null,
    "discovered": false,
    "matched": 2
@@ -567,7 +545,7 @@
    "ats": "greenhouse",
    "key": "axon",
    "ok": true,
-   "fetched": 442,
+   "fetched": 444,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -617,7 +595,7 @@
    "ats": "greenhouse",
    "key": "carvana",
    "ok": true,
-   "fetched": 1444,
+   "fetched": 1451,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -667,7 +645,7 @@
    "ats": "greenhouse",
    "key": "gleanwork",
    "ok": true,
-   "fetched": 112,
+   "fetched": 111,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -747,7 +725,7 @@
    "ats": "ashby",
    "key": "homebound",
    "ok": true,
-   "fetched": 7,
+   "fetched": 6,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -787,7 +765,7 @@
    "ats": "greenhouse",
    "key": "klaviyo",
    "ok": true,
-   "fetched": 112,
+   "fetched": 111,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -817,7 +795,7 @@
    "ats": "successfactors",
    "key": "https://jobs.newellbrands.com",
    "ok": true,
-   "fetched": 371,
+   "fetched": 373,
    "error": null,
    "discovered": false,
    "matched": 1
@@ -867,7 +845,7 @@
    "ats": "oracle",
    "key": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch",
    "ok": true,
-   "fetched": 633,
+   "fetched": 629,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -877,7 +855,7 @@
    "ats": "greenhouse",
    "key": "pindropsecurity",
    "ok": true,
-   "fetched": 12,
+   "fetched": 10,
    "error": null,
    "discovered": false,
    "matched": 0
@@ -917,7 +895,7 @@
    "ats": "smartrecruiters",
    "key": "socotec",
    "ok": true,
-   "fetched": 682,
+   "fetched": 631,
    "error": null,
    "discovered": true,
    "matched": 1
@@ -937,7 +915,7 @@
    "ats": "greenhouse",
    "key": "samsara",
    "ok": true,
-   "fetched": 305,
+   "fetched": 306,
    "error": null,
    "discovered": false,
    "matched": 4
@@ -987,7 +965,7 @@
    "ats": "greenhouse",
    "key": "toast",
    "ok": true,
-   "fetched": 288,
+   "fetched": 283,
    "error": null,
    "discovered": false,
    "matched": 0
